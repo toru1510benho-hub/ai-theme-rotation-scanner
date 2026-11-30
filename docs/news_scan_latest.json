@@ -1,283 +1,35 @@
 {
-  "generated_at": "2026-11-27T17:36:07.885443",
+  "generated_at": "2026-11-30T20:28:16.695717",
   "total_news_scanned": 140,
-  "relevant_count": 18,
+  "relevant_count": 2,
   "news": [
     {
-      "title": "第一金明年現金股利配發率維持6成以上  是否配股仍待討論",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655700",
-      "published": "Fri, 27 Nov 2026 19:03:51 +0800",
-      "summary": "第一金控（2892）今（27）日舉行2026年第3季線上法說會，公布今年前3季稅後淨利262.25億元，年增26.9%，每股稅後盈餘（EPS）1.82元，獲利創歷史新高。...…",
+      "title": "台達電擴大歐洲布局 西班牙首都新據點啟用",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5658790",
+      "published": "Mon, 30 Nov 2026 20:36:36 +0800",
+      "summary": "隨著歐洲AI（人工智慧）資料中心加速建置，工業自動化及再生能源轉型需求同步升溫，台達電（2308）持續擴張歐洲營運版圖，位於西班牙馬德里的新辦公室及展示中心正式啟用，將作...…",
       "source": "自由時報財經",
-      "score": 10,
-      "direction": "利多",
-      "is_important": true,
-      "matched_keywords": [
-        "年增",
-        "法說會",
-        "現金股利"
-      ],
-      "matched_stocks": [
-        "第一金(2892)‧今日熱門"
-      ]
-    },
-    {
-      "title": "台積電淪外資提款機！連12天追著砍　聯電、友達齊入出貨名單",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B7%AA%E5%A4%96%E8%B3%87%E6%8F%90%E6%AC%BE%E6%A9%9F-%E9%80%A312%E5%A4%A9%E8%BF%BD%E8%91%97%E7%A0%8D-%E8%81%AF%E9%9B%BB-%E5%8F%8B%E9%81%94%E9%BD%8A%E5%85%A5%E5%87%BA%E8%B2%A8%E5%90%8D%E5%96%AE-135000954.html",
-      "published": "Fri, 27 Nov 2026 13:50:00 GMT",
-      "summary": "[FTNN新聞網]記者周雅琦／綜合報導台股今（27）日開高震蕩，盤中加權指數一度翻黑至38,890.53點，終場拉回紅盤，上漲156.27點，漲幅0.4%，收在39,308.08點。...",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 8,
+      "score": 4,
       "direction": "中性關注",
       "is_important": true,
       "matched_keywords": [],
       "matched_stocks": [
-        "友達(2409)‧今日熱門",
-        "聯電(2303)‧今日熱門",
-        "聯電(晶圓代工)"
-      ]
-    },
-    {
-      "title": "台股周線翻紅飆3,274點！碩禾奪漲幅王 AI股誰出頭？",
-      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%91%A8%E7%B7%9A%E7%BF%BB%E7%B4%85%E9%A3%863-274%E9%BB%9E-%E7%A2%A9%E7%A6%BE%E5%A5%AA%E6%BC%B2%E5%B9%85%E7%8E%8B-ai%E8%82%A1%E8%AA%B0%E5%87%BA%E9%A0%AD-084418281.html",
-      "published": "Fri, 27 Nov 2026 08:44:18 GMT",
-      "summary": "台股本周上演史詩級反彈，加權指數單周大漲3,274.79點、漲幅9.09%，周線由黑翻紅。不過，個股表現強弱分明，碩禾（3691）、楠梓電（2316）周漲逾三成，健策（3653）、川湖（2059）、金",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 8,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "2059(AI伺服器組裝)",
-        "3653(散熱)",
-        "健策(散熱)",
-        "川湖(AI伺服器組裝)"
-      ]
-    },
-    {
-      "title": "台新新光今年前3季淨利642億 銀行2027年元旦合併",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655610",
-      "published": "Fri, 27 Nov 2026 18:00:05 +0800",
-      "summary": "台新新光金控今（27）日舉行第三季線上法人說明會，會中公布今年前三季的營運成果。今年前三季稅後淨利達642億元，每股稅後盈餘（EPS）達2.47元，年化股東權益報酬率為1...…",
-      "source": "自由時報財經",
-      "score": 7,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [
-        "合併",
-        "法人說明會"
-      ],
-      "matched_stocks": [
-        "台新新光金(2887)‧今日熱門"
-      ]
-    },
-    {
-      "title": "【第一金法說】明年證券、人壽拚雙位數成長  看好台股修正「是機會」",
-      "link": "https://tw.news.yahoo.com/%E7%AC%AC-%E9%87%91%E6%B3%95%E8%AA%AA-%E6%98%8E%E5%B9%B4%E8%AD%89%E5%88%B8-%E4%BA%BA%E5%A3%BD%E6%8B%9A%E9%9B%99%E4%BD%8D%E6%95%B8%E6%88%90%E9%95%B7-%E7%9C%8B%E5%A5%BD%E5%8F%B0%E8%82%A1%E4%BF%AE%E6%AD%A3-103539910.html",
-      "published": "Fri, 27 Nov 2026 10:35:39 GMT",
-      "summary": "台股近期劇烈震盪，銀行如何調整資金布局備受關注。第一金控（2892）今日（11/27）召開第3季法說會，第一銀行副總經理廖文偉表示，此波股市修正「是機會」，使個股投資價值浮現，將採逢低布局策略，並預估",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 6,
-      "direction": "利多",
-      "is_important": true,
-      "matched_keywords": [
-        "法說會"
-      ],
-      "matched_stocks": [
-        "第一金(2892)‧今日熱門"
-      ]
-    },
-    {
-      "title": "【第一金法說】一銀看台股修正「是機會」　房貸資金仍緊俏、曝明年房市止跌回穩關鍵",
-      "link": "https://tw.news.yahoo.com/%E7%AC%AC-%E9%87%91%E6%B3%95%E8%AA%AA-%E9%8A%80%E7%9C%8B%E5%8F%B0%E8%82%A1%E4%BF%AE%E6%AD%A3-%E6%98%AF%E6%A9%9F%E6%9C%83-%E6%88%BF%E8%B2%B8%E8%B3%87%E9%87%91%E4%BB%8D%E7%B7%8A%E4%BF%8F-103539855.html",
-      "published": "Fri, 27 Nov 2026 10:35:39 GMT",
-      "summary": "台股近期劇烈震盪，銀行如何調整資金布局備受關注。第一金控（2892）今日（11/27）召開第3季法說會，第一銀行副總經理廖文偉表示，此波股市修正「是機會」，使個股投資價值浮現，將採逢低布局策略，並預估",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 6,
-      "direction": "利多",
-      "is_important": true,
-      "matched_keywords": [
-        "法說會"
-      ],
-      "matched_stocks": [
-        "第一金(2892)‧今日熱門"
-      ]
-    },
-    {
-      "title": "台股一直跌　施昇輝點名「這2檔」買夠多就無感",
-      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1-%E7%9B%B4%E8%B7%8C-%E6%96%BD%E6%98%87%E8%BC%9D%E9%BB%9E%E5%90%8D-%E9%80%992%E6%AA%94-%E8%B2%B7%E5%A4%A0%E5%A4%9A%E5%B0%B1%E7%84%A1%E6%84%9F-111300131.html",
-      "published": "Fri, 27 Nov 2026 11:13:00 GMT",
-      "summary": "台股近期震盪劇烈，財經作家施昇輝表示，若投資人持有足夠數量的0050或0056，便能做到面對股價漲跌無感。0050可透過每月賣出1張支撐生活，0056則靠豐厚季配息度過套牢期。但他提醒，此投資心態僅適",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 5,
-      "direction": "利多",
-      "is_important": true,
-      "matched_keywords": [
-        "配息"
-      ],
-      "matched_stocks": [
-        "元大台灣50(0050)‧今日熱門"
-      ]
-    },
-    {
-      "title": "台股多空拉鋸！投信砸37億鎖定「4檔金融股」　再趁甜甜價加碼聯電、3天挹注43億",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%9A%E7%A9%BA%E6%8B%89%E9%8B%B8-%E6%8A%95%E4%BF%A1%E7%A0%B837%E5%84%84%E9%8E%96%E5%AE%9A-4%E6%AA%94%E9%87%91%E8%9E%8D%E8%82%A1-%E5%86%8D%E8%B6%81%E7%94%9C%E7%94%9C%E5%83%B9%E5%8A%A0%E7%A2%BC%E8%81%AF%E9%9B%BB-3%E5%A4%A9%E6%8C%B9%E6%B3%A843%E5%84%84-110000531.html",
-      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "summary": "[FTNN新聞網]記者陳宣穎／綜合報導台股加權指數今（27）日終場收在39,308.08點，上漲156.27點或0.4%，成交金額6,660.69億元，盤中最高只差152.75點即達年線39...",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 5,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "聯電(2303)‧今日熱門",
-        "聯電(晶圓代工)"
-      ]
-    },
-    {
-      "title": "〈第一金法說〉現金股利配發保底6成！一銀喊台股修正是買點 明年SWAP上看127億",
-      "link": "https://tw.stock.yahoo.com/news/%E7%AC%AC-%E9%87%91%E6%B3%95%E8%AA%AA-%E7%8F%BE%E9%87%91%E8%82%A1%E5%88%A9%E9%85%8D%E7%99%BC%E4%BF%9D%E5%BA%956%E6%88%90-%E9%8A%80%E5%96%8A%E5%8F%B0%E8%82%A1%E4%BF%AE%E6%AD%A3%E6%98%AF%E8%B2%B7%E9%BB%9E-%E6%98%8E%E5%B9%B4swap%E4%B8%8A%E7%9C%8B127%E5%84%84-104748701.html",
-      "published": "Fri, 27 Nov 2026 10:47:48 GMT",
-      "summary": "第一金控宣布未來以現金股利為主，原則上以現金配發率60%以上為目標。 估今年換匯交易收益可望達105億元，明年上看125億至127億元。 第一金證券與人壽截至9月底獲利達20億、6.5億元，非銀獲利占",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 5,
-      "direction": "利多",
-      "is_important": true,
-      "matched_keywords": [
-        "現金股利"
-      ],
-      "matched_stocks": [
-        "第一金(2892)‧今日熱門"
-      ]
-    },
-    {
-      "title": "台新新光總經理：暫不考慮上繳壽險子公司股利",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655595",
-      "published": "Fri, 27 Nov 2026 17:46:06 +0800",
-      "summary": "台新新光金控今天（27日）舉行法人說明會。台新新光金總經理林維俊表示，今年獲利比去年好很多，會與股東一起分享；至於公司股利有三大考量，包括「公司獲利」、「同業水準」、「維...…",
-      "source": "自由時報財經",
-      "score": 5,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [
-        "法人說明會"
-      ],
-      "matched_stocks": [
-        "台新新光金(2887)‧今日熱門"
-      ]
-    },
-    {
-      "title": "第一金看央行12月按兵不動 不排除「這情況」恐跟進升息",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655579",
-      "published": "Fri, 27 Nov 2026 17:34:46 +0800",
-      "summary": "第一金控（2892）今（27）日召開法人說明會，針對市場關注的利率動向，第一銀行副總經理廖文偉預估，美國聯準會（Fed）今年12月將再升息1碼，明年3月前不排除還有1碼的...…",
-      "source": "自由時報財經",
-      "score": 5,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [
-        "法人說明會"
-      ],
-      "matched_stocks": [
-        "第一金(2892)‧今日熱門"
-      ]
-    },
-    {
-      "title": "台股反彈「國家隊護盤」照樣猛！八大行庫再砸394億「連10買」台積電金額居冠、00406A張數稱王 ETF、個股清單一次看",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88-%E5%9C%8B%E5%AE%B6%E9%9A%8A%E8%AD%B7%E7%9B%A4-%E7%85%A7%E6%A8%A3%E7%8C%9B-%E5%85%AB%E5%A4%A7%E8%A1%8C%E5%BA%AB%E5%86%8D%E7%A0%B8394%E5%84%84-%E9%80%A310%E8%B2%B7-121100559.html",
-      "published": "Fri, 27 Nov 2026 12:11:00 GMT",
-      "summary": "受到美股感恩節休市及九合一選前觀望氣氛，雖然成交量低迷，但台股（27日）仍持續反彈，終場在台積電拉尾盤助攻下，上漲156.27點，收39,308.08點。三大法人合計賣超213.04億元，已連10賣，",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 3,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "主動中信台灣收益(00406A)‧今日熱門"
-      ]
-    },
-    {
-      "title": "個股評價》南亞加碼115億元擴產！搶攻AI高階玻纖布商機",
-      "link": "https://tw.news.yahoo.com/%E5%80%8B%E8%82%A1%E8%A9%95%E5%83%B9-%E5%8D%97%E4%BA%9E%E5%8A%A0%E7%A2%BC115%E5%84%84%E5%85%83%E6%93%B4%E7%94%A2-%E6%90%B6%E6%94%BBai%E9%AB%98%E9%9A%8E%E7%8E%BB%E7%BA%96%E5%B8%83%E5%95%86%E6%A9%9F-092302838.html",
-      "published": "Fri, 27 Nov 2026 09:23:02 GMT",
-      "summary": "[Newtalk新聞] 南亞受惠AI伺服器及高速網通需求持續升溫，帶動高階電子材料出貨成長，第三季營收、獲利表現亮眼，EPS更創下單季新高，10月營收也攀上近55個月高點，展現強勁成長動能。 以下是國",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 3,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "南亞(1303)‧今日熱門"
-      ]
-    },
-    {
-      "title": "一銀看台股下跌是機會　第一金法說媒體會曝房市、台美利率展望！",
-      "link": "https://tw.news.yahoo.com/%E9%8A%80%E7%9C%8B%E5%8F%B0%E8%82%A1%E4%B8%8B%E8%B7%8C%E6%98%AF%E6%A9%9F%E6%9C%83-%E7%AC%AC-%E9%87%91%E6%B3%95%E8%AA%AA%E5%AA%92%E9%AB%94%E6%9C%83%E6%9B%9D%E6%88%BF%E5%B8%82-%E5%8F%B0%E7%BE%8E%E5%88%A9%E7%8E%87%E5%B1%95%E6%9C%9B-090401364.html",
-      "published": "Fri, 27 Nov 2026 09:04:01 GMT",
-      "summary": "第一金控今天舉行法說媒體會，針對投資人關心的股利政策，副總莊淑娟說明，股利將以發放現金為主，配發率60％為目標，要看整體子公司盈餘上繳情況、業務發展需求、資本管理等，希望子公司成長，以對股東最好的方式",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 3,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "第一金(2892)‧今日熱門"
-      ]
-    },
-    {
-      "title": "友達華亞廠換買家！矽品197億接手 估處分利益104億",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655532",
-      "published": "Fri, 27 Nov 2026 17:07:21 +0800",
-      "summary": "面板大廠友達（2409）華亞廠出售案重新拍板。友達今日董事會通過，以新台幣197億元將位於桃園市龜山區華亞科技園區的廠房及土地，出售給日月光投控（3711）旗下封測大廠矽...…",
-      "source": "自由時報財經",
-      "score": 3,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "友達(2409)‧今日熱門"
-      ]
-    },
-    {
-      "title": "外資狠賣2818億最大苦主出爐！「這檔」單週倒貨15.65萬張 46萬股東傻眼",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5655542",
-      "published": "Fri, 27 Nov 2026 17:03:13 +0800",
-      "summary": "〔財經頻道／綜合報導〕台股週五（27日）又上演上沖下洗，所幸在台積電擺尾，終場指數收漲156點，雖然週線大漲3275點，但外資卻天天賣，狠砍2818億元，而擁有逾46萬股東的永豐金則成為最大苦主...…",
-      "source": "自由時報財經",
-      "score": 3,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "永豐金(2890)‧今日熱門"
-      ]
-    },
-    {
-      "title": "個股評價》台達電前三季賺贏去年全年 2027年EPS上看59元",
-      "link": "https://tw.news.yahoo.com/%E5%80%8B%E8%82%A1%E8%A9%95%E5%83%B9-%E5%8F%B0%E9%81%94%E9%9B%BB%E5%89%8D%E4%B8%89%E5%AD%A3%E8%B3%BA%E8%B4%8F%E5%8E%BB%E5%B9%B4%E5%85%A8%E5%B9%B4-2027%E5%B9%B4eps%E4%B8%8A%E7%9C%8B59%E5%85%83-094706467.html",
-      "published": "Fri, 27 Nov 2026 09:47:06 GMT",
-      "summary": "[Newtalk新聞] 台達電受惠AI資料中心需求持續強勁，第三季營收續創單季歷史新高，獲利同步成長，前三季EPS更已超越去年全年，10月營收再創單月歷史新高，展現AI商機帶動的強勁成長動能。 以下是",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 2,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
+        "2308(電源供應)",
         "台達電(電源供應)"
       ]
     },
     {
-      "title": "台積電擬在美布局第二座先進晶圓廠！美銀重申買進、目標價3260、隱含漲幅逾5成",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%93%AC%E5%9C%A8%E7%BE%8E%E5%B8%83%E5%B1%80%E7%AC%AC%E4%BA%8C%E5%BA%A7%E5%85%88%E9%80%B2%E6%99%B6%E5%9C%93%E5%BB%A0-%E7%BE%8E%E9%8A%80%E9%87%8D%E7%94%B3%E8%B2%B7%E9%80%B2-%E7%9B%AE%E6%A8%99%E5%83%B93260-%E9%9A%B1%E5%90%AB%E6%BC%B2%E5%B9%85%E9%80%BE5%E6%88%90-090003657.html",
-      "published": "Fri, 27 Nov 2026 09:00:03 GMT",
-      "summary": "美銀Haas Liu維持台積電「買進」，目標價3260元，看好估值具防禦空間。 台積電擬投資226億美元於德州新廠，鎖定2奈米以下製程，規劃2028年動工、2031年投產。 Liu稱AI營收與現金流支",
+      "title": "台股狂飆1811點！郭哲榮看好年底ETF甩尾行情：欽點「這2檔」補漲潛力股",
+      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%8B%82%E9%A3%861811%E9%BB%9E-%E9%83%AD%E5%93%B2%E6%A6%AE%E7%9C%8B%E5%A5%BD%E5%B9%B4%E5%BA%95etf%E7%94%A9%E5%B0%BE%E8%A1%8C%E6%83%85-%E6%AC%BD%E9%BB%9E-%E9%80%992%E6%AA%94-%E8%A3%9C%E6%BC%B2%E6%BD%9B%E5%8A%9B%E8%82%A1-200500972.html",
+      "published": "Mon, 30 Nov 2026 20:05:00 GMT",
+      "summary": "台股30日大漲1811點收41120點！摩爾投顧投資長郭哲榮揭3大利多助V型反轉，重申台股5萬點、台積電3000元目標，點名環球晶、聯電低檔浮現，並預警AI將推動簡訊OTP退場與金融資安商機。（記者唐",
       "source": "Yahoo奇摩股市-台股動態",
       "score": 2,
       "direction": "中性關注",
       "is_important": false,
       "matched_keywords": [],
       "matched_stocks": [
-        "3260(記憶體)"
+        "聯電(晶圓代工)"
       ]
     }
   ]
