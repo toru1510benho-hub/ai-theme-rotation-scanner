@@ -2637,5 +2637,54 @@
     "announce_date": "2026-11-26",
     "subject": "本公司取得廠務工程之相關資料",
     "is_conference": false
+  },
+  {
+    "code": "3017",
+    "name": "奇鋐",
+    "announce_date": "2026-12-01",
+    "subject": "本公司受邀參加「統一2026 Q4 全球展望冬季投資論壇」",
+    "is_conference": true
+  },
+  {
+    "code": "3017",
+    "name": "奇鋐",
+    "announce_date": "2026-12-01",
+    "subject": "本公司受邀參加「國泰證券Q4論壇」",
+    "is_conference": true
+  },
+  {
+    "code": "2337",
+    "name": "旺宏",
+    "announce_date": "2026-12-01",
+    "subject": "本公司訂購機器設備公告",
+    "is_conference": false
+  },
+  {
+    "code": "2356",
+    "name": "英業達",
+    "announce_date": "2026-12-01",
+    "subject": "(補充115/07/28公告)公告本公司董事會決議通過，擬自地委建廠房",
+    "is_conference": false
+  },
+  {
+    "code": "2308",
+    "name": "台達電",
+    "announce_date": "2026-12-01",
+    "subject": "本公司代子公司Delta International Holding Limited\r\nB.V.公告決議召集115年股東常會",
+    "is_conference": false
+  },
+  {
+    "code": "2308",
+    "name": "台達電",
+    "announce_date": "2026-12-01",
+    "subject": "本公司代子公司Delta International Holding Limited\r\nB.V.公告115年股東常會重要決議事項",
+    "is_conference": false
+  },
+  {
+    "code": "2408",
+    "name": "南亞科",
+    "announce_date": "2026-12-01",
+    "subject": "公告本公司取得使用權資產",
+    "is_conference": false
   }
 ]

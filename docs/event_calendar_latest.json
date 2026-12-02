@@ -1,12 +1,61 @@
 {
-  "generated_at": "2026-11-30T20:28:05.502401",
+  "generated_at": "2026-12-02T04:51:54.026633",
   "upcoming_fomc": [
     {
       "date": "2026-12-09",
-      "days_until": 9
+      "days_until": 7
     }
   ],
   "recent_company_events_14d": [
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "announce_date": "2026-12-01",
+      "subject": "本公司受邀參加「統一2026 Q4 全球展望冬季投資論壇」",
+      "is_conference": true
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "announce_date": "2026-12-01",
+      "subject": "本公司受邀參加「國泰證券Q4論壇」",
+      "is_conference": true
+    },
+    {
+      "code": "2337",
+      "name": "旺宏",
+      "announce_date": "2026-12-01",
+      "subject": "本公司訂購機器設備公告",
+      "is_conference": false
+    },
+    {
+      "code": "2356",
+      "name": "英業達",
+      "announce_date": "2026-12-01",
+      "subject": "(補充115/07/28公告)公告本公司董事會決議通過，擬自地委建廠房",
+      "is_conference": false
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "announce_date": "2026-12-01",
+      "subject": "本公司代子公司Delta International Holding Limited\r\nB.V.公告決議召集115年股東常會",
+      "is_conference": false
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "announce_date": "2026-12-01",
+      "subject": "本公司代子公司Delta International Holding Limited\r\nB.V.公告115年股東常會重要決議事項",
+      "is_conference": false
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "announce_date": "2026-12-01",
+      "subject": "公告本公司取得使用權資產",
+      "is_conference": false
+    },
     {
       "code": "2303",
       "name": "聯電",
@@ -208,90 +257,6 @@
       "name": "台達電",
       "announce_date": "2026-11-18",
       "subject": "本公司代子公司Delta Electronics Int'l (Singapore)\r\nPte. Ltd.公告現金股利除息基準日",
-      "is_conference": false
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "announce_date": "2026-11-17",
-      "subject": "公告更正本公司115年第三季合併財務報告iXBRL預收股款之\r\n約當發行股數申報資訊",
-      "is_conference": false
-    },
-    {
-      "code": "2303",
-      "name": "聯電",
-      "announce_date": "2026-11-17",
-      "subject": "本公司受邀參與法人說明會相關資訊",
-      "is_conference": true
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "announce_date": "2026-11-17",
-      "subject": "本公司受邀參加康和證券舉辦之2027年投資趨勢論壇",
-      "is_conference": true
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "announce_date": "2026-11-17",
-      "subject": "本公司受邀參加永豐金證券舉辦之線上座談會",
-      "is_conference": false
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "announce_date": "2026-11-17",
-      "subject": "本公司受邀參加花旗證券舉辦之台灣企業日",
-      "is_conference": false
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "announce_date": "2026-11-17",
-      "subject": "本公司受邀參加第一金證券舉辦之Q4投資論壇",
-      "is_conference": true
-    },
-    {
-      "code": "4977",
-      "name": "眾達-KY",
-      "announce_date": "2026-11-16",
-      "subject": "公告本公司財會主管異動",
-      "is_conference": false
-    },
-    {
-      "code": "2408",
-      "name": "南亞科",
-      "announce_date": "2026-11-16",
-      "subject": "本公司受邀參加Macquarie Taiwan Conference 2026",
-      "is_conference": true
-    },
-    {
-      "code": "6669",
-      "name": "緯穎",
-      "announce_date": "2026-11-16",
-      "subject": "公告本公司將於115年12月21日提前贖回第一次海外無擔保\r\n可轉換公司債(ISIN:XS2853493117)",
-      "is_conference": false
-    },
-    {
-      "code": "4977",
-      "name": "眾達-KY",
-      "announce_date": "2026-11-16",
-      "subject": "更正:代子公司PCL TECHNOLOGIES TRADING, INC.\r\n公告新增資金貸與金額達公開發行公司資金貸與及\r\n背書保證處理準則第二十二條第一項第三款之公告標準",
-      "is_conference": false
-    },
-    {
-      "code": "4977",
-      "name": "眾達-KY",
-      "announce_date": "2026-11-16",
-      "subject": "本公司115年第3季合併財務報告業經董事會決議通過",
-      "is_conference": false
-    },
-    {
-      "code": "2308",
-      "name": "台達電",
-      "announce_date": "2026-11-16",
-      "subject": "(補充公告)本公司代子公司Delta Electronics Int'l (Singapore) Pte. Ltd.\r\n公告董事會決議擬增資DEM",
       "is_conference": false
     }
   ],
