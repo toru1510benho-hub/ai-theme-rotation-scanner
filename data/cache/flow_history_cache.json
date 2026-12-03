@@ -8576,5 +8576,241 @@
       "foreign_net": 2461129,
       "trust_net": -7102155
     }
+  },
+  "2026-12-03": {
+    "6770": {
+      "foreign_net": 10368761,
+      "trust_net": 12000
+    },
+    "2337": {
+      "foreign_net": 5853850,
+      "trust_net": -90000
+    },
+    "2327": {
+      "foreign_net": 4891134,
+      "trust_net": -207000
+    },
+    "2344": {
+      "foreign_net": 2585341,
+      "trust_net": 22000
+    },
+    "2301": {
+      "foreign_net": 3307334,
+      "trust_net": 791000
+    },
+    "2356": {
+      "foreign_net": 4334325,
+      "trust_net": -744000
+    },
+    "2308": {
+      "foreign_net": 2545882,
+      "trust_net": 640000
+    },
+    "2303": {
+      "foreign_net": 4553138,
+      "trust_net": -3741000
+    },
+    "3006": {
+      "foreign_net": 2224471,
+      "trust_net": 65000
+    },
+    "3037": {
+      "foreign_net": 1953950,
+      "trust_net": 159000
+    },
+    "2382": {
+      "foreign_net": 2026066,
+      "trust_net": -121000
+    },
+    "6213": {
+      "foreign_net": 875805,
+      "trust_net": 235000
+    },
+    "3017": {
+      "foreign_net": 657524,
+      "trust_net": 153000
+    },
+    "2486": {
+      "foreign_net": 851161,
+      "trust_net": 0
+    },
+    "8046": {
+      "foreign_net": 3103057,
+      "trust_net": -2542000
+    },
+    "3450": {
+      "foreign_net": 1140245,
+      "trust_net": -390000
+    },
+    "4977": {
+      "foreign_net": 502249,
+      "trust_net": 0
+    },
+    "6669": {
+      "foreign_net": 290384,
+      "trust_net": 24000
+    },
+    "3026": {
+      "foreign_net": -167005,
+      "trust_net": 247000
+    },
+    "3008": {
+      "foreign_net": 132022,
+      "trust_net": -22000
+    },
+    "4967": {
+      "foreign_net": 110769,
+      "trust_net": -4000
+    },
+    "3653": {
+      "foreign_net": 10584,
+      "trust_net": -1000
+    },
+    "2059": {
+      "foreign_net": -12467,
+      "trust_net": 19000
+    },
+    "2375": {
+      "foreign_net": -68631,
+      "trust_net": 0
+    },
+    "6442": {
+      "foreign_net": -190378,
+      "trust_net": 0
+    },
+    "3231": {
+      "foreign_net": 2531839,
+      "trust_net": -3516000
+    },
+    "2368": {
+      "foreign_net": 1366934,
+      "trust_net": -2446000
+    },
+    "2492": {
+      "foreign_net": -1315705,
+      "trust_net": 0
+    },
+    "2408": {
+      "foreign_net": -1505711,
+      "trust_net": -573300
+    }
+  },
+  "2026-12-02": {
+    "3037": {
+      "foreign_net": 4090852,
+      "trust_net": -29495
+    },
+    "2301": {
+      "foreign_net": -3404560,
+      "trust_net": 5087211
+    },
+    "3006": {
+      "foreign_net": 749874,
+      "trust_net": 0
+    },
+    "2356": {
+      "foreign_net": 5577508,
+      "trust_net": -5186000
+    },
+    "2375": {
+      "foreign_net": 179352,
+      "trust_net": 0
+    },
+    "3017": {
+      "foreign_net": 24562,
+      "trust_net": 101876
+    },
+    "2486": {
+      "foreign_net": 69995,
+      "trust_net": 0
+    },
+    "2059": {
+      "foreign_net": 116470,
+      "trust_net": -134000
+    },
+    "4977": {
+      "foreign_net": -44247,
+      "trust_net": 0
+    },
+    "3008": {
+      "foreign_net": -14585,
+      "trust_net": -103034
+    },
+    "6442": {
+      "foreign_net": -237925,
+      "trust_net": 73000
+    },
+    "3653": {
+      "foreign_net": -359818,
+      "trust_net": 102000
+    },
+    "2382": {
+      "foreign_net": -1579365,
+      "trust_net": 1295973
+    },
+    "6669": {
+      "foreign_net": 1093121,
+      "trust_net": -1299185
+    },
+    "4967": {
+      "foreign_net": -202133,
+      "trust_net": 9000
+    },
+    "3450": {
+      "foreign_net": 144431,
+      "trust_net": -670000
+    },
+    "2408": {
+      "foreign_net": 2030619,
+      "trust_net": -2106730
+    },
+    "3231": {
+      "foreign_net": 337216,
+      "trust_net": -921143
+    },
+    "2327": {
+      "foreign_net": -795520,
+      "trust_net": 9287
+    },
+    "2308": {
+      "foreign_net": 1068435,
+      "trust_net": -2233214
+    },
+    "3026": {
+      "foreign_net": -1753828,
+      "trust_net": 0
+    },
+    "2368": {
+      "foreign_net": 855532,
+      "trust_net": -2741126
+    },
+    "2492": {
+      "foreign_net": -2327111,
+      "trust_net": 242000
+    },
+    "8046": {
+      "foreign_net": 1490242,
+      "trust_net": -4304080
+    },
+    "6213": {
+      "foreign_net": -4291146,
+      "trust_net": 430000
+    },
+    "2337": {
+      "foreign_net": -7714242,
+      "trust_net": -4000
+    },
+    "6770": {
+      "foreign_net": -9307736,
+      "trust_net": 59777
+    },
+    "2344": {
+      "foreign_net": -17532272,
+      "trust_net": -1463162
+    },
+    "2303": {
+      "foreign_net": -32951668,
+      "trust_net": 16067622
+    }
   }
 }
