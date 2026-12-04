@@ -1,12 +1,47 @@
 {
-  "generated_at": "2026-12-03T09:19:46.688196",
+  "generated_at": "2026-12-04T16:16:49.877102",
   "upcoming_fomc": [
     {
       "date": "2026-12-09",
-      "days_until": 6
+      "days_until": 5
     }
   ],
   "recent_company_events_14d": [
+    {
+      "code": "4977",
+      "name": "眾達-KY",
+      "announce_date": "2026-12-03",
+      "subject": "代子公司PCL (BVI), INC.公告新增資金貨與金額達\r\n「公開發行公司資金貸與及背書保證處理準則」第二\r\n十二條第一項第三款之公告標準。",
+      "is_conference": false
+    },
+    {
+      "code": "2337",
+      "name": "旺宏",
+      "announce_date": "2026-12-03",
+      "subject": "本公司受邀參加投資法人說明會",
+      "is_conference": true
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "announce_date": "2026-12-03",
+      "subject": "本公司取得不動產相關訊息",
+      "is_conference": false
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "announce_date": "2026-12-03",
+      "subject": "公告本公司取得機器設備",
+      "is_conference": false
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "announce_date": "2026-12-03",
+      "subject": "本公司受邀參加法人說明會之相關資訊",
+      "is_conference": true
+    },
     {
       "code": "2408",
       "name": "南亞科",
@@ -243,34 +278,6 @@
       "name": "一詮",
       "announce_date": "2026-11-23",
       "subject": "本公司有價證券於集中交易市場達公布注意交易資訊標準，\r\n故公布有關財務業務等重大訊息，以利投資人區別瞭解。",
-      "is_conference": false
-    },
-    {
-      "code": "2327",
-      "name": "國巨*",
-      "announce_date": "2026-11-19",
-      "subject": "本公司受邀參加由Citi舉辦之\"Citi's 2026 Taiwan Corporate Day\"",
-      "is_conference": false
-    },
-    {
-      "code": "2327",
-      "name": "國巨*",
-      "announce_date": "2026-11-19",
-      "subject": "代子公司奇力新電子股份有限公司公告\r\n董事會決議捐贈財團法人國巨基金會",
-      "is_conference": false
-    },
-    {
-      "code": "3008",
-      "name": "大立光",
-      "announce_date": "2026-11-19",
-      "subject": "公告本公司取得廠務工程及設備相關訊息",
-      "is_conference": false
-    },
-    {
-      "code": "2308",
-      "name": "台達電",
-      "announce_date": "2026-11-19",
-      "subject": "(補充公告)本公司代子公司Delta Energy Systems (Singapore) PTE. LTD.公告董事會\r\n決議擬增資DIN",
       "is_conference": false
     }
   ],
