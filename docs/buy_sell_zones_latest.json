@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:16:47.553757",
+  "generated_at": "2026-12-07T20:57:29.204170",
   "has_live_quotes": true,
   "themes": {
     "CPO/矽光子": [
@@ -7,37 +7,40 @@
         "code": "4979",
         "name": "華星光",
         "market": "TPEX",
-        "live_price": 338.5,
-        "change_pct": 1.35,
+        "live_price": 313.5,
+        "change_pct": -7.52,
         "zone": {
-          "latest_close": 334.0,
-          "ma5": 305.8,
-          "ma20": 317.75,
-          "bias_from_ma20_pct": 5.11,
-          "is_short_term_uptrend": false,
-          "buy_zone_low": 308.22,
-          "buy_zone_high": 327.28,
+          "latest_close": 338.5,
+          "ma5": 319.6,
+          "ma20": 318.82,
+          "bias_from_ma20_pct": 6.17,
+          "is_short_term_uptrend": true,
+          "buy_zone_low": 309.26,
+          "buy_zone_high": 328.39,
           "stop_loss_price": 249.9,
           "recent_low_20d": 255.0,
           "recent_high_20d": 396.0,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
+          "單日急殺-7.5%(趨勢未破+未破支撐),低接候選"
+        ]
       },
       {
         "code": "3363",
         "name": "上詮",
         "market": "TPEX",
-        "live_price": 303.0,
-        "change_pct": -6.05,
+        "live_price": 273.0,
+        "change_pct": -9.45,
         "zone": {
-          "latest_close": 322.0,
-          "ma5": 296.8,
-          "ma20": 317.25,
-          "bias_from_ma20_pct": 1.5,
+          "latest_close": 303.0,
+          "ma5": 305.3,
+          "ma20": 314.38,
+          "bias_from_ma20_pct": -3.62,
           "is_short_term_uptrend": false,
-          "buy_zone_low": 307.73,
-          "buy_zone_high": 326.77,
+          "buy_zone_low": 304.94,
+          "buy_zone_high": 323.81,
           "stop_loss_price": 240.1,
           "recent_low_20d": 245.0,
           "recent_high_20d": 411.0,
@@ -45,68 +48,70 @@
         },
         "tags": [
           "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-6.0%(未破支撐),低接候選"
+          "單日急殺-9.4%(未破支撐),低接候選"
         ]
       },
       {
         "code": "4977",
         "name": "眾達-KY",
         "market": "TSE",
-        "live_price": 136.5,
-        "change_pct": -5.86,
+        "live_price": 123.0,
+        "change_pct": -9.56,
         "zone": {
-          "latest_close": 144.0,
-          "ma5": 140.2,
-          "ma20": 163.15,
-          "bias_from_ma20_pct": -11.74,
+          "latest_close": 136.5,
+          "ma5": 141.3,
+          "ma20": 161.72,
+          "bias_from_ma20_pct": -15.6,
           "is_short_term_uptrend": false,
-          "buy_zone_low": 158.26,
-          "buy_zone_high": 168.04,
+          "buy_zone_low": 156.87,
+          "buy_zone_high": 166.58,
           "stop_loss_price": 128.38,
           "recent_low_20d": 131.0,
           "recent_high_20d": 197.0,
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-5.9%(未破支撐),低接候選"
+          "跌破停損參考價,建議出場",
+          "單日急殺-9.6%,但已破支撐/趨勢偏弱,留意但風險較高"
         ]
       },
       {
         "code": "3234",
         "name": "光環",
         "market": "TPEX",
-        "live_price": 135.5,
-        "change_pct": 0.37,
+        "live_price": 125.0,
+        "change_pct": -8.09,
         "zone": {
-          "latest_close": 135.0,
-          "ma5": 117.8,
-          "ma20": 119.43,
-          "bias_from_ma20_pct": 13.03,
-          "is_short_term_uptrend": false,
-          "buy_zone_low": 115.85,
-          "buy_zone_high": 123.02,
+          "latest_close": 135.5,
+          "ma5": 124.9,
+          "ma20": 120.46,
+          "bias_from_ma20_pct": 12.49,
+          "is_short_term_uptrend": true,
+          "buy_zone_low": 116.85,
+          "buy_zone_high": 124.07,
           "stop_loss_price": 96.24,
           "recent_low_20d": 98.2,
           "recent_high_20d": 144.5,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "單日急殺-8.1%(趨勢未破+未破支撐),低接候選"
+        ]
       },
       {
         "code": "3081",
         "name": "聯亞",
         "market": "TPEX",
-        "live_price": 1670.0,
-        "change_pct": -8.74,
+        "live_price": 1505.0,
+        "change_pct": -10.15,
         "zone": {
-          "latest_close": 1830.0,
-          "ma5": 1620.0,
-          "ma20": 1718.25,
-          "bias_from_ma20_pct": 6.5,
+          "latest_close": 1670.0,
+          "ma5": 1675.0,
+          "ma20": 1714.25,
+          "bias_from_ma20_pct": -2.58,
           "is_short_term_uptrend": false,
-          "buy_zone_low": 1666.7,
-          "buy_zone_high": 1769.8,
+          "buy_zone_low": 1662.82,
+          "buy_zone_high": 1765.68,
           "stop_loss_price": 1337.7,
           "recent_low_20d": 1365.0,
           "recent_high_20d": 2215.0,
@@ -114,99 +119,100 @@
         },
         "tags": [
           "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-8.7%(未破支撐),低接候選"
+          "單日急殺-10.2%(未破支撐),低接候選"
         ]
       },
       {
         "code": "3450",
         "name": "聯鈞",
         "market": "TSE",
-        "live_price": 312.0,
-        "change_pct": -4.59,
+        "live_price": 281.0,
+        "change_pct": -9.79,
         "zone": {
-          "latest_close": 327.0,
-          "ma5": 307.1,
-          "ma20": 312.55,
-          "bias_from_ma20_pct": 4.62,
-          "is_short_term_uptrend": false,
-          "buy_zone_low": 303.17,
-          "buy_zone_high": 321.93,
+          "latest_close": 312.0,
+          "ma5": 313.5,
+          "ma20": 312.7,
+          "bias_from_ma20_pct": -0.22,
+          "is_short_term_uptrend": true,
+          "buy_zone_low": 303.32,
+          "buy_zone_high": 322.08,
           "stop_loss_price": 251.86,
           "recent_low_20d": 257.0,
           "recent_high_20d": 372.0,
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望"
+          "單日急殺-9.8%(趨勢未破+未破支撐),低接候選"
         ]
       },
       {
         "code": "3163",
         "name": "波若威",
         "market": "TPEX",
-        "live_price": 415.5,
-        "change_pct": -5.78,
+        "live_price": 374.0,
+        "change_pct": -9.22,
         "zone": {
-          "latest_close": 441.0,
-          "ma5": 399.8,
-          "ma20": 409.15,
-          "bias_from_ma20_pct": 7.78,
-          "is_short_term_uptrend": false,
-          "buy_zone_low": 396.88,
-          "buy_zone_high": 421.42,
+          "latest_close": 415.5,
+          "ma5": 411.8,
+          "ma20": 410.18,
+          "bias_from_ma20_pct": 1.3,
+          "is_short_term_uptrend": true,
+          "buy_zone_low": 397.87,
+          "buy_zone_high": 422.48,
           "stop_loss_price": 315.56,
           "recent_low_20d": 322.0,
           "recent_high_20d": 506.0,
           "is_overheated": false
         },
         "tags": [
-          "單日急殺-5.8%(未破支撐),低接候選"
+          "單日急殺-9.2%(趨勢未破+未破支撐),低接候選"
         ]
       },
       {
         "code": "6442",
         "name": "光聖",
         "market": "TSE",
-        "live_price": 1115.0,
-        "change_pct": -7.08,
+        "live_price": 1005.0,
+        "change_pct": -7.8,
         "zone": {
-          "latest_close": 1200.0,
-          "ma5": 1084.2,
-          "ma20": 1038.1,
-          "bias_from_ma20_pct": 15.6,
+          "latest_close": 1115.0,
+          "ma5": 1118.0,
+          "ma20": 1043.6,
+          "bias_from_ma20_pct": 6.84,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 1006.96,
-          "buy_zone_high": 1069.24,
+          "buy_zone_low": 1012.29,
+          "buy_zone_high": 1074.91,
           "stop_loss_price": 846.72,
           "recent_low_20d": 864.0,
           "recent_high_20d": 1200.0,
-          "is_overheated": true
+          "is_overheated": false
         },
         "tags": [
-          "單日急殺-7.1%(趨勢未破+未破支撐),低接候選"
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
+          "單日急殺-7.8%(趨勢未破+未破支撐),低接候選"
         ]
       },
       {
         "code": "3008",
         "name": "大立光",
         "market": "TSE",
-        "live_price": 4425.0,
-        "change_pct": -4.63,
+        "live_price": 4105.0,
+        "change_pct": -7.44,
         "zone": {
-          "latest_close": 4650.0,
-          "ma5": 4527.0,
-          "ma20": 4510.0,
-          "bias_from_ma20_pct": 3.1,
+          "latest_close": 4425.0,
+          "ma5": 4565.0,
+          "ma20": 4507.25,
+          "bias_from_ma20_pct": -1.82,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 4374.7,
-          "buy_zone_high": 4645.3,
+          "buy_zone_low": 4372.03,
+          "buy_zone_high": 4642.47,
           "stop_loss_price": 3547.6,
           "recent_low_20d": 3620.0,
           "recent_high_20d": 5325.0,
           "is_overheated": false
         },
         "tags": [
-          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)"
+          "單日急殺-7.4%(趨勢未破+未破支撐),低接候選"
         ]
       }
     ],
@@ -215,37 +221,40 @@
         "code": "2408",
         "name": "南亞科",
         "market": "TSE",
-        "live_price": 358.5,
-        "change_pct": -2.85,
+        "live_price": 334.0,
+        "change_pct": -6.57,
         "zone": {
-          "latest_close": 369.0,
-          "ma5": 348.4,
-          "ma20": 335.77,
-          "bias_from_ma20_pct": 9.9,
+          "latest_close": 358.5,
+          "ma5": 358.5,
+          "ma20": 336.52,
+          "bias_from_ma20_pct": 6.53,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 325.7,
-          "buy_zone_high": 345.85,
+          "buy_zone_low": 326.43,
+          "buy_zone_high": 346.62,
           "stop_loss_price": 259.21,
           "recent_low_20d": 264.5,
           "recent_high_20d": 394.0,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
+          "單日急殺-6.6%(趨勢未破+未破支撐),低接候選"
+        ]
       },
       {
         "code": "3260",
         "name": "威剛",
         "market": "TPEX",
-        "live_price": 276.5,
-        "change_pct": -1.95,
+        "live_price": 269.0,
+        "change_pct": -3.24,
         "zone": {
-          "latest_close": 282.0,
-          "ma5": 279.8,
-          "ma20": 277.62,
-          "bias_from_ma20_pct": 1.58,
+          "latest_close": 276.5,
+          "ma5": 280.0,
+          "ma20": 276.48,
+          "bias_from_ma20_pct": 0.01,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 269.3,
-          "buy_zone_high": 285.95,
+          "buy_zone_low": 268.18,
+          "buy_zone_high": 284.77,
           "stop_loss_price": 230.79,
           "recent_low_20d": 235.5,
           "recent_high_20d": 305.0,
@@ -259,37 +268,39 @@
         "code": "2337",
         "name": "旺宏",
         "market": "TSE",
-        "live_price": 71.8,
-        "change_pct": -3.49,
+        "live_price": 66.9,
+        "change_pct": -6.69,
         "zone": {
-          "latest_close": 74.3,
-          "ma5": 71.0,
-          "ma20": 71.53,
-          "bias_from_ma20_pct": 3.88,
-          "is_short_term_uptrend": false,
-          "buy_zone_low": 69.38,
-          "buy_zone_high": 73.67,
+          "latest_close": 71.8,
+          "ma5": 72.28,
+          "ma20": 71.33,
+          "bias_from_ma20_pct": 0.67,
+          "is_short_term_uptrend": true,
+          "buy_zone_low": 69.19,
+          "buy_zone_high": 73.46,
           "stop_loss_price": 57.72,
           "recent_low_20d": 58.9,
           "recent_high_20d": 83.3,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "單日急殺-6.7%(趨勢未破+未破支撐),低接候選"
+        ]
       },
       {
         "code": "8299",
         "name": "群聯",
         "market": "TPEX",
-        "live_price": 1760.0,
-        "change_pct": -3.83,
+        "live_price": 1750.0,
+        "change_pct": -1.13,
         "zone": {
-          "latest_close": 1835.0,
-          "ma5": 1750.0,
-          "ma20": 1604.25,
-          "bias_from_ma20_pct": 14.38,
+          "latest_close": 1760.0,
+          "ma5": 1786.0,
+          "ma20": 1617.25,
+          "bias_from_ma20_pct": 8.83,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 1556.12,
-          "buy_zone_high": 1652.38,
+          "buy_zone_low": 1568.73,
+          "buy_zone_high": 1665.77,
           "stop_loss_price": 1293.6,
           "recent_low_20d": 1320.0,
           "recent_high_20d": 1835.0,
@@ -301,40 +312,43 @@
         "code": "3006",
         "name": "晶豪科",
         "market": "TSE",
-        "live_price": 214.0,
-        "change_pct": -3.6,
+        "live_price": 200.0,
+        "change_pct": -6.76,
         "zone": {
-          "latest_close": 221.0,
-          "ma5": 204.2,
-          "ma20": 205.82,
-          "bias_from_ma20_pct": 7.37,
-          "is_short_term_uptrend": false,
-          "buy_zone_low": 199.65,
-          "buy_zone_high": 212.0,
+          "latest_close": 214.0,
+          "ma5": 210.1,
+          "ma20": 206.15,
+          "bias_from_ma20_pct": 3.81,
+          "is_short_term_uptrend": true,
+          "buy_zone_low": 199.97,
+          "buy_zone_high": 212.33,
           "stop_loss_price": 168.07,
           "recent_low_20d": 171.5,
           "recent_high_20d": 235.0,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
+          "單日急殺-6.8%(趨勢未破+未破支撐),低接候選"
+        ]
       },
       {
         "code": "4967",
         "name": "十銓",
         "market": "TSE",
-        "live_price": 235.0,
-        "change_pct": -1.47,
+        "live_price": 224.5,
+        "change_pct": -4.87,
         "zone": {
-          "latest_close": 239.0,
+          "latest_close": 235.0,
           "ma5": 237.7,
-          "ma20": 243.38,
-          "bias_from_ma20_pct": -1.8,
+          "ma20": 241.72,
+          "bias_from_ma20_pct": -2.78,
           "is_short_term_uptrend": false,
-          "buy_zone_low": 236.07,
-          "buy_zone_high": 250.68,
+          "buy_zone_low": 234.47,
+          "buy_zone_high": 248.98,
           "stop_loss_price": 212.17,
           "recent_low_20d": 216.5,
-          "recent_high_20d": 268.0,
+          "recent_high_20d": 263.0,
           "is_overheated": false
         },
         "tags": [
@@ -345,22 +359,24 @@
         "code": "2344",
         "name": "華邦電",
         "market": "TSE",
-        "live_price": 118.0,
-        "change_pct": -1.26,
+        "live_price": 116.0,
+        "change_pct": 0.43,
         "zone": {
-          "latest_close": 120.0,
-          "ma5": 114.8,
-          "ma20": 113.41,
-          "bias_from_ma20_pct": 5.81,
+          "latest_close": 118.0,
+          "ma5": 117.6,
+          "ma20": 113.28,
+          "bias_from_ma20_pct": 4.16,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 110.01,
-          "buy_zone_high": 116.81,
+          "buy_zone_low": 109.89,
+          "buy_zone_high": 116.68,
           "stop_loss_price": 87.42,
           "recent_low_20d": 89.2,
           "recent_high_20d": 136.5,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)"
+        ]
       }
     ],
     "晶圓代工": [
@@ -368,16 +384,16 @@
         "code": "2303",
         "name": "聯電",
         "market": "TSE",
-        "live_price": 91.5,
-        "change_pct": -3.17,
+        "live_price": 87.1,
+        "change_pct": -4.5,
         "zone": {
-          "latest_close": 94.7,
-          "ma5": 92.3,
-          "ma20": 93.4,
-          "bias_from_ma20_pct": 1.4,
+          "latest_close": 91.5,
+          "ma5": 93.1,
+          "ma20": 93.37,
+          "bias_from_ma20_pct": -2.0,
           "is_short_term_uptrend": false,
-          "buy_zone_low": 90.59,
-          "buy_zone_high": 96.2,
+          "buy_zone_low": 90.57,
+          "buy_zone_high": 96.17,
           "stop_loss_price": 78.69,
           "recent_low_20d": 80.3,
           "recent_high_20d": 104.0,
@@ -391,13 +407,13 @@
         "code": "6770",
         "name": "力積電",
         "market": "TSE",
-        "live_price": 52.9,
-        "change_pct": -3.64,
+        "live_price": 49.55,
+        "change_pct": -6.16,
         "zone": {
-          "latest_close": 54.8,
-          "ma5": 53.36,
+          "latest_close": 52.9,
+          "ma5": 53.84,
           "ma20": 53.0,
-          "bias_from_ma20_pct": 3.4,
+          "bias_from_ma20_pct": -0.19,
           "is_short_term_uptrend": true,
           "buy_zone_low": 51.41,
           "buy_zone_high": 54.59,
@@ -407,7 +423,7 @@
           "is_overheated": false
         },
         "tags": [
-          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)"
+          "單日急殺-6.2%(趨勢未破+未破支撐),低接候選"
         ]
       }
     ],
@@ -416,106 +432,120 @@
         "code": "2327",
         "name": "國巨",
         "market": "TSE",
-        "live_price": 384.0,
-        "change_pct": -3.76,
+        "live_price": 360.5,
+        "change_pct": -6.0,
         "zone": {
-          "latest_close": 399.5,
-          "ma5": 375.5,
-          "ma20": 366.32,
-          "bias_from_ma20_pct": 9.06,
+          "latest_close": 384.0,
+          "ma5": 383.5,
+          "ma20": 366.82,
+          "bias_from_ma20_pct": 4.68,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 355.34,
-          "buy_zone_high": 377.31,
+          "buy_zone_low": 355.82,
+          "buy_zone_high": 377.83,
           "stop_loss_price": 290.08,
           "recent_low_20d": 296.0,
           "recent_high_20d": 424.5,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
+          "單日急殺-6.0%(趨勢未破+未破支撐),低接候選"
+        ]
       },
       {
         "code": "2492",
         "name": "華新科",
         "market": "TSE",
-        "live_price": 261.0,
-        "change_pct": -3.51,
+        "live_price": 235.0,
+        "change_pct": -10.31,
         "zone": {
-          "latest_close": 270.5,
-          "ma5": 241.1,
-          "ma20": 240.22,
-          "bias_from_ma20_pct": 12.6,
+          "latest_close": 261.0,
+          "ma5": 251.6,
+          "ma20": 240.35,
+          "bias_from_ma20_pct": 8.59,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 233.02,
-          "buy_zone_high": 247.43,
+          "buy_zone_low": 233.14,
+          "buy_zone_high": 247.56,
           "stop_loss_price": 183.75,
           "recent_low_20d": 187.5,
           "recent_high_20d": 288.5,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
+          "單日急殺-10.3%(趨勢未破+未破支撐),低接候選"
+        ]
       },
       {
         "code": "3026",
         "name": "禾伸堂",
         "market": "TSE",
-        "live_price": 466.0,
-        "change_pct": 1.41,
+        "live_price": 419.5,
+        "change_pct": -9.78,
         "zone": {
-          "latest_close": 459.5,
-          "ma5": 409.0,
-          "ma20": 422.75,
-          "bias_from_ma20_pct": 8.69,
-          "is_short_term_uptrend": false,
-          "buy_zone_low": 410.07,
-          "buy_zone_high": 435.43,
+          "latest_close": 466.0,
+          "ma5": 431.6,
+          "ma20": 422.27,
+          "bias_from_ma20_pct": 10.35,
+          "is_short_term_uptrend": true,
+          "buy_zone_low": 409.61,
+          "buy_zone_high": 434.94,
           "stop_loss_price": 317.52,
           "recent_low_20d": 324.0,
           "recent_high_20d": 561.0,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
+          "單日急殺-9.8%(趨勢未破+未破支撐),低接候選"
+        ]
       },
       {
         "code": "2375",
         "name": "智寶",
         "market": "TSE",
-        "live_price": 91.4,
-        "change_pct": -3.89,
+        "live_price": 83.4,
+        "change_pct": -8.75,
         "zone": {
-          "latest_close": 95.4,
-          "ma5": 90.5,
-          "ma20": 87.34,
-          "bias_from_ma20_pct": 9.23,
+          "latest_close": 91.4,
+          "ma5": 92.26,
+          "ma20": 87.58,
+          "bias_from_ma20_pct": 4.37,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 84.72,
-          "buy_zone_high": 89.96,
+          "buy_zone_low": 84.95,
+          "buy_zone_high": 90.2,
           "stop_loss_price": 68.31,
           "recent_low_20d": 69.7,
           "recent_high_20d": 101.5,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
+          "單日急殺-8.8%(趨勢未破+未破支撐),低接候選"
+        ]
       },
       {
         "code": "2486",
         "name": "一詮",
         "market": "TSE",
-        "live_price": 150.5,
-        "change_pct": -3.53,
+        "live_price": 137.0,
+        "change_pct": -8.67,
         "zone": {
-          "latest_close": 156.0,
-          "ma5": 146.7,
-          "ma20": 145.0,
-          "bias_from_ma20_pct": 7.59,
+          "latest_close": 150.5,
+          "ma5": 149.9,
+          "ma20": 145.28,
+          "bias_from_ma20_pct": 3.6,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 140.65,
-          "buy_zone_high": 149.35,
+          "buy_zone_low": 140.92,
+          "buy_zone_high": 149.63,
           "stop_loss_price": 112.21,
           "recent_low_20d": 114.5,
           "recent_high_20d": 176.0,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "單日急殺-8.7%(趨勢未破+未破支撐),低接候選"
+        ]
       }
     ],
     "AI伺服器組裝": [
@@ -523,16 +553,16 @@
         "code": "2382",
         "name": "廣達",
         "market": "TSE",
-        "live_price": 270.0,
-        "change_pct": -3.23,
+        "live_price": 262.0,
+        "change_pct": -2.96,
         "zone": {
-          "latest_close": 278.0,
-          "ma5": 276.7,
-          "ma20": 275.5,
-          "bias_from_ma20_pct": 0.91,
+          "latest_close": 270.0,
+          "ma5": 275.1,
+          "ma20": 274.48,
+          "bias_from_ma20_pct": -1.63,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 267.24,
-          "buy_zone_high": 283.76,
+          "buy_zone_low": 266.24,
+          "buy_zone_high": 282.71,
           "stop_loss_price": 246.96,
           "recent_low_20d": 252.0,
           "recent_high_20d": 298.5,
@@ -546,63 +576,63 @@
         "code": "6669",
         "name": "緯穎",
         "market": "TSE",
-        "live_price": 1550.0,
-        "change_pct": -6.06,
+        "live_price": 1440.0,
+        "change_pct": -6.49,
         "zone": {
-          "latest_close": 1640.0,
-          "ma5": 1652.0,
-          "ma20": 1554.25,
-          "bias_from_ma20_pct": 5.52,
+          "latest_close": 1550.0,
+          "ma5": 1628.0,
+          "ma20": 1554.0,
+          "bias_from_ma20_pct": -0.26,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 1507.62,
-          "buy_zone_high": 1600.88,
+          "buy_zone_low": 1507.38,
+          "buy_zone_high": 1600.62,
           "stop_loss_price": 1298.5,
           "recent_low_20d": 1325.0,
           "recent_high_20d": 1735.0,
           "is_overheated": false
         },
         "tags": [
-          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
-          "單日急殺-6.1%(趨勢未破+未破支撐),低接候選"
+          "單日急殺-6.5%(趨勢未破+未破支撐),低接候選"
         ]
       },
       {
         "code": "2356",
         "name": "英業達",
         "market": "TSE",
-        "live_price": 41.85,
-        "change_pct": -2.67,
+        "live_price": 39.45,
+        "change_pct": -5.73,
         "zone": {
-          "latest_close": 43.0,
-          "ma5": 42.29,
-          "ma20": 44.42,
-          "bias_from_ma20_pct": -3.2,
+          "latest_close": 41.85,
+          "ma5": 42.28,
+          "ma20": 43.88,
+          "bias_from_ma20_pct": -4.63,
           "is_short_term_uptrend": false,
-          "buy_zone_low": 43.09,
-          "buy_zone_high": 45.75,
+          "buy_zone_low": 42.57,
+          "buy_zone_high": 45.2,
           "stop_loss_price": 37.98,
           "recent_low_20d": 38.75,
           "recent_high_20d": 55.6,
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望"
+          "短均已跌破月線,回檔≠買點,先觀望",
+          "單日急殺-5.7%(未破支撐),低接候選"
         ]
       },
       {
         "code": "3231",
         "name": "緯創",
         "market": "TSE",
-        "live_price": 164.0,
-        "change_pct": -1.5,
+        "live_price": 157.0,
+        "change_pct": -4.27,
         "zone": {
-          "latest_close": 167.0,
-          "ma5": 165.6,
-          "ma20": 162.72,
-          "bias_from_ma20_pct": 2.63,
+          "latest_close": 164.0,
+          "ma5": 166.0,
+          "ma20": 162.93,
+          "bias_from_ma20_pct": 0.66,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 157.84,
-          "buy_zone_high": 167.61,
+          "buy_zone_low": 158.04,
+          "buy_zone_high": 167.81,
           "stop_loss_price": 144.06,
           "recent_low_20d": 147.0,
           "recent_high_20d": 174.5,
@@ -616,24 +646,23 @@
         "code": "2059",
         "name": "川湖",
         "market": "TSE",
-        "live_price": 7210.0,
-        "change_pct": -7.21,
+        "live_price": 6555.0,
+        "change_pct": -9.02,
         "zone": {
-          "latest_close": 7690.0,
-          "ma5": 7466.0,
-          "ma20": 7162.25,
-          "bias_from_ma20_pct": 7.37,
+          "latest_close": 7210.0,
+          "ma5": 7503.0,
+          "ma20": 7144.5,
+          "bias_from_ma20_pct": 0.92,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 6947.38,
-          "buy_zone_high": 7377.12,
+          "buy_zone_low": 6930.16,
+          "buy_zone_high": 7358.84,
           "stop_loss_price": 5243.0,
           "recent_low_20d": 5350.0,
           "recent_high_20d": 8730.0,
           "is_overheated": false
         },
         "tags": [
-          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
-          "單日急殺-7.2%(趨勢未破+未破支撐),低接候選"
+          "單日急殺-9.0%(趨勢未破+未破支撐),低接候選"
         ]
       }
     ],
@@ -642,39 +671,39 @@
         "code": "3017",
         "name": "奇鋐",
         "market": "TSE",
-        "live_price": 2855.0,
-        "change_pct": -6.24,
+        "live_price": 2570.0,
+        "change_pct": -9.82,
         "zone": {
-          "latest_close": 3045.0,
-          "ma5": 2920.0,
-          "ma20": 2698.75,
-          "bias_from_ma20_pct": 12.83,
+          "latest_close": 2855.0,
+          "ma5": 2930.0,
+          "ma20": 2726.0,
+          "bias_from_ma20_pct": 4.73,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 2617.79,
-          "buy_zone_high": 2779.71,
+          "buy_zone_low": 2644.22,
+          "buy_zone_high": 2807.78,
           "stop_loss_price": 2160.9,
           "recent_low_20d": 2205.0,
           "recent_high_20d": 3045.0,
           "is_overheated": false
         },
         "tags": [
-          "單日急殺-6.2%(趨勢未破+未破支撐),低接候選"
+          "單日急殺-9.8%(趨勢未破+未破支撐),低接候選"
         ]
       },
       {
         "code": "3324",
         "name": "雙鴻",
         "market": "TPEX",
-        "live_price": 920.0,
-        "change_pct": -6.31,
+        "live_price": 864.0,
+        "change_pct": -5.47,
         "zone": {
-          "latest_close": 983.0,
-          "ma5": 893.6,
-          "ma20": 970.85,
-          "bias_from_ma20_pct": 1.25,
+          "latest_close": 920.0,
+          "ma5": 917.4,
+          "ma20": 964.1,
+          "bias_from_ma20_pct": -4.57,
           "is_short_term_uptrend": false,
-          "buy_zone_low": 941.72,
-          "buy_zone_high": 999.98,
+          "buy_zone_low": 935.18,
+          "buy_zone_high": 993.02,
           "stop_loss_price": 761.46,
           "recent_low_20d": 777.0,
           "recent_high_20d": 1300.0,
@@ -682,30 +711,30 @@
         },
         "tags": [
           "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-6.3%(未破支撐),低接候選"
+          "單日急殺-5.5%(未破支撐),低接候選"
         ]
       },
       {
         "code": "3653",
         "name": "健策",
         "market": "TSE",
-        "live_price": 5100.0,
-        "change_pct": -5.99,
+        "live_price": 4590.0,
+        "change_pct": -10.0,
         "zone": {
-          "latest_close": 5415.0,
-          "ma5": 5194.0,
-          "ma20": 4891.25,
-          "bias_from_ma20_pct": 10.71,
+          "latest_close": 5100.0,
+          "ma5": 5237.0,
+          "ma20": 4885.0,
+          "bias_from_ma20_pct": 4.4,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 4744.51,
-          "buy_zone_high": 5037.99,
+          "buy_zone_low": 4738.45,
+          "buy_zone_high": 5031.55,
           "stop_loss_price": 3611.3,
           "recent_low_20d": 3685.0,
           "recent_high_20d": 6225.0,
           "is_overheated": false
         },
         "tags": [
-          "單日急殺-6.0%(趨勢未破+未破支撐),低接候選"
+          "單日急殺-10.0%(趨勢未破+未破支撐),低接候選"
         ]
       }
     ],
@@ -714,114 +743,118 @@
         "code": "3037",
         "name": "欣興",
         "market": "TSE",
-        "live_price": 788.0,
-        "change_pct": -4.37,
+        "live_price": 710.0,
+        "change_pct": -9.9,
         "zone": {
-          "latest_close": 826.0,
-          "ma5": 744.4,
-          "ma20": 700.65,
-          "bias_from_ma20_pct": 17.89,
+          "latest_close": 788.0,
+          "ma5": 772.8,
+          "ma20": 703.7,
+          "bias_from_ma20_pct": 11.98,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 679.63,
-          "buy_zone_high": 721.67,
+          "buy_zone_low": 682.59,
+          "buy_zone_high": 724.81,
           "stop_loss_price": 526.26,
           "recent_low_20d": 537.0,
           "recent_high_20d": 864.0,
-          "is_overheated": true
+          "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
+          "單日急殺-9.9%(趨勢未破+未破支撐),低接候選"
+        ]
       },
       {
         "code": "8046",
         "name": "南電",
         "market": "TSE",
-        "live_price": 750.0,
-        "change_pct": -4.09,
+        "live_price": 675.0,
+        "change_pct": -10.0,
         "zone": {
-          "latest_close": 787.0,
-          "ma5": 754.4,
-          "ma20": 809.55,
-          "bias_from_ma20_pct": -2.79,
+          "latest_close": 750.0,
+          "ma5": 761.8,
+          "ma20": 803.3,
+          "bias_from_ma20_pct": -6.64,
           "is_short_term_uptrend": false,
-          "buy_zone_low": 785.26,
-          "buy_zone_high": 833.84,
+          "buy_zone_low": 779.2,
+          "buy_zone_high": 827.4,
           "stop_loss_price": 616.42,
           "recent_low_20d": 629.0,
           "recent_high_20d": 1080.0,
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望"
+          "短均已跌破月線,回檔≠買點,先觀望",
+          "單日急殺-10.0%(未破支撐),低接候選"
         ]
       },
       {
         "code": "6274",
         "name": "台燿",
         "market": "TPEX",
-        "live_price": 828.0,
-        "change_pct": -3.94,
+        "live_price": 746.0,
+        "change_pct": -10.12,
         "zone": {
-          "latest_close": 862.0,
-          "ma5": 805.4,
-          "ma20": 829.4,
-          "bias_from_ma20_pct": 3.93,
+          "latest_close": 828.0,
+          "ma5": 819.2,
+          "ma20": 825.5,
+          "bias_from_ma20_pct": 0.3,
           "is_short_term_uptrend": false,
-          "buy_zone_low": 804.52,
-          "buy_zone_high": 854.28,
+          "buy_zone_low": 800.74,
+          "buy_zone_high": 850.26,
           "stop_loss_price": 610.54,
           "recent_low_20d": 623.0,
           "recent_high_20d": 1060.0,
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望"
+          "短均已跌破月線,回檔≠買點,先觀望",
+          "單日急殺-10.1%(未破支撐),低接候選"
         ]
       },
       {
         "code": "2368",
         "name": "金像電",
         "market": "TSE",
-        "live_price": 868.0,
-        "change_pct": -9.3,
+        "live_price": 782.0,
+        "change_pct": -10.01,
         "zone": {
-          "latest_close": 958.0,
-          "ma5": 963.4,
-          "ma20": 912.2,
-          "bias_from_ma20_pct": 5.02,
+          "latest_close": 868.0,
+          "ma5": 951.2,
+          "ma20": 914.95,
+          "bias_from_ma20_pct": -5.13,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 884.83,
-          "buy_zone_high": 939.57,
+          "buy_zone_low": 887.5,
+          "buy_zone_high": 942.4,
           "stop_loss_price": 696.78,
           "recent_low_20d": 711.0,
           "recent_high_20d": 1050.0,
           "is_overheated": false
         },
         "tags": [
-          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
-          "單日急殺-9.3%(趨勢未破+未破支撐),低接候選"
+          "單日急殺-10.0%(趨勢未破+未破支撐),低接候選"
         ]
       },
       {
         "code": "6213",
         "name": "聯茂",
         "market": "TSE",
-        "live_price": 586.0,
-        "change_pct": 3.35,
+        "live_price": 528.0,
+        "change_pct": -10.81,
         "zone": {
-          "latest_close": 567.0,
-          "ma5": 485.0,
-          "ma20": 467.8,
-          "bias_from_ma20_pct": 21.21,
+          "latest_close": 586.0,
+          "ma5": 519.0,
+          "ma20": 472.3,
+          "bias_from_ma20_pct": 24.07,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 453.77,
-          "buy_zone_high": 481.83,
+          "buy_zone_low": 458.13,
+          "buy_zone_high": 486.47,
           "stop_loss_price": 348.39,
           "recent_low_20d": 355.5,
-          "recent_high_20d": 580.0,
+          "recent_high_20d": 586.0,
           "is_overheated": true
         },
         "tags": [
-          "已逼近近20日高點且乖離過大,慎防追高/可分批停利"
+          "單日急殺-10.8%(趨勢未破+未破支撐),低接候選"
         ]
       }
     ],
@@ -830,44 +863,48 @@
         "code": "2308",
         "name": "台達電",
         "market": "TSE",
-        "live_price": 1200.0,
-        "change_pct": -2.83,
+        "live_price": 1080.0,
+        "change_pct": -10.0,
         "zone": {
-          "latest_close": 1235.0,
-          "ma5": 1163.0,
-          "ma20": 1123.25,
-          "bias_from_ma20_pct": 9.95,
+          "latest_close": 1200.0,
+          "ma5": 1178.0,
+          "ma20": 1130.5,
+          "bias_from_ma20_pct": 6.15,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 1089.55,
-          "buy_zone_high": 1156.95,
+          "buy_zone_low": 1096.59,
+          "buy_zone_high": 1164.41,
           "stop_loss_price": 882.0,
           "recent_low_20d": 900.0,
           "recent_high_20d": 1295.0,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
+          "單日急殺-10.0%(趨勢未破+未破支撐),低接候選"
+        ]
       },
       {
         "code": "2301",
         "name": "光寶科",
         "market": "TSE",
-        "live_price": 218.0,
-        "change_pct": -5.22,
+        "live_price": 206.0,
+        "change_pct": -5.5,
         "zone": {
-          "latest_close": 230.0,
-          "ma5": 212.1,
-          "ma20": 209.1,
-          "bias_from_ma20_pct": 10.0,
+          "latest_close": 218.0,
+          "ma5": 216.6,
+          "ma20": 210.1,
+          "bias_from_ma20_pct": 3.76,
           "is_short_term_uptrend": true,
-          "buy_zone_low": 202.83,
-          "buy_zone_high": 215.37,
+          "buy_zone_low": 203.8,
+          "buy_zone_high": 216.4,
           "stop_loss_price": 171.99,
           "recent_low_20d": 175.5,
           "recent_high_20d": 239.0,
           "is_overheated": false
         },
         "tags": [
-          "單日急殺-5.2%(趨勢未破+未破支撐),低接候選"
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)",
+          "單日急殺-5.5%(趨勢未破+未破支撐),低接候選"
         ]
       }
     ]

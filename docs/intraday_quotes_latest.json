@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-04T16:16:47.011210",
+  "generated_at": "2026-12-07T20:57:28.630956",
   "us_benchmarks": {
     "NVDA": {
       "name": "輝達",
-      "price": 137.76499938964844,
-      "prev_close": 149.8267,
-      "change_pct": -8.05
+      "price": 130.85499572753906,
+      "prev_close": 133.9907,
+      "change_pct": -2.34
     },
     "AMD": {
       "name": "超微",
-      "price": 446.6499938964844,
-      "prev_close": 490.29,
-      "change_pct": -8.9
+      "price": 428.4800109863281,
+      "prev_close": 443.0,
+      "change_pct": -3.28
     },
     "TSM": {
       "name": "台積電ADR",
-      "price": 358.239990234375,
-      "prev_close": 376.99,
-      "change_pct": -4.97
+      "price": 340.81500244140625,
+      "prev_close": 352.59,
+      "change_pct": -3.34
     },
     "^SOX": {
       "name": "費城半導體指數",
-      "price": 9364.8212890625,
-      "prev_close": 10008.3232421875,
-      "change_pct": -6.43
+      "price": 8982.9306640625,
+      "prev_close": 9361.0361328125,
+      "change_pct": -4.04
     },
     "^GSPC": {
       "name": "S&P500",
-      "price": 7319.10009765625,
-      "prev_close": 7406.41015625,
-      "change_pct": -1.18
+      "price": 7217.169921875,
+      "prev_close": 7297.06982421875,
+      "change_pct": -1.09
     },
     "^IXIC": {
       "name": "那斯達克綜合",
-      "price": 24231.30859375,
-      "prev_close": 24780.212890625,
-      "change_pct": -2.22
+      "price": 23806.7734375,
+      "prev_close": 24192.28515625,
+      "change_pct": -1.59
     }
   },
   "theme_ranking_by_change": [
     "記憶體",
-    "被動元件",
     "晶圓代工",
-    "ABF載板/PCB",
-    "電源供應",
     "AI伺服器組裝",
+    "電源供應",
+    "散熱",
+    "被動元件",
     "CPO/矽光子",
-    "散熱"
+    "ABF載板/PCB"
   ],
   "themes": {
     "CPO/矽光子": {
-      "avg_change_pct": -4.556666666666667,
+      "avg_change_pct": -8.78,
       "stocks": [
         {
           "code": "3081",
@@ -58,35 +58,22 @@
           "theme": "CPO/矽光子",
           "market": "TPEX",
           "symbol": "3081.TWO",
-          "price": 1670.0,
-          "prev_close": 1830.0,
-          "change_pct": -8.74,
+          "price": 1505.0,
+          "prev_close": 1675.0,
+          "change_pct": -10.15,
           "tags": [
             "盤中落後族群"
           ]
         },
         {
-          "code": "6442",
-          "name": "光聖",
+          "code": "3450",
+          "name": "聯鈞",
           "theme": "CPO/矽光子",
           "market": "TSE",
-          "symbol": "6442.TW",
-          "price": 1115.0,
-          "prev_close": 1200.0,
-          "change_pct": -7.08,
-          "tags": [
-            "盤中落後族群"
-          ]
-        },
-        {
-          "code": "3363",
-          "name": "上詮",
-          "theme": "CPO/矽光子",
-          "market": "TPEX",
-          "symbol": "3363.TWO",
-          "price": 303.0,
-          "prev_close": 322.5,
-          "change_pct": -6.05,
+          "symbol": "3450.TW",
+          "price": 281.0,
+          "prev_close": 311.5,
+          "change_pct": -9.79,
           "tags": [
             "盤中落後族群"
           ]
@@ -97,9 +84,22 @@
           "theme": "CPO/矽光子",
           "market": "TSE",
           "symbol": "4977.TW",
-          "price": 136.5,
-          "prev_close": 145.0,
-          "change_pct": -5.86,
+          "price": 123.0,
+          "prev_close": 136.0,
+          "change_pct": -9.56,
+          "tags": [
+            "盤中落後族群"
+          ]
+        },
+        {
+          "code": "3363",
+          "name": "上詮",
+          "theme": "CPO/矽光子",
+          "market": "TPEX",
+          "symbol": "3363.TWO",
+          "price": 273.0,
+          "prev_close": 301.5,
+          "change_pct": -9.45,
           "tags": [
             "盤中落後族群"
           ]
@@ -110,33 +110,9 @@
           "theme": "CPO/矽光子",
           "market": "TPEX",
           "symbol": "3163.TWO",
-          "price": 415.5,
-          "prev_close": 441.0,
-          "change_pct": -5.78,
-          "tags": [
-            "盤中落後族群"
-          ]
-        },
-        {
-          "code": "3008",
-          "name": "大立光",
-          "theme": "CPO/矽光子",
-          "market": "TSE",
-          "symbol": "3008.TW",
-          "price": 4425.0,
-          "prev_close": 4640.0,
-          "change_pct": -4.63,
-          "tags": []
-        },
-        {
-          "code": "3450",
-          "name": "聯鈞",
-          "theme": "CPO/矽光子",
-          "market": "TSE",
-          "symbol": "3450.TW",
-          "price": 312.0,
-          "prev_close": 327.0,
-          "change_pct": -4.59,
+          "price": 374.0,
+          "prev_close": 412.0,
+          "change_pct": -9.22,
           "tags": []
         },
         {
@@ -145,9 +121,20 @@
           "theme": "CPO/矽光子",
           "market": "TPEX",
           "symbol": "3234.TWO",
-          "price": 135.5,
-          "prev_close": 135.0,
-          "change_pct": 0.37,
+          "price": 125.0,
+          "prev_close": 136.0,
+          "change_pct": -8.09,
+          "tags": []
+        },
+        {
+          "code": "6442",
+          "name": "光聖",
+          "theme": "CPO/矽光子",
+          "market": "TSE",
+          "symbol": "6442.TW",
+          "price": 1005.0,
+          "prev_close": 1090.0,
+          "change_pct": -7.8,
           "tags": []
         },
         {
@@ -156,38 +143,36 @@
           "theme": "CPO/矽光子",
           "market": "TPEX",
           "symbol": "4979.TWO",
-          "price": 338.5,
-          "prev_close": 334.0,
-          "change_pct": 1.35,
+          "price": 313.5,
+          "prev_close": 339.0,
+          "change_pct": -7.52,
+          "tags": []
+        },
+        {
+          "code": "3008",
+          "name": "大立光",
+          "theme": "CPO/矽光子",
+          "market": "TSE",
+          "symbol": "3008.TW",
+          "price": 4105.0,
+          "prev_close": 4435.0,
+          "change_pct": -7.44,
           "tags": []
         }
       ]
     },
     "記憶體": {
-      "avg_change_pct": -2.6357142857142857,
+      "avg_change_pct": -4.118571428571429,
       "stocks": [
-        {
-          "code": "8299",
-          "name": "群聯",
-          "theme": "記憶體",
-          "market": "TPEX",
-          "symbol": "8299.TWO",
-          "price": 1760.0,
-          "prev_close": 1830.0,
-          "change_pct": -3.83,
-          "tags": [
-            "盤中落後族群"
-          ]
-        },
         {
           "code": "3006",
           "name": "晶豪科",
           "theme": "記憶體",
           "market": "TSE",
           "symbol": "3006.TW",
-          "price": 214.0,
-          "prev_close": 222.0,
-          "change_pct": -3.6,
+          "price": 200.0,
+          "prev_close": 214.5,
+          "change_pct": -6.76,
           "tags": [
             "盤中落後族群"
           ]
@@ -198,9 +183,9 @@
           "theme": "記憶體",
           "market": "TSE",
           "symbol": "2337.TW",
-          "price": 71.8,
-          "prev_close": 74.4000015258789,
-          "change_pct": -3.49,
+          "price": 66.9,
+          "prev_close": 71.69999694824219,
+          "change_pct": -6.69,
           "tags": [
             "盤中落後族群"
           ]
@@ -211,21 +196,12 @@
           "theme": "記憶體",
           "market": "TSE",
           "symbol": "2408.TW",
-          "price": 358.5,
-          "prev_close": 369.0,
-          "change_pct": -2.85,
-          "tags": []
-        },
-        {
-          "code": "3260",
-          "name": "威剛",
-          "theme": "記憶體",
-          "market": "TPEX",
-          "symbol": "3260.TWO",
-          "price": 276.5,
-          "prev_close": 282.0,
-          "change_pct": -1.95,
-          "tags": []
+          "price": 334.0,
+          "prev_close": 357.5,
+          "change_pct": -6.57,
+          "tags": [
+            "盤中落後族群"
+          ]
         },
         {
           "code": "4967",
@@ -233,9 +209,33 @@
           "theme": "記憶體",
           "market": "TSE",
           "symbol": "4967.TW",
-          "price": 235.0,
-          "prev_close": 238.5,
-          "change_pct": -1.47,
+          "price": 224.5,
+          "prev_close": 236.0,
+          "change_pct": -4.87,
+          "tags": [
+            "盤中落後族群"
+          ]
+        },
+        {
+          "code": "3260",
+          "name": "威剛",
+          "theme": "記憶體",
+          "market": "TPEX",
+          "symbol": "3260.TWO",
+          "price": 269.0,
+          "prev_close": 278.0,
+          "change_pct": -3.24,
+          "tags": []
+        },
+        {
+          "code": "8299",
+          "name": "群聯",
+          "theme": "記憶體",
+          "market": "TPEX",
+          "symbol": "8299.TWO",
+          "price": 1750.0,
+          "prev_close": 1770.0,
+          "change_pct": -1.13,
           "tags": []
         },
         {
@@ -244,15 +244,15 @@
           "theme": "記憶體",
           "market": "TSE",
           "symbol": "2344.TW",
-          "price": 118.0,
-          "prev_close": 119.5,
-          "change_pct": -1.26,
+          "price": 116.0,
+          "prev_close": 115.5,
+          "change_pct": 0.43,
           "tags": []
         }
       ]
     },
     "晶圓代工": {
-      "avg_change_pct": -3.4050000000000002,
+      "avg_change_pct": -5.33,
       "stocks": [
         {
           "code": "6770",
@@ -260,10 +260,12 @@
           "theme": "晶圓代工",
           "market": "TSE",
           "symbol": "6770.TW",
-          "price": 52.9,
-          "prev_close": 54.900001525878906,
-          "change_pct": -3.64,
-          "tags": []
+          "price": 49.55,
+          "prev_close": 52.79999923706055,
+          "change_pct": -6.16,
+          "tags": [
+            "盤中落後族群"
+          ]
         },
         {
           "code": "2303",
@@ -271,64 +273,25 @@
           "theme": "晶圓代工",
           "market": "TSE",
           "symbol": "2303.TW",
-          "price": 91.5,
-          "prev_close": 94.5,
-          "change_pct": -3.17,
+          "price": 87.1,
+          "prev_close": 91.19999694824219,
+          "change_pct": -4.5,
           "tags": []
         }
       ]
     },
     "被動元件": {
-      "avg_change_pct": -2.6559999999999997,
+      "avg_change_pct": -8.702,
       "stocks": [
-        {
-          "code": "2375",
-          "name": "智寶",
-          "theme": "被動元件",
-          "market": "TSE",
-          "symbol": "2375.TW",
-          "price": 91.4,
-          "prev_close": 95.0999984741211,
-          "change_pct": -3.89,
-          "tags": [
-            "盤中落後族群"
-          ]
-        },
-        {
-          "code": "2327",
-          "name": "國巨",
-          "theme": "被動元件",
-          "market": "TSE",
-          "symbol": "2327.TW",
-          "price": 384.0,
-          "prev_close": 399.0,
-          "change_pct": -3.76,
-          "tags": [
-            "盤中落後族群"
-          ]
-        },
-        {
-          "code": "2486",
-          "name": "一詮",
-          "theme": "被動元件",
-          "market": "TSE",
-          "symbol": "2486.TW",
-          "price": 150.5,
-          "prev_close": 156.0,
-          "change_pct": -3.53,
-          "tags": [
-            "盤中落後族群"
-          ]
-        },
         {
           "code": "2492",
           "name": "華新科",
           "theme": "被動元件",
           "market": "TSE",
           "symbol": "2492.TW",
-          "price": 261.0,
-          "prev_close": 270.5,
-          "change_pct": -3.51,
+          "price": 235.0,
+          "prev_close": 262.0,
+          "change_pct": -10.31,
           "tags": [
             "盤中落後族群"
           ]
@@ -339,15 +302,50 @@
           "theme": "被動元件",
           "market": "TSE",
           "symbol": "3026.TW",
-          "price": 466.0,
-          "prev_close": 459.5,
-          "change_pct": 1.41,
+          "price": 419.5,
+          "prev_close": 465.0,
+          "change_pct": -9.78,
+          "tags": [
+            "盤中落後族群"
+          ]
+        },
+        {
+          "code": "2375",
+          "name": "智寶",
+          "theme": "被動元件",
+          "market": "TSE",
+          "symbol": "2375.TW",
+          "price": 83.4,
+          "prev_close": 91.4000015258789,
+          "change_pct": -8.75,
+          "tags": []
+        },
+        {
+          "code": "2486",
+          "name": "一詮",
+          "theme": "被動元件",
+          "market": "TSE",
+          "symbol": "2486.TW",
+          "price": 137.0,
+          "prev_close": 150.0,
+          "change_pct": -8.67,
+          "tags": []
+        },
+        {
+          "code": "2327",
+          "name": "國巨",
+          "theme": "被動元件",
+          "market": "TSE",
+          "symbol": "2327.TW",
+          "price": 360.5,
+          "prev_close": 383.5,
+          "change_pct": -6.0,
           "tags": []
         }
       ]
     },
     "AI伺服器組裝": {
-      "avg_change_pct": -4.1339999999999995,
+      "avg_change_pct": -5.694,
       "stocks": [
         {
           "code": "2059",
@@ -355,9 +353,9 @@
           "theme": "AI伺服器組裝",
           "market": "TSE",
           "symbol": "2059.TW",
-          "price": 7210.0,
-          "prev_close": 7770.0,
-          "change_pct": -7.21,
+          "price": 6555.0,
+          "prev_close": 7205.0,
+          "change_pct": -9.02,
           "tags": [
             "盤中落後族群"
           ]
@@ -368,23 +366,12 @@
           "theme": "AI伺服器組裝",
           "market": "TSE",
           "symbol": "6669.TW",
-          "price": 1550.0,
-          "prev_close": 1650.0,
-          "change_pct": -6.06,
+          "price": 1440.0,
+          "prev_close": 1540.0,
+          "change_pct": -6.49,
           "tags": [
             "盤中落後族群"
           ]
-        },
-        {
-          "code": "2382",
-          "name": "廣達",
-          "theme": "AI伺服器組裝",
-          "market": "TSE",
-          "symbol": "2382.TW",
-          "price": 270.0,
-          "prev_close": 279.0,
-          "change_pct": -3.23,
-          "tags": []
         },
         {
           "code": "2356",
@@ -392,9 +379,9 @@
           "theme": "AI伺服器組裝",
           "market": "TSE",
           "symbol": "2356.TW",
-          "price": 41.85,
-          "prev_close": 43.0,
-          "change_pct": -2.67,
+          "price": 39.45,
+          "prev_close": 41.849998474121094,
+          "change_pct": -5.73,
           "tags": []
         },
         {
@@ -403,26 +390,39 @@
           "theme": "AI伺服器組裝",
           "market": "TSE",
           "symbol": "3231.TW",
-          "price": 164.0,
-          "prev_close": 166.5,
-          "change_pct": -1.5,
+          "price": 157.0,
+          "prev_close": 164.0,
+          "change_pct": -4.27,
+          "tags": []
+        },
+        {
+          "code": "2382",
+          "name": "廣達",
+          "theme": "AI伺服器組裝",
+          "market": "TSE",
+          "symbol": "2382.TW",
+          "price": 262.0,
+          "prev_close": 270.0,
+          "change_pct": -2.96,
           "tags": []
         }
       ]
     },
     "散熱": {
-      "avg_change_pct": -6.18,
+      "avg_change_pct": -8.43,
       "stocks": [
         {
-          "code": "3324",
-          "name": "雙鴻",
+          "code": "3653",
+          "name": "健策",
           "theme": "散熱",
-          "market": "TPEX",
-          "symbol": "3324.TWO",
-          "price": 920.0,
-          "prev_close": 982.0,
-          "change_pct": -6.31,
-          "tags": []
+          "market": "TSE",
+          "symbol": "3653.TW",
+          "price": 4590.0,
+          "prev_close": 5100.0,
+          "change_pct": -10.0,
+          "tags": [
+            "盤中落後族群"
+          ]
         },
         {
           "code": "3017",
@@ -430,63 +430,41 @@
           "theme": "散熱",
           "market": "TSE",
           "symbol": "3017.TW",
-          "price": 2855.0,
-          "prev_close": 3045.0,
-          "change_pct": -6.24,
-          "tags": []
+          "price": 2570.0,
+          "prev_close": 2850.0,
+          "change_pct": -9.82,
+          "tags": [
+            "盤中落後族群"
+          ]
         },
         {
-          "code": "3653",
-          "name": "健策",
+          "code": "3324",
+          "name": "雙鴻",
           "theme": "散熱",
-          "market": "TSE",
-          "symbol": "3653.TW",
-          "price": 5100.0,
-          "prev_close": 5425.0,
-          "change_pct": -5.99,
+          "market": "TPEX",
+          "symbol": "3324.TWO",
+          "price": 864.0,
+          "prev_close": 914.0,
+          "change_pct": -5.47,
           "tags": []
         }
       ]
     },
     "ABF載板/PCB": {
-      "avg_change_pct": -3.6700000000000004,
+      "avg_change_pct": -10.168000000000001,
       "stocks": [
         {
-          "code": "2368",
-          "name": "金像電",
+          "code": "6213",
+          "name": "聯茂",
           "theme": "ABF載板/PCB",
           "market": "TSE",
-          "symbol": "2368.TW",
-          "price": 868.0,
-          "prev_close": 957.0,
-          "change_pct": -9.3,
+          "symbol": "6213.TW",
+          "price": 528.0,
+          "prev_close": 592.0,
+          "change_pct": -10.81,
           "tags": [
             "盤中落後族群"
           ]
-        },
-        {
-          "code": "3037",
-          "name": "欣興",
-          "theme": "ABF載板/PCB",
-          "market": "TSE",
-          "symbol": "3037.TW",
-          "price": 788.0,
-          "prev_close": 824.0,
-          "change_pct": -4.37,
-          "tags": [
-            "盤中落後族群"
-          ]
-        },
-        {
-          "code": "8046",
-          "name": "南電",
-          "theme": "ABF載板/PCB",
-          "market": "TSE",
-          "symbol": "8046.TW",
-          "price": 750.0,
-          "prev_close": 782.0,
-          "change_pct": -4.09,
-          "tags": []
         },
         {
           "code": "6274",
@@ -494,49 +472,71 @@
           "theme": "ABF載板/PCB",
           "market": "TPEX",
           "symbol": "6274.TWO",
-          "price": 828.0,
-          "prev_close": 862.0,
-          "change_pct": -3.94,
+          "price": 746.0,
+          "prev_close": 830.0,
+          "change_pct": -10.12,
           "tags": []
         },
         {
-          "code": "6213",
-          "name": "聯茂",
+          "code": "2368",
+          "name": "金像電",
           "theme": "ABF載板/PCB",
           "market": "TSE",
-          "symbol": "6213.TW",
-          "price": 586.0,
-          "prev_close": 567.0,
-          "change_pct": 3.35,
+          "symbol": "2368.TW",
+          "price": 782.0,
+          "prev_close": 869.0,
+          "change_pct": -10.01,
+          "tags": []
+        },
+        {
+          "code": "8046",
+          "name": "南電",
+          "theme": "ABF載板/PCB",
+          "market": "TSE",
+          "symbol": "8046.TW",
+          "price": 675.0,
+          "prev_close": 750.0,
+          "change_pct": -10.0,
+          "tags": []
+        },
+        {
+          "code": "3037",
+          "name": "欣興",
+          "theme": "ABF載板/PCB",
+          "market": "TSE",
+          "symbol": "3037.TW",
+          "price": 710.0,
+          "prev_close": 788.0,
+          "change_pct": -9.9,
           "tags": []
         }
       ]
     },
     "電源供應": {
-      "avg_change_pct": -4.025,
+      "avg_change_pct": -7.75,
       "stocks": [
-        {
-          "code": "2301",
-          "name": "光寶科",
-          "theme": "電源供應",
-          "market": "TSE",
-          "symbol": "2301.TW",
-          "price": 218.0,
-          "prev_close": 230.0,
-          "change_pct": -5.22,
-          "tags": [
-            "盤中落後族群"
-          ]
-        },
         {
           "code": "2308",
           "name": "台達電",
           "theme": "電源供應",
           "market": "TSE",
           "symbol": "2308.TW",
-          "price": 1200.0,
-          "prev_close": 1235.0,
-          "change_pct": -2.83,
+          "price": 1080.0,
+          "prev_close": 1200.0,
+          "change_pct": -10.0,
+          "tags": [
+            "盤中落後族群"
+          ]
+        },
+        {
+          "code": "2301",
+          "name": "光寶科",
+          "theme": "電源供應",
+          "market": "TSE",
+          "symbol": "2301.TW",
+          "price": 206.0,
+          "prev_close": 218.0,
+          "change_pct": -5.5,
           "tags": []
         }
       ]
