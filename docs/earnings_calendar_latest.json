@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T20:57:35.646620",
+  "generated_at": "2026-12-08T19:41:20.796596",
   "note": "法定申報截止日(一般產業,不含金融業),不是個股實際公布日預測——多數公司會提前公布。",
   "upcoming_deadlines": [
     {
       "date": "2027-03-31",
       "label": "年報",
       "period": "2026年報",
-      "days_until": 114
+      "days_until": 113
     },
     {
       "date": "2027-05-15",
       "label": "Q1季報",
       "period": "2027第1季",
-      "days_until": 159
+      "days_until": 158
     }
   ],
   "stocks": [

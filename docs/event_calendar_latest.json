@@ -1,12 +1,47 @@
 {
-  "generated_at": "2026-12-07T20:57:31.114433",
+  "generated_at": "2026-12-08T19:41:17.167410",
   "upcoming_fomc": [
     {
       "date": "2026-12-09",
-      "days_until": 2
+      "days_until": 1
     }
   ],
   "recent_company_events_14d": [
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "announce_date": "2026-12-07",
+      "subject": "澄清115/12/07經濟日報報導",
+      "is_conference": false
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "announce_date": "2026-12-07",
+      "subject": "說明1205媒體報導",
+      "is_conference": false
+    },
+    {
+      "code": "6213",
+      "name": "聯茂",
+      "announce_date": "2026-12-07",
+      "subject": "本公司受邀參加野村證券舉辦之台灣企業日",
+      "is_conference": false
+    },
+    {
+      "code": "6213",
+      "name": "聯茂",
+      "announce_date": "2026-12-07",
+      "subject": "本公司有價證券於集中交易市場達公布注意交易資訊標準\r\n故公布相關財務業務等重大訊息，以利投資人區別瞭解。",
+      "is_conference": false
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "announce_date": "2026-12-07",
+      "subject": "本公司代子公司台達電子(重慶)有限公司公告向關係人取得供營業使用之設備",
+      "is_conference": false
+    },
     {
       "code": "4977",
       "name": "眾達-KY",
@@ -264,20 +299,6 @@
       "name": "華邦電",
       "announce_date": "2026-11-24",
       "subject": "公告本公司國內第五次無擔保轉換公司債收足債款",
-      "is_conference": false
-    },
-    {
-      "code": "2327",
-      "name": "國巨*",
-      "announce_date": "2026-11-23",
-      "subject": "本公司受邀參加由台新證券舉辦之\"台新2026年第四季全球投資論壇\"",
-      "is_conference": true
-    },
-    {
-      "code": "2486",
-      "name": "一詮",
-      "announce_date": "2026-11-23",
-      "subject": "本公司有價證券於集中交易市場達公布注意交易資訊標準，\r\n故公布有關財務業務等重大訊息，以利投資人區別瞭解。",
       "is_conference": false
     }
   ],
