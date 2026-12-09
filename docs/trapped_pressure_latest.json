@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:41:15.037588",
+  "generated_at": "2026-12-09T22:41:13.217210",
   "themes": {
     "CPO/矽光子": [
       {
@@ -7,14 +7,14 @@
         "name": "華星光",
         "market": "TPEX",
         "zone": {
-          "trapped_zone_price": 585.05,
-          "latest_close": 313.5,
-          "distance_pct": 86.62,
-          "qualifying_days": 10,
+          "trapped_zone_price": 581.86,
+          "latest_close": 338.5,
+          "distance_pct": 71.89,
+          "qualifying_days": 8,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+86.6%,暫不是主要壓力"
+          "距離套牢區還有+71.9%,暫不是主要壓力"
         ]
       },
       {
@@ -22,14 +22,14 @@
         "name": "上詮",
         "market": "TPEX",
         "zone": {
-          "trapped_zone_price": 652.28,
-          "latest_close": 273.0,
-          "distance_pct": 138.93,
-          "qualifying_days": 7,
+          "trapped_zone_price": 625.77,
+          "latest_close": 274.5,
+          "distance_pct": 127.97,
+          "qualifying_days": 5,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+138.9%,暫不是主要壓力"
+          "距離套牢區還有+128.0%,暫不是主要壓力"
         ]
       },
       {
@@ -38,13 +38,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 185.03,
-          "latest_close": 123.0,
-          "distance_pct": 50.43,
+          "latest_close": 126.5,
+          "distance_pct": 46.27,
           "qualifying_days": 14,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+50.4%,暫不是主要壓力"
+          "距離套牢區還有+46.3%,暫不是主要壓力"
         ]
       },
       {
@@ -52,14 +52,14 @@
         "name": "光環",
         "market": "TPEX",
         "zone": {
-          "trapped_zone_price": 183.43,
-          "latest_close": 125.0,
-          "distance_pct": 46.74,
-          "qualifying_days": 15,
+          "trapped_zone_price": 181.73,
+          "latest_close": 128.0,
+          "distance_pct": 41.97,
+          "qualifying_days": 13,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+46.7%,暫不是主要壓力"
+          "距離套牢區還有+42.0%,暫不是主要壓力"
         ]
       },
       {
@@ -67,14 +67,14 @@
         "name": "聯亞",
         "market": "TPEX",
         "zone": {
-          "trapped_zone_price": 2814.15,
-          "latest_close": 1505.0,
-          "distance_pct": 86.99,
-          "qualifying_days": 10,
+          "trapped_zone_price": 2819.6,
+          "latest_close": 1695.0,
+          "distance_pct": 66.35,
+          "qualifying_days": 8,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+87.0%,暫不是主要壓力"
+          "距離套牢區還有+66.3%,暫不是主要壓力"
         ]
       },
       {
@@ -83,13 +83,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 518.06,
-          "latest_close": 281.0,
-          "distance_pct": 84.36,
+          "latest_close": 288.0,
+          "distance_pct": 79.88,
           "qualifying_days": 15,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+84.4%,暫不是主要壓力"
+          "距離套牢區還有+79.9%,暫不是主要壓力"
         ]
       },
       {
@@ -97,14 +97,14 @@
         "name": "波若威",
         "market": "TPEX",
         "zone": {
-          "trapped_zone_price": 704.22,
-          "latest_close": 374.0,
-          "distance_pct": 88.29,
-          "qualifying_days": 5,
+          "trapped_zone_price": 700.19,
+          "latest_close": 418.5,
+          "distance_pct": 67.31,
+          "qualifying_days": 4,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+88.3%,暫不是主要壓力"
+          "距離套牢區還有+67.3%,暫不是主要壓力"
         ]
       },
       {
@@ -112,14 +112,14 @@
         "name": "光聖",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 1725.96,
-          "latest_close": 1005.0,
-          "distance_pct": 71.74,
-          "qualifying_days": 8,
+          "trapped_zone_price": 1700.8,
+          "latest_close": 1000.0,
+          "distance_pct": 70.08,
+          "qualifying_days": 7,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+71.7%,暫不是主要壓力"
+          "距離套牢區還有+70.1%,暫不是主要壓力"
         ]
       },
       {
@@ -128,13 +128,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 6632.45,
-          "latest_close": 4105.0,
-          "distance_pct": 61.57,
+          "latest_close": 4290.0,
+          "distance_pct": 54.6,
           "qualifying_days": 10,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+61.6%,暫不是主要壓力"
+          "距離套牢區還有+54.6%,暫不是主要壓力"
         ]
       }
     ],
@@ -145,13 +145,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 493.92,
-          "latest_close": 334.0,
-          "distance_pct": 47.88,
+          "latest_close": 314.5,
+          "distance_pct": 57.05,
           "qualifying_days": 8,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+47.9%,暫不是主要壓力"
+          "距離套牢區還有+57.0%,暫不是主要壓力"
         ]
       },
       {
@@ -159,14 +159,14 @@
         "name": "威剛",
         "market": "TPEX",
         "zone": {
-          "trapped_zone_price": 366.55,
+          "trapped_zone_price": 358.64,
           "latest_close": 269.0,
-          "distance_pct": 36.27,
-          "qualifying_days": 5,
+          "distance_pct": 33.32,
+          "qualifying_days": 4,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+36.3%,暫不是主要壓力"
+          "距離套牢區還有+33.3%,暫不是主要壓力"
         ]
       },
       {
@@ -175,13 +175,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 106.64,
-          "latest_close": 66.9,
-          "distance_pct": 59.4,
+          "latest_close": 65.5,
+          "distance_pct": 62.81,
           "qualifying_days": 5,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+59.4%,暫不是主要壓力"
+          "距離套牢區還有+62.8%,暫不是主要壓力"
         ]
       },
       {
@@ -190,13 +190,13 @@
         "market": "TPEX",
         "zone": {
           "trapped_zone_price": 2112.44,
-          "latest_close": 1750.0,
-          "distance_pct": 20.71,
+          "latest_close": 1645.0,
+          "distance_pct": 28.42,
           "qualifying_days": 5,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+20.7%,暫不是主要壓力"
+          "距離套牢區還有+28.4%,暫不是主要壓力"
         ]
       },
       {
@@ -204,14 +204,14 @@
         "name": "晶豪科",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 287.21,
-          "latest_close": 200.0,
-          "distance_pct": 43.6,
+          "trapped_zone_price": 279.82,
+          "latest_close": 198.0,
+          "distance_pct": 41.33,
           "qualifying_days": 7,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+43.6%,暫不是主要壓力"
+          "距離套牢區還有+41.3%,暫不是主要壓力"
         ]
       },
       {
@@ -219,14 +219,14 @@
         "name": "十銓",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 271.13,
-          "latest_close": 224.5,
-          "distance_pct": 20.77,
+          "trapped_zone_price": 270.62,
+          "latest_close": 221.5,
+          "distance_pct": 22.18,
           "qualifying_days": 12,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+20.8%,暫不是主要壓力"
+          "距離套牢區還有+22.2%,暫不是主要壓力"
         ]
       },
       {
@@ -234,14 +234,14 @@
         "name": "華邦電",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 170.5,
-          "latest_close": 116.0,
-          "distance_pct": 46.99,
-          "qualifying_days": 10,
+          "trapped_zone_price": 168.65,
+          "latest_close": 109.0,
+          "distance_pct": 54.73,
+          "qualifying_days": 9,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+47.0%,暫不是主要壓力"
+          "距離套牢區還有+54.7%,暫不是主要壓力"
         ]
       }
     ],
@@ -251,14 +251,14 @@
         "name": "聯電",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 148.5,
-          "latest_close": 87.1,
-          "distance_pct": 70.49,
-          "qualifying_days": 8,
+          "trapped_zone_price": 150.34,
+          "latest_close": 86.5,
+          "distance_pct": 73.81,
+          "qualifying_days": 6,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+70.5%,暫不是主要壓力"
+          "距離套牢區還有+73.8%,暫不是主要壓力"
         ]
       },
       {
@@ -266,14 +266,14 @@
         "name": "力積電",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 71.44,
-          "latest_close": 49.55,
-          "distance_pct": 44.18,
-          "qualifying_days": 14,
+          "trapped_zone_price": 71.29,
+          "latest_close": 50.1,
+          "distance_pct": 42.29,
+          "qualifying_days": 13,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+44.2%,暫不是主要壓力"
+          "距離套牢區還有+42.3%,暫不是主要壓力"
         ]
       }
     ],
@@ -284,13 +284,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 617.53,
-          "latest_close": 360.5,
-          "distance_pct": 71.3,
+          "latest_close": 356.0,
+          "distance_pct": 73.46,
           "qualifying_days": 7,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+71.3%,暫不是主要壓力"
+          "距離套牢區還有+73.5%,暫不是主要壓力"
         ]
       },
       {
@@ -298,14 +298,14 @@
         "name": "華新科",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 385.31,
-          "latest_close": 235.0,
-          "distance_pct": 63.96,
-          "qualifying_days": 10,
+          "trapped_zone_price": 389.62,
+          "latest_close": 228.5,
+          "distance_pct": 70.51,
+          "qualifying_days": 9,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+64.0%,暫不是主要壓力"
+          "距離套牢區還有+70.5%,暫不是主要壓力"
         ]
       },
       {
@@ -313,14 +313,14 @@
         "name": "禾伸堂",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 820.81,
-          "latest_close": 419.5,
-          "distance_pct": 95.66,
-          "qualifying_days": 9,
+          "trapped_zone_price": 822.77,
+          "latest_close": 384.0,
+          "distance_pct": 114.26,
+          "qualifying_days": 8,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+95.7%,暫不是主要壓力"
+          "距離套牢區還有+114.3%,暫不是主要壓力"
         ]
       },
       {
@@ -329,13 +329,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 126.45,
-          "latest_close": 83.4,
-          "distance_pct": 51.62,
+          "latest_close": 83.8,
+          "distance_pct": 50.9,
           "qualifying_days": 14,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+51.6%,暫不是主要壓力"
+          "距離套牢區還有+50.9%,暫不是主要壓力"
         ]
       },
       {
@@ -343,14 +343,14 @@
         "name": "一詮",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 241.0,
-          "latest_close": 137.0,
-          "distance_pct": 75.91,
+          "trapped_zone_price": 239.67,
+          "latest_close": 138.0,
+          "distance_pct": 73.67,
           "qualifying_days": 8,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+75.9%,暫不是主要壓力"
+          "距離套牢區還有+73.7%,暫不是主要壓力"
         ]
       }
     ],
@@ -360,14 +360,14 @@
         "name": "廣達",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 337.83,
-          "latest_close": 262.0,
-          "distance_pct": 28.94,
+          "trapped_zone_price": 333.6,
+          "latest_close": 268.5,
+          "distance_pct": 24.25,
           "qualifying_days": 6,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+28.9%,暫不是主要壓力"
+          "距離套牢區還有+24.2%,暫不是主要壓力"
         ]
       },
       {
@@ -376,13 +376,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 2165.27,
-          "latest_close": 1440.0,
-          "distance_pct": 50.37,
+          "latest_close": 1485.0,
+          "distance_pct": 45.81,
           "qualifying_days": 4,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+50.4%,暫不是主要壓力"
+          "距離套牢區還有+45.8%,暫不是主要壓力"
         ]
       },
       {
@@ -391,13 +391,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 62.23,
-          "latest_close": 39.45,
-          "distance_pct": 57.75,
+          "latest_close": 40.35,
+          "distance_pct": 54.23,
           "qualifying_days": 4,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+57.8%,暫不是主要壓力"
+          "距離套牢區還有+54.2%,暫不是主要壓力"
         ]
       },
       {
@@ -405,14 +405,14 @@
         "name": "緯創",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 186.9,
-          "latest_close": 157.0,
-          "distance_pct": 19.04,
-          "qualifying_days": 13,
+          "trapped_zone_price": 186.92,
+          "latest_close": 155.5,
+          "distance_pct": 20.2,
+          "qualifying_days": 12,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+19.0%,暫不是主要壓力"
+          "距離套牢區還有+20.2%,暫不是主要壓力"
         ]
       },
       {
@@ -421,13 +421,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 11123.69,
-          "latest_close": 6555.0,
-          "distance_pct": 69.7,
+          "latest_close": 6390.0,
+          "distance_pct": 74.08,
           "qualifying_days": 3,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+69.7%,暫不是主要壓力"
+          "距離套牢區還有+74.1%,暫不是主要壓力"
         ]
       }
     ],
@@ -438,13 +438,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 3388.81,
-          "latest_close": 2570.0,
-          "distance_pct": 31.86,
+          "latest_close": 2545.0,
+          "distance_pct": 33.16,
           "qualifying_days": 3,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+31.9%,暫不是主要壓力"
+          "距離套牢區還有+33.2%,暫不是主要壓力"
         ]
       },
       {
@@ -453,13 +453,13 @@
         "market": "TPEX",
         "zone": {
           "trapped_zone_price": 1489.77,
-          "latest_close": 864.0,
-          "distance_pct": 72.43,
+          "latest_close": 885.0,
+          "distance_pct": 68.34,
           "qualifying_days": 6,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+72.4%,暫不是主要壓力"
+          "距離套牢區還有+68.3%,暫不是主要壓力"
         ]
       },
       {
@@ -468,13 +468,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 6299.25,
-          "latest_close": 4590.0,
-          "distance_pct": 37.24,
+          "latest_close": 4640.0,
+          "distance_pct": 35.76,
           "qualifying_days": 7,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+37.2%,暫不是主要壓力"
+          "距離套牢區還有+35.8%,暫不是主要壓力"
         ]
       }
     ],
@@ -485,13 +485,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 1060.0,
-          "latest_close": 710.0,
-          "distance_pct": 49.3,
+          "latest_close": 670.0,
+          "distance_pct": 58.21,
           "qualifying_days": 1,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+49.3%,暫不是主要壓力"
+          "距離套牢區還有+58.2%,暫不是主要壓力"
         ]
       },
       {
@@ -500,13 +500,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 1333.54,
-          "latest_close": 675.0,
-          "distance_pct": 97.56,
+          "latest_close": 649.0,
+          "distance_pct": 105.48,
           "qualifying_days": 6,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+97.6%,暫不是主要壓力"
+          "距離套牢區還有+105.5%,暫不是主要壓力"
         ]
       },
       {
@@ -515,13 +515,13 @@
         "market": "TPEX",
         "zone": {
           "trapped_zone_price": 1486.42,
-          "latest_close": 746.0,
-          "distance_pct": 99.25,
+          "latest_close": 651.0,
+          "distance_pct": 128.33,
           "qualifying_days": 4,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+99.2%,暫不是主要壓力"
+          "距離套牢區還有+128.3%,暫不是主要壓力"
         ]
       },
       {
@@ -530,13 +530,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 1191.31,
-          "latest_close": 782.0,
-          "distance_pct": 52.34,
+          "latest_close": 744.0,
+          "distance_pct": 60.12,
           "qualifying_days": 7,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+52.3%,暫不是主要壓力"
+          "距離套牢區還有+60.1%,暫不是主要壓力"
         ]
       },
       {
@@ -545,13 +545,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 752.05,
-          "latest_close": 528.0,
-          "distance_pct": 42.43,
+          "latest_close": 524.0,
+          "distance_pct": 43.52,
           "qualifying_days": 5,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+42.4%,暫不是主要壓力"
+          "距離套牢區還有+43.5%,暫不是主要壓力"
         ]
       }
     ],
@@ -562,13 +562,13 @@
         "market": "TSE",
         "zone": {
           "trapped_zone_price": 1630.0,
-          "latest_close": 1080.0,
-          "distance_pct": 50.93,
+          "latest_close": 1040.0,
+          "distance_pct": 56.73,
           "qualifying_days": 1,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+50.9%,暫不是主要壓力"
+          "距離套牢區還有+56.7%,暫不是主要壓力"
         ]
       },
       {
@@ -576,14 +576,14 @@
         "name": "光寶科",
         "market": "TSE",
         "zone": {
-          "trapped_zone_price": 284.79,
-          "latest_close": 206.0,
-          "distance_pct": 38.25,
-          "qualifying_days": 7,
+          "trapped_zone_price": 283.93,
+          "latest_close": 208.0,
+          "distance_pct": 36.5,
+          "qualifying_days": 6,
           "note": null
         },
         "tags": [
-          "距離套牢區還有+38.2%,暫不是主要壓力"
+          "距離套牢區還有+36.5%,暫不是主要壓力"
         ]
       }
     ]
