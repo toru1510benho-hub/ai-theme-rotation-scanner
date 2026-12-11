@@ -1,142 +1,81 @@
 {
-  "generated_at": "2026-12-09T22:41:18.539695",
+  "generated_at": "2026-12-11T00:31:43.376652",
   "total_news_scanned": 140,
-  "relevant_count": 9,
+  "relevant_count": 5,
   "news": [
     {
-      "title": "外資又倒貨、國家隊全買單！「友達、群創、聯電、台積電全上榜」穩盤低接名單一次看",
-      "link": "https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%87%E5%8F%88%E5%80%92%E8%B2%A8-%E5%9C%8B%E5%AE%B6%E9%9A%8A%E5%85%A8%E8%B2%B7%E5%96%AE-%E5%8F%8B%E9%81%94-%E7%BE%A4%E5%89%B5-%E8%81%AF%E9%9B%BB-104023084.html",
-      "published": "Wed, 09 Dec 2026 10:40:23 GMT",
-      "summary": "受市場觀望美國聯準會（Fed）利率決策與權值電子股走弱影響，台股今（9）日開低走低，盤中一度重挫逾600點，終場下跌343.52點，收在38,633.29點，成交值縮減至5,395億元。觀察盤後籌碼動",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 11,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "友達(2409)‧今日熱門",
-        "群創(3481)‧今日熱門",
-        "聯電(2303)‧今日熱門",
-        "聯電(晶圓代工)"
-      ]
-    },
-    {
-      "title": "台股量縮至5,395億元現兩大亮點！智邦飆漲停、創意超車川湖奪回股后",
-      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E8%87%B35-395%E5%84%84%E5%85%83%E7%8F%BE%E5%85%A9%E5%A4%A7%E4%BA%AE%E9%BB%9E-%E6%99%BA%E9%82%A6%E9%A3%86%E6%BC%B2%E5%81%9C-%E5%89%B5%E6%84%8F%E8%B6%85%E8%BB%8A%E5%B7%9D%E6%B9%96%E5%A5%AA%E5%9B%9E%E8%82%A1%E5%90%8E-111749364.html",
-      "published": "Wed, 09 Dec 2026 11:17:49 GMT",
-      "summary": "台股9日震盪走弱，集中市場指數終場下跌343.52點，收在38,633.29點，跌幅0.88%，盤中高低震盪逾644點，成交值進一步萎縮至5,395億元。不過，成交值前十名出現兩大亮點：智邦（2345",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 6,
-      "direction": "利多",
-      "is_important": true,
-      "matched_keywords": [
-        "漲停"
-      ],
-      "matched_stocks": [
-        "川湖(AI伺服器組裝)"
-      ]
-    },
-    {
-      "title": "11月營收速報》台達電年增逾4成 寫歷史次高",
-      "link": "https://ec.ltn.com.tw/article/paper/1781715",
-      "published": "Thu, 10 Dec 2026 05:30:00 +0800",
-      "summary": "〔記者方韋傑／台北報導〕台達電（2308）公告11月營收719.59億元、月減3.6%、年增42.4%，創單月次高、歷年同期新高表現，其中電源及零組件貢獻53%、基礎設施34%、自動化8%、交通5%；前11個月營收累計為6862.93億元、年增36.9%，同寫新猷。\n\n\n看好第4季庫存陸續去化…",
+      "title": "力積電11月營收83億元 再創新高",
+      "link": "https://ec.ltn.com.tw/article/paper/1781807",
+      "published": "Fri, 11 Dec 2026 05:30:00 +0800",
+      "summary": "〔記者林薏茹／台北報導〕受惠客戶需求升溫，銷售量提升，加上價格調漲，晶圓代工廠力積電（6770）昨公告11月合併營收83.11億元，月增3.5%、年增103.11%，連2個月站上80億元大關，也是連續第3個月改寫新高；前11月累計營收685.44億元，年增61.43%。\n\n\n力積電總經理朱憲國…",
       "source": "自由時報財經",
-      "score": 6,
+      "score": 10,
       "direction": "利多",
       "is_important": true,
       "matched_keywords": [
-        "年增"
+        "年增",
+        "月增",
+        "合併"
       ],
       "matched_stocks": [
-        "2308(電源供應)",
-        "台達電(電源供應)"
+        "6770(晶圓代工)",
+        "力積電(晶圓代工)"
       ]
     },
     {
-      "title": "聯電ADR9日上漲0.29美元漲幅2.17%折台股90.00元",
-      "link": "https://tw.stock.yahoo.com/news/%E8%81%AF%E9%9B%BBadr9%E6%97%A5%E4%B8%8A%E6%BC%B20-29%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%852-17-%E6%8A%98%E5%8F%B0%E8%82%A190-00%E5%85%83-214619847.html",
-      "published": "Wed, 09 Dec 2026 21:46:19 GMT",
-      "summary": "(中央社台北2026年12月10日電)聯電在NYSE掛牌 ADR以13.63美元作收，上漲0.29美元，漲幅 2.17%。由於每單位聯電 ADR相當於台股 5股聯電普通股，以12月 9日新台幣匯市收盤",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 5,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "聯電(2303)‧今日熱門",
-        "聯電(晶圓代工)"
-      ]
-    },
-    {
-      "title": "聯電ADR9日上漲0.29美元漲幅2.17%折台股90.00元",
-      "link": "https://tw.stock.yahoo.com/news/%E8%81%AF%E9%9B%BBadr9%E6%97%A5%E4%B8%8A%E6%BC%B20-29%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%852-17-%E6%8A%98%E5%8F%B0%E8%82%A190-00%E5%85%83-214619847.html",
-      "published": "Wed, 09 Dec 2026 21:46:19 GMT",
-      "summary": "(中央社台北2026年12月10日電)聯電在NYSE掛牌 ADR以13.63美元作收，上漲0.29美元，漲幅 2.17%。由於每單位聯電 ADR相當於台股 5股聯電普通股，以12月 9日新台幣匯市收盤",
-      "source": "Yahoo奇摩股市-最新新聞",
-      "score": 5,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "聯電(2303)‧今日熱門",
-        "聯電(晶圓代工)"
-      ]
-    },
-    {
-      "title": "友達ADR9日上漲0.06美元漲幅0.81%折台股24.80元",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%8B%E9%81%94adr9%E6%97%A5%E4%B8%8A%E6%BC%B20-06%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%850-81-%E6%8A%98%E5%8F%B0%E8%82%A124-80%E5%85%83-214625735.html",
-      "published": "Wed, 09 Dec 2026 21:46:25 GMT",
-      "summary": "(中央社台北2026年12月10日電)友達光電在OTC US掛牌ADR以7.51美元作收，上漲0.06美元，漲幅 0.81%。由於每單位友達 ADR相當於台股10股友達普通股，以12月 9日新台幣匯市",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 3,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "友達(2409)‧今日熱門"
-      ]
-    },
-    {
-      "title": "台積跌10元台股跌逾343點　「超級周四」登場觀望氣息濃",
-      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E8%B7%8C10%E5%85%83%E5%8F%B0%E8%82%A1%E8%B7%8C%E9%80%BE343%E9%BB%9E-%E8%B6%85%E7%B4%9A%E5%91%A8%E5%9B%9B-%E7%99%BB%E5%A0%B4%E8%A7%80%E6%9C%9B%E6%B0%A3%E6%81%AF%E6%BF%83-105738542.html",
-      "published": "Wed, 09 Dec 2026 10:57:38 GMT",
-      "summary": "台積電(2330)收在2,120元、跌10元、跌幅0.47%。本日成交量居冠為主動中信台灣收益(00406A)。最新一檔的主動中信台灣聚焦(00417A)則將於12月21日至24日募集；該檔ETF以「",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 3,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "主動中信台灣收益(00406A)‧今日熱門"
-      ]
-    },
-    {
-      "title": "友達ADR9日上漲0.06美元漲幅0.81%折台股24.80元",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%8B%E9%81%94adr9%E6%97%A5%E4%B8%8A%E6%BC%B20-06%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%850-81-%E6%8A%98%E5%8F%B0%E8%82%A124-80%E5%85%83-214625735.html",
-      "published": "Wed, 09 Dec 2026 21:46:25 GMT",
-      "summary": "(中央社台北2026年12月10日電)友達光電在OTC US掛牌ADR以7.51美元作收，上漲0.06美元，漲幅 0.81%。由於每單位友達 ADR相當於台股10股友達普通股，以12月 9日新台幣匯市",
-      "source": "Yahoo奇摩股市-最新新聞",
-      "score": 3,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "友達(2409)‧今日熱門"
-      ]
-    },
-    {
-      "title": "低軌衛星漲不動！「這檔」連4跌24.5%拖兆赫、金像電摔5%　昇達科、聯發科、華通跌4%",
-      "link": "https://tw.stock.yahoo.com/news/%E4%BD%8E%E8%BB%8C%E8%A1%9B%E6%98%9F%E6%BC%B2%E4%B8%8D%E5%8B%95-%E9%80%99%E6%AA%94-%E9%80%A34%E8%B7%8C24-5-%E6%8B%96%E5%85%86%E8%B5%AB-141000872.html",
-      "published": "Wed, 09 Dec 2026 14:10:00 GMT",
-      "summary": "[FTNN新聞網]記者陳献朋／綜合報導由於記憶體、PCB等與AI高度相關的族群同步下行，台股大盤今（9）日收跌，加權指數最終落在38633.29點，下跌343.52點，跌幅0...",
+      "title": "13檔注意股一次看！「台積電好夥伴」短線買賣過熱被盯、佳大狂飆354%　奇鋐、CCL大廠同遭警告",
+      "link": "https://tw.stock.yahoo.com/news/13%E6%AA%94%E6%B3%A8%E6%84%8F%E8%82%A1-%E6%AC%A1%E7%9C%8B-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%A5%BD%E5%A4%A5%E4%BC%B4-%E7%9F%AD%E7%B7%9A%E8%B2%B7%E8%B3%A3%E9%81%8E%E7%86%B1%E8%A2%AB%E7%9B%AF-%E4%BD%B3%E5%A4%A7%E7%8B%82%E9%A3%86354-002500568.html",
+      "published": "Fri, 11 Dec 2026 00:25:00 GMT",
+      "summary": "[FTNN新聞網]記者陳宣穎／綜合報導台股加權指數昨（10日）終場收38,880.12點，上漲246.83點或0.64%，成交金額僅5,833.32億元，證交所公布13檔注意股，其中鋼...",
       "source": "Yahoo奇摩股市-台股動態",
       "score": 2,
       "direction": "中性關注",
       "is_important": false,
       "matched_keywords": [],
       "matched_stocks": [
-        "金像電(ABF載板/PCB)"
+        "奇鋐(散熱)"
+      ]
+    },
+    {
+      "title": "聯電ADR10日下跌0.57美元跌幅4.18%折台股86.22元",
+      "link": "https://tw.stock.yahoo.com/news/%E8%81%AF%E9%9B%BBadr10%E6%97%A5%E4%B8%8B%E8%B7%8C0-57%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%854-18-%E6%8A%98%E5%8F%B0%E8%82%A186-22%E5%85%83-215607220.html",
+      "published": "Thu, 10 Dec 2026 21:56:07 GMT",
+      "summary": "(中央社台北2026年12月11日電)聯電在NYSE掛牌 ADR以13.06美元作收，下跌0.57美元，跌幅 4.18%。由於每單位聯電 ADR相當於台股 5股聯電普通股，以12月10日新台幣匯市收盤",
+      "source": "Yahoo奇摩股市-台股動態",
+      "score": 2,
+      "direction": "中性關注",
+      "is_important": false,
+      "matched_keywords": [],
+      "matched_stocks": [
+        "聯電(晶圓代工)"
+      ]
+    },
+    {
+      "title": "台股明會飛高高？　避震盪先看國家隊護持15檔",
+      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%98%8E%E6%9C%83%E9%A3%9B%E9%AB%98%E9%AB%98-%E9%81%BF%E9%9C%87%E7%9B%AA%E5%85%88%E7%9C%8B%E5%9C%8B%E5%AE%B6%E9%9A%8A%E8%AD%B7%E6%8C%8115%E6%AA%94-190500962.html",
+      "published": "Thu, 10 Dec 2026 19:05:00 GMT",
+      "summary": "台股震盪之際，八大公股行庫護盤動作積極，累計買超金額突破3165億元。法人統計指出，公股資金高度集中於台積電、聯發科與台達電等電子權值股及AI供應鏈，前15大買超個股中電子股高達13檔，僅永豐金與兆豐",
+      "source": "Yahoo奇摩股市-台股動態",
+      "score": 2,
+      "direction": "中性關注",
+      "is_important": false,
+      "matched_keywords": [],
+      "matched_stocks": [
+        "台達電(電源供應)"
+      ]
+    },
+    {
+      "title": "獨家／輝達機密曝光！駭客罕見受訪全說了　台廠「健策」也遭點名",
+      "link": "https://tw.stock.yahoo.com/news/%E7%8D%A8%E5%AE%B6-%E8%BC%9D%E9%81%94%E6%A9%9F%E5%AF%86%E6%9B%9D%E5%85%89-%E9%A7%AD%E5%AE%A2%E7%BD%95%E8%A6%8B%E5%8F%97%E8%A8%AA%E5%85%A8%E8%AA%AA%E4%BA%86-%E5%8F%B0%E5%BB%A0-%E5%81%A5%E7%AD%96-000000593.html",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "summary": "民視新聞／蘇恩民報導全球AI晶片龍頭NVIDIA（輝達）遭駭客勒索風暴擴大！知名勒索軟體集團The Gentlemen首度接受外媒RansomNews專訪，宣稱曾取得 NVIDIA 企業網域存取權限，",
+      "source": "Yahoo奇摩股市-最新新聞",
+      "score": 2,
+      "direction": "中性關注",
+      "is_important": false,
+      "matched_keywords": [],
+      "matched_stocks": [
+        "健策(散熱)"
       ]
     }
   ]

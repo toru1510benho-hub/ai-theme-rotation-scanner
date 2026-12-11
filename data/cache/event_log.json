@@ -2847,5 +2847,26 @@
     "announce_date": "2026-12-09",
     "subject": "本公司取得有價證券",
     "is_conference": false
+  },
+  {
+    "code": "2303",
+    "name": "聯電",
+    "announce_date": "2026-12-10",
+    "subject": "公告本公司買回海外第七次無擔保轉換公司債B券\r\n並辦理註銷",
+    "is_conference": false
+  },
+  {
+    "code": "6213",
+    "name": "聯茂",
+    "announce_date": "2026-12-10",
+    "subject": "本公司受邀參加兆豐金證券舉辦之2026Q4投資論壇",
+    "is_conference": true
+  },
+  {
+    "code": "3008",
+    "name": "大立光",
+    "announce_date": "2026-12-10",
+    "subject": "公告本公司取得不動產相關訊息",
+    "is_conference": false
   }
 ]
