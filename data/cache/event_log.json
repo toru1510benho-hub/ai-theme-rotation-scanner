@@ -2868,5 +2868,26 @@
     "announce_date": "2026-12-10",
     "subject": "公告本公司取得不動產相關訊息",
     "is_conference": false
+  },
+  {
+    "code": "3653",
+    "name": "健策",
+    "announce_date": "2026-12-11",
+    "subject": "有關本公司部分資訊系統遭受攻擊之說明",
+    "is_conference": false
+  },
+  {
+    "code": "6770",
+    "name": "力積電",
+    "announce_date": "2026-12-11",
+    "subject": "澄清媒體有關本公司之報導",
+    "is_conference": false
+  },
+  {
+    "code": "3037",
+    "name": "欣興",
+    "announce_date": "2026-12-11",
+    "subject": "本公司庫藏股買回達一定標準申報",
+    "is_conference": false
   }
 ]
