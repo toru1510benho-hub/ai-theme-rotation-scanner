@@ -1,7 +1,70 @@
 {
-  "generated_at": "2026-12-12T00:43:54.533224",
+  "generated_at": "2026-12-15T03:58:17.642582",
   "upcoming_fomc": [],
   "recent_company_events_14d": [
+    {
+      "code": "2486",
+      "name": "一詮",
+      "announce_date": "2026-12-14",
+      "subject": "公告本公司受邀參加富邦證舉辦之法人說明會",
+      "is_conference": true
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "announce_date": "2026-12-14",
+      "subject": "公告本公司董事會通過高雄分公司資本支出投資案",
+      "is_conference": false
+    },
+    {
+      "code": "2486",
+      "name": "一詮",
+      "announce_date": "2026-12-14",
+      "subject": "(更正)公告本公司受邀參加富邦證券舉辦之法人說明會",
+      "is_conference": true
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "announce_date": "2026-12-14",
+      "subject": "代重要子公司聯芯集成電路製造（廈門）有限公司\r\n公告董事會決議召開2026年第一次臨時股東會",
+      "is_conference": false
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "announce_date": "2026-12-14",
+      "subject": "代重要子公司聯芯集成電路製造（廈門）有限公司\r\n公告2026年第一次臨時股東會重要決議事項",
+      "is_conference": false
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "announce_date": "2026-12-14",
+      "subject": "代重要子公司聯芯集成電路製造（廈門）有限公司\r\n公告董事會成員異動",
+      "is_conference": false
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "announce_date": "2026-12-14",
+      "subject": "代重要子公司聯芯集成電路製造（廈門）有限公司\r\n公告臨時股東會決議解除新任董事競業禁止之限制",
+      "is_conference": false
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "announce_date": "2026-12-14",
+      "subject": "(補充公告)本公司進行建築物改良及取得機器設備之交易相對人\r\n達公告標準",
+      "is_conference": false
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "announce_date": "2026-12-14",
+      "subject": "公告本公司董事會通過取得 Hitron Technologies Viet Nam\r\nCompany Limited 100%股權",
+      "is_conference": false
+    },
     {
       "code": "3653",
       "name": "健策",
