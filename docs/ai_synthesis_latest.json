@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:05:27.931678",
+  "generated_at": "2026-12-16T18:13:48.991754",
   "candidates": [
     {
       "code": "2303",
@@ -11,20 +11,21 @@
       "dividend_yield": 3.27,
       "revenue_yoy_pct": 17.499057047929185,
       "flow_windows_value": {
-        "1": -640267257.1999999,
-        "3": -271491846.4,
-        "5": -374805265.59999996,
-        "7": 671147874.0,
-        "10": -1051751007.1999999
+        "1": 1171467828.3999999,
+        "3": 1199171623.2,
+        "5": 1765593430.3999999,
+        "7": 1104004942.0,
+        "10": 1450179646.0
       },
-      "flow_streak_days": 0,
+      "flow_streak_days": 1,
       "tags": [
         "落後同業",
         "本益比低於族群中位數",
+        "法人近5日買超",
         "基本面佳(殖利率+營收年增,輕量版)",
         "★低位階+基本面佳"
       ],
-      "live_price": 78.80000305175781,
+      "live_price": 82.6,
       "buy_sell_zone": {
         "latest_close": 78.8,
         "ma5": 82.5,
@@ -47,7 +48,27 @@
       },
       "related_news": [
         {
-          "title": "台股摜破3萬5！台積電領逾1400家齊殺 指數跌逾1100點",
+          "title": "聯電追加資本支出預算1389億元 因應擴產需求",
+          "direction": "中性關注"
+        },
+        {
+          "title": "聯電追加資本支出預算1389億元 因應擴產需求",
+          "direction": "中性關注"
+        },
+        {
+          "title": "聯電追加資本支出預算1389億元 因應擴產需求",
+          "direction": "中性關注"
+        },
+        {
+          "title": "聯電斥資3.19億元取得智原IP授權 晶片開發時程縮短半年",
+          "direction": "中性關注"
+        },
+        {
+          "title": "聯電斥資3.19億元取得智原IP授權 晶片開發時程縮短半年",
+          "direction": "中性關注"
+        },
+        {
+          "title": "聯電斥資3.19億元取得智原IP授權 晶片開發時程縮短半年",
           "direction": "中性關注"
         }
       ]
@@ -62,11 +83,11 @@
       "dividend_yield": 5.17,
       "revenue_yoy_pct": 63.23285901842667,
       "flow_windows_value": {
-        "1": -66392440.400000006,
-        "3": -69469908.80000001,
-        "5": -81192342.80000001,
-        "7": -12907130.600000001,
-        "10": 29425498.200000003
+        "1": -183818.40000000002,
+        "3": -86111624.2,
+        "5": -38620391.0,
+        "7": -1647489.6,
+        "10": 14286074.200000001
       },
       "flow_streak_days": 0,
       "tags": [
@@ -74,7 +95,7 @@
         "基本面佳(殖利率+營收年增,輕量版)",
         "★低位階+基本面佳"
       ],
-      "live_price": 38.20000076293945,
+      "live_price": 39.85,
       "buy_sell_zone": {
         "latest_close": 38.2,
         "ma5": 39.5,
@@ -98,74 +119,29 @@
       "related_news": []
     },
     {
-      "code": "6669",
-      "name": "緯穎",
-      "theme": "AI伺服器組裝",
-      "score": 4,
-      "rise_60d_pct": -33.95784543325527,
-      "pe": 12.09,
-      "dividend_yield": 11.99,
-      "revenue_yoy_pct": 77.08089447906681,
-      "flow_windows_value": {
-        "1": 623558400.0,
-        "3": 2397434280.0,
-        "5": 2463270000.0,
-        "7": 5205783450.0,
-        "10": 5360705790.0
-      },
-      "flow_streak_days": 3,
-      "tags": [
-        "本益比低於族群中位數",
-        "法人近5日買超",
-        "連續3日買超",
-        "基本面佳(殖利率+營收年增,輕量版)"
-      ],
-      "live_price": 1410.0,
-      "buy_sell_zone": {
-        "latest_close": 1410.0,
-        "ma5": 1411.0,
-        "ma20": 1495.75,
-        "bias_from_ma20_pct": -5.73,
-        "is_short_term_uptrend": false,
-        "buy_zone_low": 1450.88,
-        "buy_zone_high": 1540.62,
-        "stop_loss_price": 1298.5,
-        "recent_low_20d": 1325.0,
-        "recent_high_20d": 1735.0,
-        "is_overheated": false
-      },
-      "trapped_pressure": {
-        "trapped_zone_price": 2059.39,
-        "latest_close": 1410.0,
-        "distance_pct": 46.06,
-        "qualifying_days": 5,
-        "note": null
-      },
-      "related_news": []
-    },
-    {
       "code": "3450",
       "name": "聯鈞",
       "theme": "CPO/矽光子",
-      "score": 3,
+      "score": 4,
       "rise_60d_pct": -56.666666666666664,
       "pe": 32.45,
       "dividend_yield": 0.42,
       "revenue_yoy_pct": 92.95061835986088,
       "flow_windows_value": {
-        "1": 75781387.5,
-        "3": 66736670.0,
-        "5": 86703207.5,
-        "7": -82878022.5,
-        "10": -180500320.0
+        "1": 159444967.5,
+        "3": 321489122.5,
+        "5": 241233947.5,
+        "7": 314384980.0,
+        "10": 98511595.0
       },
-      "flow_streak_days": 2,
+      "flow_streak_days": 3,
       "tags": [
         "落後同業",
         "本益比低於族群中位數",
-        "法人近5日買超"
+        "法人近5日買超",
+        "連續3日買超"
       ],
-      "live_price": 227.5,
+      "live_price": 247.0,
       "buy_sell_zone": {
         "latest_close": 227.5,
         "ma5": 253.9,
@@ -192,25 +168,26 @@
       "code": "4967",
       "name": "十銓",
       "theme": "記憶體",
-      "score": 3,
+      "score": 4,
       "rise_60d_pct": -25.461254612546124,
       "pe": 2.07,
       "dividend_yield": 4.49,
       "revenue_yoy_pct": 26.7164419051859,
       "flow_windows_value": {
-        "1": 90421462.0,
-        "3": -18382404.0,
-        "5": 4535506.0,
-        "7": -9748318.0,
-        "10": -19204140.0
+        "1": 17859022.0,
+        "3": 113703780.0,
+        "5": 34300004.0,
+        "7": 19943258.0,
+        "10": 37667748.0
       },
-      "flow_streak_days": 2,
+      "flow_streak_days": 3,
       "tags": [
         "本益比低於族群中位數",
         "法人近5日買超",
+        "連續3日買超",
         "基本面佳(殖利率+營收年增,輕量版)"
       ],
-      "live_price": 202.5,
+      "live_price": 205.5,
       "buy_sell_zone": {
         "latest_close": 202.0,
         "ma5": 204.0,
@@ -231,28 +208,112 @@
         "qualifying_days": 12,
         "note": null
       },
-      "related_news": [
-        {
-          "title": "台股失守3萬5！記憶體三雄重挫逾4%　「這3檔」逆勢突圍領軍族群",
-          "direction": "中性關注"
-        }
-      ]
+      "related_news": []
     },
     {
-      "code": "3026",
-      "name": "禾伸堂",
+      "code": "6669",
+      "name": "緯穎",
+      "theme": "AI伺服器組裝",
+      "score": 4,
+      "rise_60d_pct": -33.95784543325527,
+      "pe": 12.09,
+      "dividend_yield": 11.99,
+      "revenue_yoy_pct": 77.08089447906681,
+      "flow_windows_value": {
+        "1": 363208950.0,
+        "3": 1395348690.0,
+        "5": 2378867400.0,
+        "7": 3032880390.0,
+        "10": 6014464980.0
+      },
+      "flow_streak_days": 4,
+      "tags": [
+        "本益比低於族群中位數",
+        "法人近5日買超",
+        "連續4日買超",
+        "基本面佳(殖利率+營收年增,輕量版)"
+      ],
+      "live_price": 1505.0,
+      "buy_sell_zone": {
+        "latest_close": 1410.0,
+        "ma5": 1411.0,
+        "ma20": 1495.75,
+        "bias_from_ma20_pct": -5.73,
+        "is_short_term_uptrend": false,
+        "buy_zone_low": 1450.88,
+        "buy_zone_high": 1540.62,
+        "stop_loss_price": 1298.5,
+        "recent_low_20d": 1325.0,
+        "recent_high_20d": 1735.0,
+        "is_overheated": false
+      },
+      "trapped_pressure": {
+        "trapped_zone_price": 2059.39,
+        "latest_close": 1410.0,
+        "distance_pct": 46.06,
+        "qualifying_days": 5,
+        "note": null
+      },
+      "related_news": []
+    },
+    {
+      "code": "3234",
+      "name": "光環",
+      "theme": "CPO/矽光子",
+      "score": 3,
+      "rise_60d_pct": -39.83050847457628,
+      "pe": null,
+      "dividend_yield": null,
+      "revenue_yoy_pct": null,
+      "flow_windows_value": {
+        "1": null,
+        "3": null,
+        "5": null,
+        "7": null,
+        "10": null
+      },
+      "flow_streak_days": 0,
+      "tags": [
+        "現在在買進區間內(回檔到月線附近,短均仍在月線之上)"
+      ],
+      "live_price": 114.5,
+      "buy_sell_zone": {
+        "latest_close": 106.5,
+        "ma5": 115.7,
+        "ma20": 115.56,
+        "bias_from_ma20_pct": -7.84,
+        "is_short_term_uptrend": true,
+        "buy_zone_low": 112.09,
+        "buy_zone_high": 119.03,
+        "stop_loss_price": 96.24,
+        "recent_low_20d": 98.2,
+        "recent_high_20d": 135.5,
+        "is_overheated": false
+      },
+      "trapped_pressure": {
+        "trapped_zone_price": 182.01,
+        "latest_close": 106.5,
+        "distance_pct": 70.9,
+        "qualifying_days": 12,
+        "note": null
+      },
+      "related_news": []
+    },
+    {
+      "code": "2486",
+      "name": "一詮",
       "theme": "被動元件",
       "score": 3,
-      "rise_60d_pct": -59.60526315789474,
-      "pe": 25.39,
-      "dividend_yield": 1.77,
-      "revenue_yoy_pct": 29.39685433003366,
+      "rise_60d_pct": -49.34497816593887,
+      "pe": 74.07,
+      "dividend_yield": 0.42,
+      "revenue_yoy_pct": 65.54818625059998,
       "flow_windows_value": {
-        "1": 163280713.0,
-        "3": 498342662.0,
-        "5": 336322798.0,
-        "7": 563674718.0,
-        "10": -724624994.0
+        "1": 56325888.0,
+        "3": 82854044.0,
+        "5": 89089392.0,
+        "7": 115224424.0,
+        "10": 161618160.0
       },
       "flow_streak_days": 3,
       "tags": [
@@ -260,124 +321,70 @@
         "法人近5日買超",
         "連續3日買超"
       ],
-      "live_price": 307.0,
+      "live_price": 125.0,
       "buy_sell_zone": {
-        "latest_close": 307.0,
-        "ma5": 341.8,
-        "ma20": 374.48,
-        "bias_from_ma20_pct": -18.02,
+        "latest_close": 116.0,
+        "ma5": 125.5,
+        "ma20": 133.53,
+        "bias_from_ma20_pct": -13.12,
         "is_short_term_uptrend": false,
-        "buy_zone_low": 363.24,
-        "buy_zone_high": 385.71,
-        "stop_loss_price": 300.86,
-        "recent_low_20d": 307.0,
-        "recent_high_20d": 466.0,
+        "buy_zone_low": 129.52,
+        "buy_zone_high": 137.53,
+        "stop_loss_price": 112.21,
+        "recent_low_20d": 114.5,
+        "recent_high_20d": 156.0,
         "is_overheated": false
       },
       "trapped_pressure": {
-        "trapped_zone_price": 835.61,
-        "latest_close": 307.0,
-        "distance_pct": 172.18,
-        "qualifying_days": 8,
-        "note": null
-      },
-      "related_news": [
-        {
-          "title": "焦點股》禾伸堂：外資連環拳 散戶無言",
-          "direction": "利空"
-        },
-        {
-          "title": "焦點股》禾伸堂：外資連環拳 散戶無言",
-          "direction": "利空"
-        }
-      ]
-    },
-    {
-      "code": "3231",
-      "name": "緯創",
-      "theme": "AI伺服器組裝",
-      "score": 3,
-      "rise_60d_pct": -26.54155495978552,
-      "pe": 9.48,
-      "dividend_yield": 3.9,
-      "revenue_yoy_pct": 99.86373461092312,
-      "flow_windows_value": {
-        "1": -172703570.0,
-        "3": 677267172.0,
-        "5": 156499758.0,
-        "7": 441226995.0,
-        "10": 558538177.0
-      },
-      "flow_streak_days": 0,
-      "tags": [
-        "本益比低於族群中位數",
-        "法人近5日買超",
-        "基本面佳(殖利率+營收年增,輕量版)"
-      ],
-      "live_price": 137.0,
-      "buy_sell_zone": {
-        "latest_close": 137.0,
-        "ma5": 146.0,
-        "ma20": 156.35,
-        "bias_from_ma20_pct": -12.38,
-        "is_short_term_uptrend": false,
-        "buy_zone_low": 151.66,
-        "buy_zone_high": 161.04,
-        "stop_loss_price": 134.26,
-        "recent_low_20d": 137.0,
-        "recent_high_20d": 167.0,
-        "is_overheated": false
-      },
-      "trapped_pressure": {
-        "trapped_zone_price": 187.02,
-        "latest_close": 137.0,
-        "distance_pct": 36.51,
-        "qualifying_days": 11,
+        "trapped_zone_price": 239.89,
+        "latest_close": 116.0,
+        "distance_pct": 106.8,
+        "qualifying_days": 7,
         "note": null
       },
       "related_news": []
     },
     {
-      "code": "2382",
-      "name": "廣達",
+      "code": "2059",
+      "name": "川湖",
       "theme": "AI伺服器組裝",
       "score": 3,
-      "rise_60d_pct": -23.98255813953488,
-      "pe": 10.55,
-      "dividend_yield": 6.03,
-      "revenue_yoy_pct": 91.88900095373953,
+      "rise_60d_pct": -57.015046766978436,
+      "pe": 20.47,
+      "dividend_yield": 0.92,
+      "revenue_yoy_pct": 174.5821250274204,
       "flow_windows_value": {
-        "1": -115114653.5,
-        "3": 624579936.5,
-        "5": 900771268.0,
-        "7": 1675515487.5,
-        "10": 1786303885.0
+        "1": 749687820.0,
+        "3": 1861223735.0,
+        "5": 1578930745.0,
+        "7": 1661101925.0,
+        "10": 2197185900.0
       },
-      "flow_streak_days": 0,
+      "flow_streak_days": 3,
       "tags": [
-        "本益比低於族群中位數",
+        "落後同業",
         "法人近5日買超",
-        "基本面佳(殖利率+營收年增,輕量版)"
+        "連續3日買超"
       ],
-      "live_price": 261.5,
+      "live_price": 5650.0,
       "buy_sell_zone": {
-        "latest_close": 261.5,
-        "ma5": 262.9,
-        "ma20": 268.05,
-        "bias_from_ma20_pct": -2.44,
+        "latest_close": 5285.0,
+        "ma5": 5811.0,
+        "ma20": 6493.75,
+        "bias_from_ma20_pct": -18.61,
         "is_short_term_uptrend": false,
-        "buy_zone_low": 260.01,
-        "buy_zone_high": 276.09,
-        "stop_loss_price": 246.96,
-        "recent_low_20d": 252.0,
-        "recent_high_20d": 282.5,
+        "buy_zone_low": 6298.94,
+        "buy_zone_high": 6688.56,
+        "stop_loss_price": 5179.3,
+        "recent_low_20d": 5285.0,
+        "recent_high_20d": 7845.0,
         "is_overheated": false
       },
       "trapped_pressure": {
-        "trapped_zone_price": 330.25,
-        "latest_close": 261.5,
-        "distance_pct": 26.29,
-        "qualifying_days": 5,
+        "trapped_zone_price": 10602.92,
+        "latest_close": 5285.0,
+        "distance_pct": 100.62,
+        "qualifying_days": 2,
         "note": null
       },
       "related_news": []

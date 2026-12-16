@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:05:05.736482",
+  "generated_at": "2026-12-16T18:13:36.364265",
   "has_live_quotes": true,
   "themes": {
     "CPO/矽光子": [
@@ -7,8 +7,8 @@
         "code": "4979",
         "name": "華星光",
         "market": "TPEX",
-        "live_price": 226.0,
-        "change_pct": -6.22,
+        "live_price": 240.5,
+        "change_pct": -0.21,
         "zone": {
           "latest_close": 226.0,
           "ma5": 272.2,
@@ -23,16 +23,15 @@
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-6.2%(未破支撐),低接候選"
+          "短均已跌破月線,回檔≠買點,先觀望"
         ]
       },
       {
         "code": "3363",
         "name": "上詮",
         "market": "TPEX",
-        "live_price": 206.0,
-        "change_pct": -3.29,
+        "live_price": 224.5,
+        "change_pct": 5.4,
         "zone": {
           "latest_close": 206.0,
           "ma5": 232.4,
@@ -54,8 +53,8 @@
         "code": "4977",
         "name": "眾達-KY",
         "market": "TSE",
-        "live_price": 113.0,
-        "change_pct": 1.35,
+        "live_price": 120.0,
+        "change_pct": 7.62,
         "zone": {
           "latest_close": 112.5,
           "ma5": 118.7,
@@ -77,8 +76,8 @@
         "code": "3234",
         "name": "光環",
         "market": "TPEX",
-        "live_price": 106.5,
-        "change_pct": -2.29,
+        "live_price": 114.5,
+        "change_pct": 5.05,
         "zone": {
           "latest_close": 106.5,
           "ma5": 115.7,
@@ -92,14 +91,16 @@
           "recent_high_20d": 135.5,
           "is_overheated": false
         },
-        "tags": []
+        "tags": [
+          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)"
+        ]
       },
       {
         "code": "3081",
         "name": "聯亞",
         "market": "TPEX",
-        "live_price": 1295.0,
-        "change_pct": -5.13,
+        "live_price": 1420.0,
+        "change_pct": 4.03,
         "zone": {
           "latest_close": 1295.0,
           "ma5": 1459.0,
@@ -114,16 +115,15 @@
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-5.1%(未破支撐),低接候選"
+          "短均已跌破月線,回檔≠買點,先觀望"
         ]
       },
       {
         "code": "3450",
         "name": "聯鈞",
         "market": "TSE",
-        "live_price": 227.5,
-        "change_pct": -4.61,
+        "live_price": 247.0,
+        "change_pct": 3.56,
         "zone": {
           "latest_close": 227.5,
           "ma5": 253.9,
@@ -145,8 +145,8 @@
         "code": "3163",
         "name": "波若威",
         "market": "TPEX",
-        "live_price": 303.0,
-        "change_pct": -5.75,
+        "live_price": 321.0,
+        "change_pct": -0.16,
         "zone": {
           "latest_close": 303.5,
           "ma5": 354.3,
@@ -161,16 +161,15 @@
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-5.8%(未破支撐),低接候選"
+          "短均已跌破月線,回檔≠買點,先觀望"
         ]
       },
       {
         "code": "6442",
         "name": "光聖",
         "market": "TSE",
-        "live_price": 802.0,
-        "change_pct": -2.67,
+        "live_price": 868.0,
+        "change_pct": 5.34,
         "zone": {
           "latest_close": 802.0,
           "ma5": 878.6,
@@ -192,8 +191,8 @@
         "code": "3008",
         "name": "大立光",
         "market": "TSE",
-        "live_price": 3895.0,
-        "change_pct": 0.65,
+        "live_price": 4050.0,
+        "change_pct": 4.65,
         "zone": {
           "latest_close": 3895.0,
           "ma5": 3971.0,
@@ -217,8 +216,8 @@
         "code": "2408",
         "name": "南亞科",
         "market": "TSE",
-        "live_price": 279.5,
-        "change_pct": 0.0,
+        "live_price": 300.0,
+        "change_pct": 7.33,
         "zone": {
           "latest_close": 279.5,
           "ma5": 294.5,
@@ -240,8 +239,8 @@
         "code": "3260",
         "name": "威剛",
         "market": "TPEX",
-        "live_price": 279.0,
-        "change_pct": 9.63,
+        "live_price": 290.5,
+        "change_pct": 14.15,
         "zone": {
           "latest_close": 279.0,
           "ma5": 265.3,
@@ -261,8 +260,8 @@
         "code": "2337",
         "name": "旺宏",
         "market": "TSE",
-        "live_price": 56.70000076293945,
-        "change_pct": 0.35,
+        "live_price": 60.8,
+        "change_pct": 7.61,
         "zone": {
           "latest_close": 56.7,
           "ma5": 59.84,
@@ -284,8 +283,8 @@
         "code": "8299",
         "name": "群聯",
         "market": "TPEX",
-        "live_price": 1420.0,
-        "change_pct": 1.07,
+        "live_price": 1560.0,
+        "change_pct": 11.03,
         "zone": {
           "latest_close": 1415.0,
           "ma5": 1507.0,
@@ -307,8 +306,8 @@
         "code": "3006",
         "name": "晶豪科",
         "market": "TSE",
-        "live_price": 178.0,
-        "change_pct": 5.95,
+        "live_price": 184.5,
+        "change_pct": 9.82,
         "zone": {
           "latest_close": 178.0,
           "ma5": 179.3,
@@ -330,8 +329,8 @@
         "code": "4967",
         "name": "十銓",
         "market": "TSE",
-        "live_price": 202.5,
-        "change_pct": 5.47,
+        "live_price": 205.5,
+        "change_pct": 7.03,
         "zone": {
           "latest_close": 202.0,
           "ma5": 204.0,
@@ -353,8 +352,8 @@
         "code": "2344",
         "name": "華邦電",
         "market": "TSE",
-        "live_price": 95.19999694824219,
-        "change_pct": 1.6,
+        "live_price": 102.5,
+        "change_pct": 9.39,
         "zone": {
           "latest_close": 95.2,
           "ma5": 99.02,
@@ -378,8 +377,8 @@
         "code": "2303",
         "name": "聯電",
         "market": "TSE",
-        "live_price": 78.80000305175781,
-        "change_pct": -1.13,
+        "live_price": 82.6,
+        "change_pct": 3.64,
         "zone": {
           "latest_close": 78.8,
           "ma5": 82.5,
@@ -401,8 +400,8 @@
         "code": "6770",
         "name": "力積電",
         "market": "TSE",
-        "live_price": 44.04999923706055,
-        "change_pct": -0.23,
+        "live_price": 47.3,
+        "change_pct": 7.13,
         "zone": {
           "latest_close": 44.05,
           "ma5": 46.48,
@@ -426,8 +425,8 @@
         "code": "2327",
         "name": "國巨",
         "market": "TSE",
-        "live_price": 311.5,
-        "change_pct": -6.03,
+        "live_price": 336.5,
+        "change_pct": 1.51,
         "zone": {
           "latest_close": 311.5,
           "ma5": 332.8,
@@ -442,16 +441,15 @@
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-6.0%(未破支撐),低接候選"
+          "短均已跌破月線,回檔≠買點,先觀望"
         ]
       },
       {
         "code": "2492",
         "name": "華新科",
         "market": "TSE",
-        "live_price": 199.5,
-        "change_pct": -6.34,
+        "live_price": 219.0,
+        "change_pct": 2.82,
         "zone": {
           "latest_close": 199.5,
           "ma5": 213.8,
@@ -466,16 +464,15 @@
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-6.3%(未破支撐),低接候選"
+          "短均已跌破月線,回檔≠買點,先觀望"
         ]
       },
       {
         "code": "3026",
         "name": "禾伸堂",
         "market": "TSE",
-        "live_price": 307.0,
-        "change_pct": -6.4,
+        "live_price": 335.0,
+        "change_pct": 2.13,
         "zone": {
           "latest_close": 307.0,
           "ma5": 341.8,
@@ -490,16 +487,15 @@
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-6.4%(未破支撐),低接候選"
+          "短均已跌破月線,回檔≠買點,先觀望"
         ]
       },
       {
         "code": "2375",
         "name": "智寶",
         "market": "TSE",
-        "live_price": 72.19999694824219,
-        "change_pct": -4.37,
+        "live_price": 77.9,
+        "change_pct": 3.18,
         "zone": {
           "latest_close": 72.2,
           "ma5": 77.56,
@@ -521,8 +517,8 @@
         "code": "2486",
         "name": "一詮",
         "market": "TSE",
-        "live_price": 116.0,
-        "change_pct": -2.52,
+        "live_price": 125.0,
+        "change_pct": 5.04,
         "zone": {
           "latest_close": 116.0,
           "ma5": 125.5,
@@ -546,8 +542,8 @@
         "code": "2382",
         "name": "廣達",
         "market": "TSE",
-        "live_price": 261.5,
-        "change_pct": 0.77,
+        "live_price": 264.0,
+        "change_pct": 1.73,
         "zone": {
           "latest_close": 261.5,
           "ma5": 262.9,
@@ -569,8 +565,8 @@
         "code": "6669",
         "name": "緯穎",
         "market": "TSE",
-        "live_price": 1410.0,
-        "change_pct": 2.92,
+        "live_price": 1505.0,
+        "change_pct": 9.85,
         "zone": {
           "latest_close": 1410.0,
           "ma5": 1411.0,
@@ -584,16 +580,14 @@
           "recent_high_20d": 1735.0,
           "is_overheated": false
         },
-        "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望"
-        ]
+        "tags": []
       },
       {
         "code": "2356",
         "name": "英業達",
         "market": "TSE",
-        "live_price": 38.20000076293945,
-        "change_pct": -0.91,
+        "live_price": 39.85,
+        "change_pct": 3.37,
         "zone": {
           "latest_close": 38.2,
           "ma5": 39.5,
@@ -615,8 +609,8 @@
         "code": "3231",
         "name": "緯創",
         "market": "TSE",
-        "live_price": 137.0,
-        "change_pct": -2.49,
+        "live_price": 143.0,
+        "change_pct": 1.78,
         "zone": {
           "latest_close": 137.0,
           "ma5": 146.0,
@@ -638,8 +632,8 @@
         "code": "2059",
         "name": "川湖",
         "market": "TSE",
-        "live_price": 5285.0,
-        "change_pct": -4.95,
+        "live_price": 5650.0,
+        "change_pct": 1.62,
         "zone": {
           "latest_close": 5285.0,
           "ma5": 5811.0,
@@ -663,8 +657,8 @@
         "code": "3017",
         "name": "奇鋐",
         "market": "TSE",
-        "live_price": 2185.0,
-        "change_pct": -0.46,
+        "live_price": 2360.0,
+        "change_pct": 7.52,
         "zone": {
           "latest_close": 2185.0,
           "ma5": 2309.0,
@@ -686,8 +680,8 @@
         "code": "3324",
         "name": "雙鴻",
         "market": "TPEX",
-        "live_price": 736.0,
-        "change_pct": -4.17,
+        "live_price": 785.0,
+        "change_pct": 2.21,
         "zone": {
           "latest_close": 735.0,
           "ma5": 806.0,
@@ -709,8 +703,8 @@
         "code": "3653",
         "name": "健策",
         "market": "TSE",
-        "live_price": 4630.0,
-        "change_pct": -3.74,
+        "live_price": 5005.0,
+        "change_pct": 4.05,
         "zone": {
           "latest_close": 4630.0,
           "ma5": 4855.0,
@@ -724,9 +718,7 @@
           "recent_high_20d": 5415.0,
           "is_overheated": false
         },
-        "tags": [
-          "現在在買進區間內(回檔到月線附近,短均仍在月線之上)"
-        ]
+        "tags": []
       }
     ],
     "ABF載板/PCB": [
@@ -734,8 +726,8 @@
         "code": "3037",
         "name": "欣興",
         "market": "TSE",
-        "live_price": 533.0,
-        "change_pct": -5.16,
+        "live_price": 597.0,
+        "change_pct": 6.23,
         "zone": {
           "latest_close": 533.0,
           "ma5": 595.4,
@@ -750,16 +742,15 @@
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-5.2%(未破支撐),低接候選"
+          "短均已跌破月線,回檔≠買點,先觀望"
         ]
       },
       {
         "code": "8046",
         "name": "南電",
         "market": "TSE",
-        "live_price": 437.5,
-        "change_pct": -9.89,
+        "live_price": 503.0,
+        "change_pct": 3.6,
         "zone": {
           "latest_close": 437.5,
           "ma5": 520.8,
@@ -774,16 +765,15 @@
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-9.9%(未破支撐),低接候選"
+          "短均已跌破月線,回檔≠買點,先觀望"
         ]
       },
       {
         "code": "6274",
         "name": "台燿",
         "market": "TPEX",
-        "live_price": 519.0,
-        "change_pct": -6.15,
+        "live_price": 570.0,
+        "change_pct": 3.07,
         "zone": {
           "latest_close": 519.0,
           "ma5": 579.4,
@@ -798,16 +788,15 @@
           "is_overheated": false
         },
         "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望",
-          "單日急殺-6.2%(未破支撐),低接候選"
+          "短均已跌破月線,回檔≠買點,先觀望"
         ]
       },
       {
         "code": "2368",
         "name": "金像電",
         "market": "TSE",
-        "live_price": 598.0,
-        "change_pct": -3.55,
+        "live_price": 653.0,
+        "change_pct": 5.32,
         "zone": {
           "latest_close": 599.0,
           "ma5": 645.8,
@@ -829,8 +818,8 @@
         "code": "6213",
         "name": "聯茂",
         "market": "TSE",
-        "live_price": 406.0,
-        "change_pct": -4.92,
+        "live_price": 470.5,
+        "change_pct": 10.19,
         "zone": {
           "latest_close": 406.0,
           "ma5": 448.2,
@@ -844,9 +833,7 @@
           "recent_high_20d": 586.0,
           "is_overheated": false
         },
-        "tags": [
-          "短均已跌破月線,回檔≠買點,先觀望"
-        ]
+        "tags": []
       }
     ],
     "電源供應": [
@@ -854,8 +841,8 @@
         "code": "2308",
         "name": "台達電",
         "market": "TSE",
-        "live_price": 924.0,
-        "change_pct": 0.11,
+        "live_price": 971.0,
+        "change_pct": 5.2,
         "zone": {
           "latest_close": 924.0,
           "ma5": 956.6,
@@ -877,8 +864,8 @@
         "code": "2301",
         "name": "光寶科",
         "market": "TSE",
-        "live_price": 183.5,
-        "change_pct": -0.54,
+        "live_price": 194.5,
+        "change_pct": 5.42,
         "zone": {
           "latest_close": 183.0,
           "ma5": 194.1,
