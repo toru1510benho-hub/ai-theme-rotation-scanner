@@ -1,130 +1,73 @@
 {
-  "generated_at": "2026-12-15T03:58:20.243351",
+  "generated_at": "2026-12-16T03:05:08.822279",
   "total_news_scanned": 140,
-  "relevant_count": 8,
+  "relevant_count": 4,
   "news": [
     {
-      "title": "台股一度驚見3萬5！「ABF載板三雄」慘遭血洗、齊失守整數關卡　分析師：先別急著進場",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1-%E5%BA%A6%E9%A9%9A%E8%A6%8B3%E8%90%AC5-abf%E8%BC%89%E6%9D%BF%E4%B8%89%E9%9B%84-%E6%85%98%E9%81%AD%E8%A1%80%E6%B4%97-%E9%BD%8A%E5%A4%B1%E5%AE%88%E6%95%B4%E6%95%B8%E9%97%9C%E5%8D%A1-035500799.html",
-      "published": "Tue, 15 Dec 2026 03:55:00 GMT",
-      "summary": "[FTNN新聞網]記者陳宣穎／綜合報導台股加權指數今（15）日盤中一度暴跌1,047.3點、失守3萬6關卡。「ABF載板三雄」欣興（3037）、景碩（3189）、南電（8046）...",
+      "title": "台股綠到發光！PCB大哥直接躺平　族群集體重摔",
+      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%B6%A0%E5%88%B0%E7%99%BC%E5%85%89-pcb%E5%A4%A7%E5%93%A5%E7%9B%B4%E6%8E%A5%E8%BA%BA%E5%B9%B3-%E6%97%8F%E7%BE%A4%E9%9B%86%E9%AB%94%E9%87%8D%E6%91%94-023100396.html",
+      "published": "Wed, 16 Dec 2026 02:31:00 GMT",
+      "summary": "台股今（16）日盤中暴跌逾千點，加權指數一度重挫超過1200點。其中PCB族群成為重災區，類股表現全面疲弱，龍頭南電亮燈跌停，欣興與景碩同步重挫，華通、金像電等指標股跌幅也超過5%，整體市場賣壓沉重，",
       "source": "Yahoo奇摩股市-台股動態",
-      "score": 8,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "3037(ABF載板/PCB)",
-        "8046(ABF載板/PCB)",
-        "南電(ABF載板/PCB)",
-        "欣興(ABF載板/PCB)"
-      ]
-    },
-    {
-      "title": "焦點股》欣興：護盤也是滿手血 首波庫藏股已賠12.8％",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5673056",
-      "published": "Tue, 15 Dec 2026 11:02:32 +0800",
-      "summary": "輝達風暴持續重創台灣相關供應鏈，輝達股價已吐光黃仁勳復任執行長的漲幅，台股今日盤中一度重挫1047.3點，載板族群慘不忍睹，停損賣壓出籠，今日全面再破底，欣興（3037）...…",
-      "source": "自由時報財經",
-      "score": 7,
-      "direction": "利多",
+      "score": 10,
+      "direction": "利空",
       "is_important": true,
       "matched_keywords": [
-        "庫藏股"
+        "跌停"
       ],
       "matched_stocks": [
-        "3037(ABF載板/PCB)",
-        "欣興(ABF載板/PCB)"
+        "南電(ABF載板/PCB)",
+        "欣興(ABF載板/PCB)",
+        "金像電(ABF載板/PCB)"
       ]
     },
     {
-      "title": "台股遭空軍血洗！雙雄逆勢上漲點火　「這族群」突破重圍",
-      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%81%AD%E7%A9%BA%E8%BB%8D%E8%A1%80%E6%B4%97-%E9%9B%99%E9%9B%84%E9%80%86%E5%8B%A2%E4%B8%8A%E6%BC%B2%E9%BB%9E%E7%81%AB-%E9%80%99%E6%97%8F%E7%BE%A4-%E7%AA%81%E7%A0%B4%E9%87%8D%E5%9C%8D-034100969.html",
-      "published": "Tue, 15 Dec 2026 03:41:00 GMT",
-      "summary": "台股今（15）日盤中加權指數一度重挫逾千點，下探36001點，盤面表現疲弱。不過，被動元件族群逆勢突圍，龍頭國巨與華新科同步收復失土股價走強，但禾伸堂等部分個股則腳軟下跌。整體被動元件概念股走勢分歧、",
+      "title": "台股失守3萬5！記憶體三雄重挫逾4%　「這3檔」逆勢突圍領軍族群",
+      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%B1%E5%AE%883%E8%90%AC5-%E8%A8%98%E6%86%B6%E9%AB%94%E4%B8%89%E9%9B%84%E9%87%8D%E6%8C%AB%E9%80%BE4-%E9%80%993%E6%AA%94-%E9%80%86%E5%8B%A2%E7%AA%81%E5%9C%8D%E9%A0%98%E8%BB%8D%E6%97%8F%E7%BE%A4-015100199.html",
+      "published": "Wed, 16 Dec 2026 01:51:00 GMT",
+      "summary": "台股今（16）日盤中賣壓擴大，加權指數重挫逾千點，記憶體族群哀鴻遍野，華邦電、南亞科、群聯等指標股跌幅顯著。然而，在市場一片綠油油中仍有亮點，創見、威剛與十銓等3檔個股逆勢走高，成為盤面上的撐盤要角，",
       "source": "Yahoo奇摩股市-台股動態",
-      "score": 6,
+      "score": 10,
       "direction": "中性關注",
       "is_important": true,
       "matched_keywords": [],
       "matched_stocks": [
-        "國巨(被動元件)",
-        "禾伸堂(被動元件)",
-        "華新科(被動元件)"
+        "十銓(記憶體)",
+        "南亞科(記憶體)",
+        "威剛(記憶體)",
+        "群聯(記憶體)",
+        "華邦電(記憶體)"
       ]
     },
     {
-      "title": "台股暴跌千點原因曝光！台積電殺破2千元 AI高價股狂瀉",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%97%A9%E7%9B%A4%E4%B8%8B%E6%AE%BA%E9%80%BE700%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C%E7%A0%B42%E5%8D%83%E5%85%83-ai%E5%8F%88%E6%88%90%E9%87%8D%E7%81%BD%E5%8D%80-010920656.html",
-      "published": "Tue, 15 Dec 2026 01:09:20 GMT",
-      "summary": "10:08更新：台股盤中跌幅擴大，一度殺逾千點觸及35980.87點，台積電觸及1995元，台達電與聯發科跌逾3%，鴻海也下跌逾1%，信驊跌逾3%，川湖暴跌逾5%，健策也跌4%。",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 6,
-      "direction": "中性關注",
+      "title": "焦點股》禾伸堂：外資連環拳 散戶無言",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5674147",
+      "published": "Wed, 16 Dec 2026 10:18:33 +0800",
+      "summary": "台股今日一度跌破3萬5千點大關，被動元件族群昨日股價抗跌、今日出現補跌，禾伸堂（3026）開低走低，不到20分鐘遭摜至跌停295.5元，截至9:57分為止，成交量超過36...…",
+      "source": "自由時報財經",
+      "score": 8,
+      "direction": "利空",
       "is_important": true,
-      "matched_keywords": [],
+      "matched_keywords": [
+        "跌停"
+      ],
       "matched_stocks": [
-        "健策(散熱)",
-        "台達電(電源供應)",
-        "川湖(AI伺服器組裝)"
+        "3026(被動元件)",
+        "禾伸堂(被動元件)"
       ]
     },
     {
-      "title": "〈台股開盤〉AI股疲弱台股開盤重挫逾千點 大盤一度失守3萬6千點",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4-ai%E8%82%A1%E7%96%B2%E5%BC%B1%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E9%87%8D%E6%8C%AB%E9%80%BE%E5%8D%83%E9%BB%9E-%E5%A4%A7%E7%9B%A4-%E5%BA%A6%E5%A4%B1%E5%AE%883%E8%90%AC6%E5%8D%83%E9%BB%9E-024148559.html",
-      "published": "Tue, 15 Dec 2026 02:41:48 GMT",
-      "summary": "美股14日重挫，台股15日受AI權值股疲弱拖累，盤中一度跌破3萬6千點，重跌逾1,058點。 台積電一度跌破2,000元，聯發科、聯電、台達電、日月光投控、鴻海等AI電子權值股普遍走弱。 資安、雲端與",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 4,
+      "title": "台股摜破3萬5！台積電領逾1400家齊殺 指數跌逾1100點",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5674053",
+      "published": "Wed, 16 Dec 2026 09:21:40 +0800",
+      "summary": "〔財經頻道／綜合報導〕美股4大指數週二全面收黑，道瓊與那指更吐光今年漲幅，受此影響，亞股週三也跟著跳水，韓股跌近3%，摜破4900點，而日經亦重挫1395點，失守5萬7，而台股則在台積電、聯電、...…",
+      "source": "自由時報財經",
+      "score": 2,
       "direction": "中性關注",
-      "is_important": true,
+      "is_important": false,
       "matched_keywords": [],
       "matched_stocks": [
-        "台達電(電源供應)",
         "聯電(晶圓代工)"
-      ]
-    },
-    {
-      "title": "跌不動就漲？國巨逆風有撐一度漲3% 分析師揭原因：分批慢慢布局",
-      "link": "https://tw.stock.yahoo.com/news/%E8%B7%8C%E4%B8%8D%E5%8B%95%E5%B0%B1%E6%BC%B2%EF%BC%9F%E5%9C%8B%E5%B7%A8%E9%80%86%E9%A2%A8%E6%9C%89%E6%92%90%E4%B8%80%E5%BA%A6%E6%BC%B23-%E5%88%86%E6%9E%90%E5%B8%AB%E6%8F%AD%E5%8E%9F%E5%9B%A0%EF%BC%9A%E5%88%86%E6%89%B9%E6%85%A2%E6%85%A2%E5%B8%83%E5%B1%80-031407004.html",
-      "published": "Tue, 15 Dec 2026 03:12:43 GMT",
-      "summary": "被動元件龍頭國巨（2327）今日逆風抗跌，更是一度在開盤時成為「萬綠叢中一點紅」，最高一度觸及334元，漲幅來到3%。分析師認為，台廠被動元件畢竟與AI的直接關連性沒有如日、韓廠的關聯度高，因此AI風",
-      "source": "Yahoo奇摩股市-最新新聞",
-      "score": 4,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "2327(被動元件)",
-        "國巨(被動元件)"
-      ]
-    },
-    {
-      "title": "台股大空頭嗆永遠不會5萬點！昨撤空單原因 華星光最慘",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7%E7%A9%BA%E9%A0%AD%E5%97%86%E6%B0%B8%E9%81%A0%E4%B8%8D%E6%9C%835%E8%90%AC%E9%BB%9E-%E6%98%A8%E6%92%A4%E7%A9%BA%E5%96%AE%E5%8E%9F%E5%9B%A0-%E8%8F%AF%E6%98%9F%E5%85%89%E6%9C%80%E6%85%98-031415617.html",
-      "published": "Tue, 15 Dec 2026 03:14:15 GMT",
-      "summary": "預言台股不會5萬點、看法向來偏空的知名分析師陳嘉偉昨（14日）於節目中指出，觀察盤面出現承接力道，且新台幣午後急升，預估今會出現短線反彈，因此選擇獲利了結一半空單，唯獨華星光仍有空單，預估台股空頭格局",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 2,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "華星光(CPO/矽光子)"
-      ]
-    },
-    {
-      "title": "台股大空頭嗆永遠不會5萬點！昨撤空單原因 華星光最慘",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7%E7%A9%BA%E9%A0%AD%E5%97%86%E6%B0%B8%E9%81%A0%E4%B8%8D%E6%9C%835%E8%90%AC%E9%BB%9E-%E6%98%A8%E6%92%A4%E7%A9%BA%E5%96%AE%E5%8E%9F%E5%9B%A0-%E8%8F%AF%E6%98%9F%E5%85%89%E6%9C%80%E6%85%98-031415617.html",
-      "published": "Tue, 15 Dec 2026 03:14:15 GMT",
-      "summary": "預言台股不會5萬點、看法向來偏空的知名分析師陳嘉偉昨（14日）於節目中指出，觀察盤面出現承接力道，且新台幣午後急升，預估今會出現短線反彈，因此選擇獲利了結一半空單，唯獨華星光仍有空單，預估台股空頭格局",
-      "source": "Yahoo奇摩股市-最新新聞",
-      "score": 2,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "華星光(CPO/矽光子)"
       ]
     }
   ]
