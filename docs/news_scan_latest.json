@@ -1,89 +1,67 @@
 {
-  "generated_at": "2026-12-16T18:13:40.124867",
+  "generated_at": "2026-12-17T14:33:56.845049",
   "total_news_scanned": 140,
-  "relevant_count": 17,
+  "relevant_count": 9,
   "news": [
     {
-      "title": "00981A除息日大換股！瑤姐趁台股V轉大換血：大砍緯創轉抱這3檔AI股",
-      "link": "https://tw.news.yahoo.com/00981a%E9%99%A4%E6%81%AF%E6%97%A5%E5%A4%A7%E6%8F%9B%E8%82%A1-%E7%91%A4%E5%A7%90%E8%B6%81%E5%8F%B0%E8%82%A1v%E8%BD%89%E5%A4%A7%E6%8F%9B%E8%A1%80-%E5%A4%A7%E7%A0%8D%E7%B7%AF%E5%89%B5%E8%BD%89%E6%8A%B1%E9%80%993%E6%AA%94ai%E8%82%A1-155000191.html",
-      "published": "Wed, 16 Dec 2026 15:50:00 GMT",
-      "summary": "主動統一台股增長（00981A）今（16）日除息，股價大漲4.75%重返20.05元大關。面對第四季配息縮水至0.16元，基金經理人陳瑤釧趁台股V轉震盪啟動大換股，重砍緯創（3231）近8成、調節景碩",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 9,
-      "direction": "利多",
-      "is_important": true,
-      "matched_keywords": [
-        "配息"
-      ],
-      "matched_stocks": [
-        "3231(AI伺服器組裝)",
-        "主動統一台股增長(00981A)‧今日熱門",
-        "緯創(AI伺服器組裝)"
-      ]
-    },
-    {
-      "title": "中信金、安泰合併！明年3月12日開股東會",
-      "link": "https://tw.news.yahoo.com/%E4%B8%AD%E4%BF%A1%E9%87%91-%E5%AE%89%E6%B3%B0%E5%90%88%E4%BD%B5-%E6%98%8E%E5%B9%B43%E6%9C%8812%E6%97%A5%E9%96%8B%E8%82%A1%E6%9D%B1%E6%9C%83-124446094.html",
-      "published": "Wed, 16 Dec 2026 12:44:46 GMT",
-      "summary": "[NOWNEWS今日新聞]中信金控（2891）、安泰銀行（2849）今（16）日召開重訊說明會，宣布由中信金取得安泰銀全數股權，合計金額為310億元，股價淨值比約0.86倍，雙方將於2027年3月12",
+      "title": "台股驚天V轉，落底訊號浮現！哲哲喊「跌無可跌」了：點名這13檔優質股",
+      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%A9%9A%E5%A4%A9v%E8%BD%89-%E8%90%BD%E5%BA%95%E8%A8%8A%E8%99%9F%E6%B5%AE%E7%8F%BE-%E5%93%B2%E5%93%B2%E5%96%8A-%E8%B7%8C%E7%84%A1%E5%8F%AF%E8%B7%8C-%E4%BA%86-134100490.html",
+      "published": "Thu, 17 Dec 2026 13:41:00 GMT",
+      "summary": "台股17日大漲1400.71點上演驚天V轉！摩爾投顧投資長郭哲榮分析，國安基金操盤手血壓飆130與極致量縮正是落底訊號，喊出台股明年攻6萬點、台積電衝3000元，並點名欣興、台達電、華邦電、世芯-KY",
       "source": "Yahoo奇摩股市-台股動態",
       "score": 9,
       "direction": "中性關注",
       "is_important": true,
-      "matched_keywords": [
-        "股東會",
-        "合併",
-        "重訊"
-      ],
+      "matched_keywords": [],
       "matched_stocks": [
-        "中信金(2891)‧今日熱門"
+        "台達電(電源供應)",
+        "欣興(ABF載板/PCB)",
+        "華邦電(2344)‧今日熱門",
+        "華邦電(記憶體)"
       ]
     },
     {
-      "title": "台股大V轉外資竟買超不到1億元  外資連2賣台積電、倒貨3檔金融股",
-      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7v%E8%BD%89%E5%A4%96%E8%B3%87%E7%AB%9F%E8%B2%B7%E8%B6%85%E4%B8%8D%E5%88%B01%E5%84%84%E5%85%83-%E5%A4%96%E8%B3%87%E9%80%A32%E8%B3%A3%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%80%92%E8%B2%A83%E6%AA%94%E9%87%91%E8%9E%8D%E8%82%A1-113906662.html",
-      "published": "Wed, 16 Dec 2026 11:39:06 GMT",
-      "summary": "台股今收36,866點、漲764點，成交量8,658億元，三大法人合計買超43.55億元。 外資買超主動中信台灣收益6.12萬張最多，賣超主動統一台股增長7.63萬張、台積電連2日遭賣超。 法人指外資",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 9,
-      "direction": "利多",
-      "is_important": true,
-      "matched_keywords": [
-        "外資買超"
-      ],
-      "matched_stocks": [
-        "主動中信台灣收益(00406A)‧今日熱門",
-        "主動統一台股增長(00981A)‧今日熱門"
-      ]
-    },
-    {
-      "title": "終於要合併！ 中信金、安泰銀今晚7時30分召開重大訊息記者會",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5674895",
-      "published": "Wed, 16 Dec 2026 18:51:34 +0800",
-      "summary": "積極尋覓買家的安泰銀行（2849），今（16）日終於拍板出售，安泰銀與買家中信金（2891）今日下午分別召開臨時董事會討論併購案。證交所已發出通知，雙方將在晚間7時30分...…",
-      "source": "自由時報財經",
-      "score": 8,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [
-        "併購",
-        "合併"
-      ],
-      "matched_stocks": [
-        "中信金(2891)‧今日熱門"
-      ]
-    },
-    {
-      "title": "金融併購再一樁！中信金砸310億併購安泰銀　分行數衝210家、明年3/12開臨時股東會",
-      "link": "https://tw.stock.yahoo.com/news/%E9%87%91%E8%9E%8D%E4%BD%B5%E8%B3%BC%E5%86%8D-%E6%A8%81-%E4%B8%AD%E4%BF%A1%E9%87%91%E7%A0%B8310%E5%84%84%E4%BD%B5%E8%B3%BC%E5%AE%89%E6%B3%B0%E9%8A%80-%E5%88%86%E8%A1%8C%E6%95%B8%E8%A1%9D210%E5%AE%B6-%E6%98%8E%E5%B9%B43-123600074.html",
-      "published": "Wed, 16 Dec 2026 12:36:00 GMT",
-      "summary": "[FTNN新聞網]記者薛明峻／台北報導台灣金融圈再度拋出震撼彈！中信金（2891）與安泰銀（2849）於今（16）日雙雙召開董事會，正式通過股份轉換案。中信金宣布...",
+      "title": "台股大漲外資喜領錢？緯創、華邦電、面板雙虎全被提款　「這檔」被連賣8天最慘、遭砍1.4萬張",
+      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%BC%B2%E5%A4%96%E8%B3%87%E5%96%9C%E9%A0%98%E9%8C%A2-%E7%B7%AF%E5%89%B5-%E8%8F%AF%E9%82%A6%E9%9B%BB-%E9%9D%A2%E6%9D%BF%E9%9B%99%E8%99%8E%E5%85%A8%E8%A2%AB%E6%8F%90%E6%AC%BE-%E9%80%99%E6%AA%94-123000923.html",
+      "published": "Thu, 17 Dec 2026 12:30:00 GMT",
+      "summary": "[FTNN新聞網]記者王凱暄／綜合報導美股費城半導體指數昨（16）日飆漲近6%，激勵台股加權指數今（17）日開高走高，一舉收復3萬7、3萬8關卡，大漲1400.71點，漲...",
       "source": "Yahoo奇摩股市-台股動態",
       "score": 7,
       "direction": "中性關注",
       "is_important": true,
+      "matched_keywords": [],
+      "matched_stocks": [
+        "緯創(AI伺服器組裝)",
+        "華邦電(2344)‧今日熱門",
+        "華邦電(記憶體)"
+      ]
+    },
+    {
+      "title": "輝達整頓Neocloud 林憲銘曝緯創影響程度",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5675973",
+      "published": "Thu, 17 Dec 2026 17:11:45 +0800",
+      "summary": "市場關注輝達（NVIDIA）研擬調整Neocloud（新興雲端服務商）管理方式，恐牽動台灣人工智慧（AI）伺服器供應鏈。緯創（3231）董事長林憲銘今天表示，旗下東南亞N...…",
+      "source": "自由時報財經",
+      "score": 7,
+      "direction": "中性關注",
+      "is_important": true,
+      "matched_keywords": [],
+      "matched_stocks": [
+        "3231(AI伺服器組裝)",
+        "南亞(1303)‧今日熱門",
+        "緯創(AI伺服器組裝)"
+      ]
+    },
+    {
+      "title": "中信金併安泰銀 金管會：員工權益、勞資協商列審查重點",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5676166",
+      "published": "Thu, 17 Dec 2026 19:11:30 +0800",
+      "summary": "針對中信金控（2891）斥資310億元全現金併購安泰銀行（2849），市場高度關注的財務指標核心在於中信金的「雙重槓桿比率（DLR）」逼近法定上限125%等問題，金管會銀...…",
+      "source": "自由時報財經",
+      "score": 6,
+      "direction": "中性關注",
+      "is_important": true,
       "matched_keywords": [
-        "股東會",
         "併購"
       ],
       "matched_stocks": [
@@ -91,105 +69,10 @@
       ]
     },
     {
-      "title": "聯電追加資本支出預算1389億元 因應擴產需求",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5674882",
-      "published": "Wed, 16 Dec 2026 18:56:03 +0800",
-      "summary": "晶圓代工廠聯電（2303）近來加大力道，持續在南科及新加坡等地擴產，聯電今（16）日公告，董事會通過資本預算執行案，將資本預算規模擴大至新台幣1389.26億元，資金來源...…",
-      "source": "自由時報財經",
-      "score": 7,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "2303(晶圓代工)",
-        "聯電(2303)‧今日熱門",
-        "聯電(晶圓代工)"
-      ]
-    },
-    {
-      "title": "聯電斥資3.19億元取得智原IP授權 晶片開發時程縮短半年",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5674873",
-      "published": "Wed, 16 Dec 2026 18:46:51 +0800",
-      "summary": "晶圓代工廠聯電（2303）董事會今（16）日通過向集團旗下ASIC設計服務與矽智財（IP）廠智原（3035），取得矽智財（IP）授權及相關技術服務，交易金額達新台幣3億1...…",
-      "source": "自由時報財經",
-      "score": 7,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "2303(晶圓代工)",
-        "聯電(2303)‧今日熱門",
-        "聯電(晶圓代工)"
-      ]
-    },
-    {
-      "title": "規模第三大台股ETF00919換股 刪除名單驚見中信金",
-      "link": "https://tw.stock.yahoo.com/news/%E8%A6%8F%E6%A8%A1%E7%AC%AC%E4%B8%89%E5%A4%A7%E5%8F%B0%E8%82%A1etf00919%E6%8F%9B%E8%82%A1-%E5%88%AA%E9%99%A4%E5%90%8D%E5%96%AE%E9%A9%9A%E8%A6%8B%E4%B8%AD%E4%BF%A1%E9%87%91-124346494.html",
-      "published": "Wed, 16 Dec 2026 12:43:46 GMT",
-      "summary": "台灣規模第三大、擁有162萬受益人的群益台灣精選高息ETF（00919）換股秀16日登場；根據台灣指數公司公布的00919成分股調整資料顯示，本次新增8檔分別為大聯大（3702）、文曄（3036）、威",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 6,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "中信金(2891)‧今日熱門",
-        "群益台灣精選高息(00919)‧今日熱門"
-      ]
-    },
-    {
-      "title": "台股V轉急拉764點「外資僅買0.56億」卻狂砍這3檔逾9萬張",
-      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1v%E8%BD%89%E6%80%A5%E6%8B%89764%E9%BB%9E-%E5%A4%96%E8%B3%87%E5%83%85%E8%B2%B70-56%E5%84%84-%E5%8D%BB%E7%8B%82%E7%A0%8D%E9%80%993%E6%AA%94%E9%80%BE9%E8%90%AC%E5%BC%B5-104800769.html",
-      "published": "Wed, 16 Dec 2026 10:48:00 GMT",
-      "summary": "台股今（16）日劇烈震盪逾2099點，終場大漲764.46點收36,866.52點。不過外資現貨僅小幅買超0.56億元，期貨未平倉淨空單仍高達9萬9571口，並大舉提款台新新光金、凱基金與永豐金等3檔",
-      "source": "Yahoo奇摩股市-台股動態",
-      "score": 6,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "凱基金(2883)‧今日熱門",
-        "台新新光金(2887)‧今日熱門"
-      ]
-    },
-    {
-      "title": "中信金310億併安泰銀 估明年6月交割.總資產逾8.1兆",
-      "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E9%87%91310%E5%84%84%E4%BD%B5%E5%AE%89%E6%B3%B0%E9%8A%80-%E4%BC%B0%E6%98%8E%E5%B9%B46%E6%9C%88%E4%BA%A4%E5%89%B2-%E7%B8%BD%E8%B3%87%E7%94%A2%E9%80%BE8-1%E5%85%86-154730919.html",
-      "published": "Wed, 16 Dec 2026 15:47:30 GMT",
-      "summary": "財經中心／綜合報導中信金控今（16）天召開臨時董事會，決議通過以310億元收購安泰銀行100%股權，預計再2027年3月股東會審議，一旦合併過關，中信銀分行數將突破200家，總資產將超過8.1兆元，而",
-      "source": "Yahoo奇摩股市-最新新聞",
-      "score": 6,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [
-        "股東會",
-        "合併"
-      ],
-      "matched_stocks": [
-        "中信金(2891)‧今日熱門"
-      ]
-    },
-    {
-      "title": "中信金砸310億元收購安泰銀 每股20.6元、溢價2成現金拍板",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5674968",
-      "published": "Wed, 16 Dec 2026 20:02:07 +0800",
-      "summary": "中信金（2891）與安泰銀（2849）今（16）日晚間於證交所共同召開重訊記者會，宣布以現金收購方式，每股現金20.6元、溢價20%取得安泰銀普通股；至於私募基金 Lon...…",
-      "source": "自由時報財經",
-      "score": 6,
-      "direction": "中性關注",
-      "is_important": true,
-      "matched_keywords": [
-        "重訊"
-      ],
-      "matched_stocks": [
-        "中信金(2891)‧今日熱門"
-      ]
-    },
-    {
-      "title": "〈中信金併安泰銀〉高麗雪：合併案不影響股利 兩銀行總資產8.1兆元將躍國銀第一",
-      "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E9%87%91%E4%BD%B5%E5%AE%89%E6%B3%B0%E9%8A%80-%E9%AB%98%E9%BA%97%E9%9B%AA-%E5%90%88%E4%BD%B5%E6%A1%88%E4%B8%8D%E5%BD%B1%E9%9F%BF%E8%82%A1%E5%88%A9-%E5%85%A9%E9%8A%80%E8%A1%8C%E7%B8%BD%E8%B3%87%E7%94%A28-1%E5%85%86%E5%85%83%E5%B0%87%E8%BA%8D%E5%9C%8B%E9%8A%80%E7%AC%AC-155301326.html",
-      "published": "Wed, 16 Dec 2026 15:53:01 GMT",
-      "summary": "中信金控(2891-TW)將斥資310億元取得安泰銀行(2849-TW)100%股權，外界關切此交易案是否會對中信金股利政策造成影響，總經理高麗雪今(16)日晚間於會後記者會上明確表示，明年股利發放將",
+      "title": "中信金併安泰銀　金管會：員工股東權益皆會綜合考量",
+      "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E9%87%91%E4%BD%B5%E5%AE%89%E6%B3%B0%E9%8A%80-%E9%87%91%E7%AE%A1%E6%9C%83-%E5%93%A1%E5%B7%A5%E8%82%A1%E6%9D%B1%E6%AC%8A%E7%9B%8A%E7%9A%86%E6%9C%83%E7%B6%9C%E5%90%88%E8%80%83%E9%87%8F-135834973.html",
+      "published": "Thu, 17 Dec 2026 13:58:34 GMT",
+      "summary": "（中央社記者蘇思云台北2026年12月17日電）中信金宣布以新台幣310億元取得安泰銀所有股權，安泰銀工會質疑事前未有任何溝通。金管會表示，目前尚未收到中信金申請案，不評論假設性議題，合併案對於客戶、",
       "source": "Yahoo奇摩股市-最新新聞",
       "score": 5,
       "direction": "中性關注",
@@ -202,73 +85,60 @@
       ]
     },
     {
-      "title": "台股反彈收漲一日震盪2100點　00919換股秀登場8進8出",
-      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88%E6%94%B6%E6%BC%B2-%E6%97%A5%E9%9C%87%E7%9B%AA2100%E9%BB%9E-00919%E6%8F%9B%E8%82%A1%E7%A7%80%E7%99%BB%E5%A0%B48%E9%80%B28%E5%87%BA-140324336.html",
-      "published": "Wed, 16 Dec 2026 14:03:24 GMT",
-      "summary": "擁有162萬受益人、規模第三大台股ETF的群益台灣精選高息ETF（00919）換股秀在16日登場，根據台灣指數公司公布的00919成分股調整資料顯示，本次新增8檔分別為大聯大（3702）、文曄（303",
+      "title": "威剛斥資1.72億元參與撼訊私募 拓展電競、工控策略合作",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5676115",
+      "published": "Thu, 17 Dec 2026 18:40:41 +0800",
+      "summary": "記憶體模組廠威剛（3260）擴大策略投資布局，威剛今（17）日公告，取得板卡廠撼訊（6150）私募普通股250萬股，每股認購價格68.63元，交易總金額達1億7157.5...…",
+      "source": "自由時報財經",
+      "score": 4,
+      "direction": "中性關注",
+      "is_important": true,
+      "matched_keywords": [],
+      "matched_stocks": [
+        "3260(記憶體)",
+        "威剛(記憶體)"
+      ]
+    },
+    {
+      "title": "原本也看好台股5萬點！他75萬丟0050慘賠嘆「越攤越大洞」　過來人狂勸做1事",
+      "link": "https://tw.stock.yahoo.com/news/%E5%8E%9F%E6%9C%AC%E4%B9%9F%E7%9C%8B%E5%A5%BD%E5%8F%B0%E8%82%A15%E8%90%AC%E9%BB%9E-%E4%BB%9675%E8%90%AC%E4%B8%9F0050%E6%85%98%E8%B3%A0%E5%98%86-%E8%B6%8A%E6%94%A4%E8%B6%8A%E5%A4%A7%E6%B4%9E-%E9%81%8E%E4%BE%86%E4%BA%BA%E7%8B%82%E5%8B%B8%E5%81%9A1%E4%BA%8B-111500138.html",
+      "published": "Thu, 17 Dec 2026 11:15:00 GMT",
+      "summary": "[FTNN新聞網]記者林欣愉／綜合報導一名網友今（17）日在Dcard發文指出，自己當初進場時，看到不少人看好台股後市，甚至喊出今年有望突破5萬點，讓他一度擔心...",
       "source": "Yahoo奇摩股市-台股動態",
       "score": 3,
       "direction": "中性關注",
       "is_important": false,
       "matched_keywords": [],
       "matched_stocks": [
-        "群益台灣精選高息(00919)‧今日熱門"
+        "元大台灣50(0050)‧今日熱門"
       ]
     },
     {
-      "title": "〈中信金併安泰銀〉隆力兩階段處分估拿回112億元 徐世偉曝三大股東點頭關鍵原因",
-      "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E9%87%91%E4%BD%B5%E5%AE%89%E6%B3%B0%E9%8A%80-%E9%9A%86%E5%8A%9B%E5%85%A9%E9%9A%8E%E6%AE%B5%E8%99%95%E5%88%86%E4%BC%B0%E6%8B%BF%E5%9B%9E112%E5%84%84%E5%85%83-%E5%BE%90%E4%B8%96%E5%81%89%E6%9B%9D%E4%B8%89%E5%A4%A7%E8%82%A1%E6%9D%B1%E9%BB%9E%E9%A0%AD%E9%97%9C%E9%8D%B5%E5%8E%9F%E5%9B%A0-161122230.html",
-      "published": "Wed, 16 Dec 2026 16:11:22 GMT",
-      "summary": "中信金斥資310億元收購安泰銀100%股權，隆力、宏泰及歐力士三大股東均簽署書面承諾支持。 隆力持股約50.9%，採雙階段處分，綜合平均出售價格約每股11.2元。 安泰銀強調雙軌交易確保退場確定性，並",
-      "source": "Yahoo奇摩股市-最新新聞",
-      "score": 3,
+      "title": "台股收漲1400點收復3萬8！台積電漲70元、台達電大漲逾6%",
+      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B21400%E9%BB%9E%E6%94%B6%E5%BE%A93%E8%90%AC8-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%BC%B270%E5%85%83-%E5%8F%B0%E9%81%94%E9%9B%BB%E5%A4%A7%E6%BC%B2%E9%80%BE6-103300938.html",
+      "published": "Thu, 17 Dec 2026 10:33:00 GMT",
+      "summary": "【記者呂承哲／台北報導】美股週三（16日）在AI及半導體類股領軍下強勁反彈，四大指數全面收紅，費城半導體指數狂飆5.99%，輝達（NVIDIA）上漲3.41%，台積電ADR大漲5.04%。台股週四（1",
+      "source": "Yahoo奇摩股市-台股動態",
+      "score": 2,
       "direction": "中性關注",
       "is_important": false,
       "matched_keywords": [],
       "matched_stocks": [
-        "中信金(2891)‧今日熱門"
+        "台達電(電源供應)"
       ]
     },
     {
-      "title": "「條條大路都通盧特尼克」！美參院周四追問商務部長輝達晶片輸中案",
-      "link": "https://tw.stock.yahoo.com/news/%E6%A2%9D%E6%A2%9D%E5%A4%A7%E8%B7%AF%E9%83%BD%E9%80%9A%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-%E7%BE%8E%E5%8F%83%E9%99%A2%E5%91%A8%E5%9B%9B%E8%BF%BD%E5%95%8F%E5%95%86%E5%8B%99%E9%83%A8%E9%95%B7%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E8%BC%B8%E4%B8%AD%E6%A1%88-154840689.html",
-      "published": "Wed, 16 Dec 2026 15:48:40 GMT",
-      "summary": "盧特尼克周四赴參院作證，議員將追問輝達晶片輸中與出口管制決策。 商務部曾放寬 H20、H200 對中銷售，也曾多次擱置收緊東南亞出貨管制的提案。 黃仁勳作證稱，川普最初要求抽取 H200 對中銷售收入",
-      "source": "Yahoo奇摩股市-最新新聞",
-      "score": 3,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "南亞(1303)‧今日熱門"
-      ]
-    },
-    {
-      "title": "中信金併安泰銀 安泰銀工會聲明：員工安置未協商前不得送件",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5675053",
-      "published": "Wed, 16 Dec 2026 21:53:17 +0800",
-      "summary": "中信金（2891）、安泰銀（2849）今（16）日分別召開臨時董事會，決議通過以新台幣310億取得安泰銀行100%股份，對於長年頻傳出售，終於確認買方，安泰銀工會晚間發布...…",
+      "title": "帶領臻鼎連9年稱霸全球PCB產業  臻鼎董座沈慶芳獲潘文淵獎",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5676116",
+      "published": "Thu, 17 Dec 2026 19:46:34 +0800",
+      "summary": "國立中央大學名譽博士、臻鼎科技集團董事長沈慶芳，帶領企業連續9年穩居全球印刷電路板（PCB）產業龍頭，今天與緯創資通董事長林憲銘雙雙榮獲第20屆「潘文淵獎」；沈慶芳也長期...…",
       "source": "自由時報財經",
-      "score": 3,
+      "score": 2,
       "direction": "中性關注",
       "is_important": false,
       "matched_keywords": [],
       "matched_stocks": [
-        "中信金(2891)‧今日熱門"
-      ]
-    },
-    {
-      "title": "中信金同股不同價併安泰銀 私募基金隆力撐19年每股平均賣11.24元",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5675035",
-      "published": "Wed, 16 Dec 2026 21:38:50 +0800",
-      "summary": "中信金（2891）與安泰銀（2849）今（16）日晚間共同召開記者會，宣布以現金收購方式，總金額310億元取得安泰銀100%股權，股價淨值比0.86倍。此一交易案共分為2...…",
-      "source": "自由時報財經",
-      "score": 3,
-      "direction": "中性關注",
-      "is_important": false,
-      "matched_keywords": [],
-      "matched_stocks": [
-        "中信金(2891)‧今日熱門"
+        "緯創(AI伺服器組裝)"
       ]
     }
   ]
