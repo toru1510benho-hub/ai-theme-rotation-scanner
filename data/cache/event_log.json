@@ -3176,5 +3176,12 @@
     "announce_date": "2026-12-17",
     "subject": "公告本公司取得廠務設備",
     "is_conference": false
+  },
+  {
+    "code": "2059",
+    "name": "川湖",
+    "announce_date": "2026-12-21",
+    "subject": "公告本公司獨立董事逝世解任",
+    "is_conference": false
   }
 ]
