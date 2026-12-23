@@ -10346,5 +10346,123 @@
       "foreign_net": -25165874,
       "trust_net": 11120790
     }
+  },
+  "2026-12-23": {
+    "2382": {
+      "foreign_net": -7004012,
+      "trust_net": 15449531
+    },
+    "3037": {
+      "foreign_net": 5907547,
+      "trust_net": -3417363
+    },
+    "6213": {
+      "foreign_net": 2002226,
+      "trust_net": 630000
+    },
+    "6770": {
+      "foreign_net": 3818707,
+      "trust_net": 93000
+    },
+    "2368": {
+      "foreign_net": 1885541,
+      "trust_net": -396541
+    },
+    "6669": {
+      "foreign_net": -2473105,
+      "trust_net": 3435272
+    },
+    "3026": {
+      "foreign_net": 890807,
+      "trust_net": -340000
+    },
+    "2492": {
+      "foreign_net": 539999,
+      "trust_net": -1000
+    },
+    "3653": {
+      "foreign_net": 316986,
+      "trust_net": -46643
+    },
+    "2356": {
+      "foreign_net": 1219686,
+      "trust_net": -1441000
+    },
+    "3017": {
+      "foreign_net": 627923,
+      "trust_net": -512907
+    },
+    "8046": {
+      "foreign_net": 2072465,
+      "trust_net": -1815972
+    },
+    "4967": {
+      "foreign_net": 80282,
+      "trust_net": -81000
+    },
+    "2301": {
+      "foreign_net": -6443807,
+      "trust_net": 6334023
+    },
+    "2059": {
+      "foreign_net": 139940,
+      "trust_net": -165784
+    },
+    "3008": {
+      "foreign_net": -19127,
+      "trust_net": -15615
+    },
+    "2375": {
+      "foreign_net": -124089,
+      "trust_net": 0
+    },
+    "6442": {
+      "foreign_net": -16773,
+      "trust_net": -90000
+    },
+    "4977": {
+      "foreign_net": -135575,
+      "trust_net": 0
+    },
+    "2486": {
+      "foreign_net": -319567,
+      "trust_net": 0
+    },
+    "3006": {
+      "foreign_net": -531918,
+      "trust_net": 0
+    },
+    "3450": {
+      "foreign_net": -723329,
+      "trust_net": 0
+    },
+    "2308": {
+      "foreign_net": -880004,
+      "trust_net": -142079
+    },
+    "2327": {
+      "foreign_net": 236425,
+      "trust_net": -1534540
+    },
+    "3231": {
+      "foreign_net": -252117,
+      "trust_net": -20642
+    },
+    "2337": {
+      "foreign_net": -2763840,
+      "trust_net": -3000
+    },
+    "2303": {
+      "foreign_net": -24383232,
+      "trust_net": 20447847
+    },
+    "2408": {
+      "foreign_net": -10913387,
+      "trust_net": 7673291
+    },
+    "2344": {
+      "foreign_net": -3614846,
+      "trust_net": 181690
+    }
   }
 }

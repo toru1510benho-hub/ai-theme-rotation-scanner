@@ -1,7 +1,112 @@
 {
-  "generated_at": "2026-12-22T15:14:42.467824",
+  "generated_at": "2026-12-23T15:04:28.793033",
   "upcoming_fomc": [],
   "recent_company_events_14d": [
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "announce_date": "2026-12-22",
+      "subject": "本公司網路資安事件說明",
+      "is_conference": false
+    },
+    {
+      "code": "2356",
+      "name": "英業達",
+      "announce_date": "2026-12-22",
+      "subject": "公告本公司參與海外投資人說明會",
+      "is_conference": true
+    },
+    {
+      "code": "2356",
+      "name": "英業達",
+      "announce_date": "2026-12-22",
+      "subject": "公告本公司參與實體投資人說明會",
+      "is_conference": true
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "announce_date": "2026-12-22",
+      "subject": "本公司庫藏股買回達一定標準申報",
+      "is_conference": false
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "announce_date": "2026-12-22",
+      "subject": "本公司訂購機器設備公告。",
+      "is_conference": false
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "announce_date": "2026-12-22",
+      "subject": "公告本公司第九次買回公司股份期間屆滿及執行情形",
+      "is_conference": false
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "announce_date": "2026-12-22",
+      "subject": "公告本公司取得高雄新市鎮第1期發展區產業專用區地上權標案",
+      "is_conference": false
+    },
+    {
+      "code": "2337",
+      "name": "旺宏",
+      "announce_date": "2026-12-22",
+      "subject": "本公司第13屆第9次董事會通過資本支出預算",
+      "is_conference": false
+    },
+    {
+      "code": "2337",
+      "name": "旺宏",
+      "announce_date": "2026-12-22",
+      "subject": "本公司第13屆第9次董事會通過2027年度捐助\r\n「旺宏教育基金會」事宜",
+      "is_conference": false
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "announce_date": "2026-12-22",
+      "subject": "本公司受邀參加法人說明會之相關資訊",
+      "is_conference": true
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "announce_date": "2026-12-22",
+      "subject": "公告本公司取得機器設備",
+      "is_conference": false
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "announce_date": "2026-12-22",
+      "subject": "更正本公司115/12/11庫藏股買回達一定標準申報",
+      "is_conference": false
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "announce_date": "2026-12-22",
+      "subject": "更正本公司115/12/16庫藏股買回達一定標準申報",
+      "is_conference": false
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "announce_date": "2026-12-22",
+      "subject": "更正本公司115/12/22庫藏股買回達一定標準申報",
+      "is_conference": false
+    },
+    {
+      "code": "4977",
+      "name": "眾達-KY",
+      "announce_date": "2026-12-22",
+      "subject": "代子公司PCL (BVI), INC.公告新增資金貸與金額達\r\n「公開發行公司資金貸與及背書保證處理準則」第二\r\n十二條第一項第三款之公告標準。",
+      "is_conference": false
+    },
     {
       "code": "2059",
       "name": "川湖",
