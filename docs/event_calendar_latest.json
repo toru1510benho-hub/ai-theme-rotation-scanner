@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-23T15:04:28.793033",
+  "generated_at": "2026-12-24T15:01:35.951211",
   "upcoming_fomc": [],
   "recent_company_events_14d": [
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "announce_date": "2026-12-23",
+      "subject": "本公司董事會決議買回本公司股份",
+      "is_conference": false
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "announce_date": "2026-12-23",
+      "subject": "本公司取得廠務工程之相關資料",
+      "is_conference": false
+    },
     {
       "code": "2327",
       "name": "國巨*",
@@ -441,34 +455,6 @@
       "name": "大立光",
       "announce_date": "2026-12-10",
       "subject": "公告本公司取得不動產相關訊息",
-      "is_conference": false
-    },
-    {
-      "code": "2308",
-      "name": "台達電",
-      "announce_date": "2026-12-09",
-      "subject": "發布本公司115年11月份業績資料",
-      "is_conference": false
-    },
-    {
-      "code": "2408",
-      "name": "南亞科",
-      "announce_date": "2026-12-09",
-      "subject": "公告本公司廠房興建工程",
-      "is_conference": false
-    },
-    {
-      "code": "6669",
-      "name": "緯穎",
-      "announce_date": "2026-12-09",
-      "subject": "公告本公司申請展延國內第一次無擔保轉換公司債募集期間",
-      "is_conference": false
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
-      "announce_date": "2026-12-09",
-      "subject": "本公司取得有價證券",
       "is_conference": false
     }
   ],
