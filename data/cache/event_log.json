@@ -3302,5 +3302,19 @@
     "announce_date": "2026-12-23",
     "subject": "本公司取得廠務工程之相關資料",
     "is_conference": false
+  },
+  {
+    "code": "2327",
+    "name": "國巨*",
+    "announce_date": "2026-12-24",
+    "subject": "代子公司PULSE ELECTRONICS (SINGAPORE) PTE LTD\r\n依資金貸與及背書保證處理準則第22條第1項第3款公告",
+    "is_conference": false
+  },
+  {
+    "code": "6442",
+    "name": "光聖",
+    "announce_date": "2026-12-24",
+    "subject": "公告本公司向金融監督管理委員會\r\n申請撤銷辦理115年度海外存託憑證",
+    "is_conference": false
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:01:34.677821",
+  "generated_at": "2026-12-25T15:00:53.960735",
   "themes": {
     "CPO/矽光子": [
       {
@@ -159,7 +159,7 @@
         "name": "威剛",
         "market": "TPEX",
         "zone": {
-          "trapped_zone_price": 343.81,
+          "trapped_zone_price": 343.82,
           "latest_close": 338.0,
           "distance_pct": 1.72,
           "qualifying_days": 8,

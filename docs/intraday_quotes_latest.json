@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-24T15:01:33.876912",
+  "generated_at": "2026-12-25T15:00:52.748783",
   "us_benchmarks": {
     "NVDA": {
       "name": "輝達",
-      "price": 142.67999267578125,
+      "price": 141.8300018310547,
       "prev_close": 140.88,
-      "change_pct": 1.28
+      "change_pct": 0.67
     },
     "AMD": {
       "name": "超微",
-      "price": 489.8399963378906,
+      "price": 481.1000061035156,
       "prev_close": 487.2735,
-      "change_pct": 0.53
+      "change_pct": -1.27
     },
     "TSM": {
       "name": "台積電ADR",
-      "price": 351.94329833984375,
+      "price": 348.1099853515625,
       "prev_close": 351.4062,
-      "change_pct": 0.15
+      "change_pct": -0.94
     },
     "^SOX": {
       "name": "費城半導體指數",
-      "price": 9851.828125,
+      "price": 9743.25,
       "prev_close": 9830.08203125,
-      "change_pct": 0.22
+      "change_pct": -0.88
     },
     "^GSPC": {
       "name": "S&P500",
-      "price": 7418.56005859375,
+      "price": 7430.93017578125,
       "prev_close": 7378.14013671875,
-      "change_pct": 0.55
+      "change_pct": 0.72
     },
     "^IXIC": {
       "name": "那斯達克綜合",
-      "price": 25202.892578125,
+      "price": 25187.150390625,
       "prev_close": 25029.787109375,
-      "change_pct": 0.69
+      "change_pct": 0.63
     }
   },
   "theme_ranking_by_change": [

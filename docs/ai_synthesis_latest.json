@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:01:52.492717",
+  "generated_at": "2026-12-25T15:01:13.380341",
   "candidates": [
     {
       "code": "2303",
@@ -7,8 +7,8 @@
       "theme": "晶圓代工",
       "score": 8,
       "rise_60d_pct": -46.38436482084691,
-      "pe": 12.13,
-      "dividend_yield": 3.18,
+      "pe": 12.16,
+      "dividend_yield": 3.17,
       "revenue_yoy_pct": 17.499057047929185,
       "flow_windows_value": {
         "1": -272965397.59999996,
@@ -47,16 +47,8 @@
       },
       "related_news": [
         {
-          "title": "才喊別跌「台股崩破千點」！巴逆逆急1操作「竟逆勢攻上漲停」網嚇爛",
-          "direction": "利多"
-        },
-        {
-          "title": "才喊別跌「台股崩破千點」！巴逆逆急1操作「竟逆勢攻上漲停」網嚇爛",
-          "direction": "利多"
-        },
-        {
-          "title": "才喊別跌「台股崩破千點」！巴逆逆急1操作「竟逆勢攻上漲停」網嚇爛",
-          "direction": "利多"
+          "title": "聯電ADR24日下跌0.32美元跌幅2.49%折台股82.74元",
+          "direction": "中性關注"
         }
       ]
     },
@@ -66,8 +58,8 @@
       "theme": "AI伺服器組裝",
       "score": 8,
       "rise_60d_pct": -32.432432432432435,
-      "pe": 13.05,
-      "dividend_yield": 5.03,
+      "pe": 13.11,
+      "dividend_yield": 5.0,
       "revenue_yoy_pct": 63.23285901842667,
       "flow_windows_value": {
         "1": 10213600.0,
@@ -113,8 +105,8 @@
       "theme": "CPO/矽光子",
       "score": 4,
       "rise_60d_pct": -24.332344213649847,
-      "pe": 27.11,
-      "dividend_yield": 1.7,
+      "pe": 26.9,
+      "dividend_yield": 1.71,
       "revenue_yoy_pct": 118.78044183439643,
       "flow_windows_value": {
         "1": -14991577.5,
@@ -158,8 +150,8 @@
       "theme": "AI伺服器組裝",
       "score": 4,
       "rise_60d_pct": -12.035661218424965,
-      "pe": 11.81,
-      "dividend_yield": 5.39,
+      "pe": 12.08,
+      "dividend_yield": 5.27,
       "revenue_yoy_pct": 91.88900095373953,
       "flow_windows_value": {
         "1": 2304722008.0,
@@ -248,8 +240,8 @@
       "theme": "記憶體",
       "score": 3,
       "rise_60d_pct": -34.73684210526316,
-      "pe": 2.63,
-      "dividend_yield": 0.53,
+      "pe": 2.62,
+      "dividend_yield": 0.54,
       "revenue_yoy_pct": 411.8408825204593,
       "flow_windows_value": {
         "1": -91485030.0,
@@ -293,8 +285,8 @@
       "theme": "記憶體",
       "score": 3,
       "rise_60d_pct": -22.610294117647058,
-      "pe": 2.25,
-      "dividend_yield": 4.12,
+      "pe": 2.27,
+      "dividend_yield": 4.1,
       "revenue_yoy_pct": 26.7164419051859,
       "flow_windows_value": {
         "1": -6559811.5,
@@ -338,8 +330,8 @@
       "theme": "AI伺服器組裝",
       "score": 3,
       "rise_60d_pct": -20.75471698113207,
-      "pe": 9.64,
-      "dividend_yield": 3.83,
+      "pe": 9.88,
+      "dividend_yield": 3.74,
       "revenue_yoy_pct": 99.86373461092312,
       "flow_windows_value": {
         "1": 293762742.0,
